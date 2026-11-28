@@ -23,6 +23,7 @@
 | `02-Hosting-and-Domain-Guide.md` | Buying a domain; hosting on Vercel, Hostinger or GoDaddy; connecting a domain |
 | `03-Updating-the-Site-and-Client-Changes.md` | The client-change workflow, an email to send the client, and the important notes Claude needs for updates |
 | **`Biomerck-Website-Content-Review.docx`** | **The document for the client.** All website text, page by page and section by section, with every button and where it leads, plus a yellow "Your change" column |
+| **Google Doc version** of the client document | https://docs.google.com/document/d/1hIjRftAm8P0giKWXnHWQSHQiycvMv1bamtrI8rnaQ2w/edit (in Iqra's Google Drive; share it with the client as **Editor** or **Commenter**) |
 | `biomerck-site-upload.zip` | The finished website as one ZIP, for uploading to Hostinger or GoDaddy |
 
 ## The short version
