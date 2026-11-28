@@ -87,8 +87,16 @@ it real, connect it to GHL (form webhook) or Formspree in Phase 5 or later. It a
 **Phase 5 progress 2026-11-29:** share image (og-image.png), sitemap.xml and robots.txt added; QA
 passed (38 pages, unique titles and descriptions, one h1 each, alt text, 0 broken links, no sideways
 overflow, no console/resource errors). Git initialised on `main`; first commit `1ce8584`.
-⏸ Waiting for Iqra to create the empty GitHub repo `biomerck-pharma`, then: push → Vercel import
-(Root Directory `site`, Framework Other) → update SITE_URL in build.py if Vercel gives a different address.
+✅ **LIVE 2026-11-29:** https://biomerck-pharma-site.vercel.app — GitHub
+`iqrashafaqat786786-stack/biomerck-pharma` (branch `main`), and Vercel auto-deploys every push.
+Vercel settings: Root Directory `site`, Framework Other. Checked live: all pages 200, real 404 page,
+sitemap, robots and share image served, mobile menu opens correctly.
+Live-only bug found and fixed (commit 4793a04): the header's backdrop-filter trapped the fixed mobile menu
+inside the header. Mobile header is now solid white. Don't add backdrop-filter to any ancestor of
+`#site-nav` on mobile.
+
+**Possible next steps:** wire the contact form to GHL; add a custom domain (see hosting guide);
+swap placeholder illustrations for real photos.
 2. About + Company pages
 3. Products catalogue + detail pages
 4. Partners, Careers, Events/Gallery, Contact, 404
