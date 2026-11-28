@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+_probe*.html
+_q_*.html
+_t.html
+preview-*.png

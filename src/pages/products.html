@@ -1,0 +1,42 @@
+<!--meta
+{"title": "Products", "description": "Browse Biomerck Pharma's {{PRODUCT_COUNT}} medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)", "nav": "products"}
+-->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumb"><li><a href="{{ROOT}}index.html">Home</a></li><li aria-current="page">Products</li></ol>
+    <p class="eyebrow">Product catalogue</p>
+    <h1>Medicines for every stage of care</h1>
+    <p class="lead">{{PRODUCT_COUNT}} products across {{CATEGORY_COUNT}} therapy areas. Search by brand, active ingredient or condition, or filter by area.</p>
+  </div>
+</section>
+
+<section class="section section--tight catalogue">
+  <div class="container">
+    <div class="toolbar">
+      <div class="search">
+        <label for="product-search" class="visually-hidden">Search products</label>
+        {{icon:search}}
+        <input id="product-search" type="search" placeholder="Search e.g. meropenem, transplant, nausea…" autocomplete="off">
+      </div>
+      <div class="form-filter" role="group" aria-label="Dosage form">
+        <button type="button" class="seg" data-form-filter="all" aria-pressed="true">All forms</button>
+        <button type="button" class="seg" data-form-filter="injectable" aria-pressed="false">Injectable</button>
+        <button type="button" class="seg" data-form-filter="oral" aria-pressed="false">Oral</button>
+      </div>
+    </div>
+    <div class="filter-row" role="group" aria-label="Therapy area">
+      {{CATEGORY_FILTERS}}
+    </div>
+    <p class="results-count" id="results-count" aria-live="polite">Showing all {{PRODUCT_COUNT}} products</p>
+    <div class="product-grid" id="catalogue">
+      {{CATALOGUE}}
+    </div>
+    <div class="empty-state" id="empty-state" hidden>
+      {{icon:search}}
+      <h2>No products match your search</h2>
+      <p>Try a different word, or clear the filters.</p>
+      <button type="button" class="btn btn--ghost" id="clear-filters">Clear filters</button>
+    </div>
+    <p class="sample-note">{{icon:info}} Sample catalogue. Brand names are invented; product information is general and for healthcare professionals.</p>
+  </div>
+</section>

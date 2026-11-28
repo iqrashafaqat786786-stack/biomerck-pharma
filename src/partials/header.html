@@ -1,0 +1,55 @@
+<div class="topbar">
+  <div class="container">
+    <div class="topbar__contact">
+      <a href="tel:+920000000000">{{icon:phone}}<span>+92 (000) 000-0000</span></a>
+      <a href="mailto:info@biomerck.example">{{icon:mail}}<span>info@biomerck.example</span></a>
+    </div>
+    <span class="topbar__note">Committed to quality, affordable healthcare</span>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="container site-header__inner">
+    <a class="brand" href="{{ROOT}}index.html" aria-label="Biomerck Pharma home">
+      <img class="brand__mark" src="{{ROOT}}assets/img/favicon.svg" alt="" width="44" height="44">
+      <span class="brand__text"><span class="brand__name">Biomerck</span><span class="brand__tag">PHARMA</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+      <span class="icon--open">{{icon:menu}}</span><span class="icon--close">{{icon:x}}</span>
+    </button>
+    <div class="nav-scrim" data-nav-close></div>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <div class="nav-close-row"><button class="nav-toggle" type="button" data-nav-close aria-label="Close menu">{{icon:x}}</button></div>
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}index.html" data-nav="home">Home</a></li>
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" data-nav="about">About {{icon:chevron-down}}</button>
+          <ul class="dropdown">
+            <li><a href="{{ROOT}}about.html#story">Our Story<span>How we started and where we're going</span></a></li>
+            <li><a href="{{ROOT}}about.html#leadership">Leadership Message<span>A word from our CEO and MD</span></a></li>
+            <li><a href="{{ROOT}}about.html#mission">Mission, Vision &amp; Goal<span>What drives every decision</span></a></li>
+            <li><a href="{{ROOT}}about.html#objectives">Corporate Objectives<span>Our commitments to customers</span></a></li>
+            <li><a href="{{ROOT}}about.html#values">Ethics &amp; Strengths<span>How we work, and why it works</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" data-nav="company">Company {{icon:chevron-down}}</button>
+          <ul class="dropdown">
+            <li><a href="{{ROOT}}organogram.html">Organogram<span>Our team structure</span></a></li>
+            <li><a href="{{ROOT}}growth.html">Growth Trend<span>Two decades of steady growth</span></a></li>
+            <li><a href="{{ROOT}}achievements.html">Achievements<span>Milestones and firsts</span></a></li>
+            <li><a href="{{ROOT}}projects.html">Major Projects<span>Institutional and public-health supply</span></a></li>
+            <li><a href="{{ROOT}}distribution.html">Distribution Network<span>Nationwide reach</span></a></li>
+            <li><a href="{{ROOT}}pipeline.html">Future Pipeline<span>What's coming next</span></a></li>
+          </ul>
+        </li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}products.html" data-nav="products">Products</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}partners.html" data-nav="partners">Partners</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}careers.html" data-nav="careers">Careers</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}media.html" data-nav="media">Media</a></li>
+      </ul>
+      <a class="btn btn--cta btn--sm nav__cta" href="{{ROOT}}contact.html" data-nav="contact">Contact us {{icon:arrow-right}}</a>
+    </nav>
+  </div>
+</header>

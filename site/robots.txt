@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://biomerck-pharma.vercel.app/sitemap.xml

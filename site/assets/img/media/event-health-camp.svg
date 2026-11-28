@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-hidden="true">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8abf9e"/><stop offset=".55" stop-color="#15803D"/><stop offset="1" stop-color="#0c4c24"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#bg)"/><circle cx="109" cy="315" r="93" fill="#fff" fill-opacity="0.07"/><circle cx="752" cy="130" r="104" fill="#fff" fill-opacity="0.1"/><circle cx="74" cy="337" r="145" fill="#fff" fill-opacity="0.07"/><circle cx="477" cy="350" r="131" fill="#fff" fill-opacity="0.07"/><circle cx="796" cy="465" r="60" fill="#fff" fill-opacity="0.07"/><circle cx="228" cy="445" r="110" fill="#fff" fill-opacity="0.07"/><circle cx="266" cy="184" r="68" fill="#fff" fill-opacity="0.05"/>
+<circle cx="400.0" cy="250.0" r="152" fill="#fff" fill-opacity=".14"/>
+<circle cx="400.0" cy="250.0" r="112" fill="#fff" fill-opacity=".18"/>
+<g transform="translate(320.0 170.0) scale(6.667)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></g>
+</svg>

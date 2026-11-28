@@ -1,0 +1,123 @@
+<!--meta
+{"title": "Contact Us", "description": "Contact Biomerck Pharma for product and medical information, institutional supply, distribution, partnerships or careers. Offices in Lahore, Karachi and Islamabad. (Sample website)", "nav": "contact"}
+-->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumb"><li><a href="{{ROOT}}index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+    <p class="eyebrow">Contact us</p>
+    <h1>We're here to help</h1>
+    <p class="lead">Product questions, supply enquiries or partnership ideas: tell us what you need and the right team will get back to you within one working day.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="quick-links">
+      <a class="quick-link reveal" href="mailto:medinfo@biomerck.example"><span class="pillar__icon">{{icon:stethoscope}}</span><span><strong>Medical information</strong><span>Product questions &amp; side-effect reports</span></span></a>
+      <a class="quick-link reveal" href="mailto:bd@biomerck.example"><span class="pillar__icon">{{icon:handshake}}</span><span><strong>Business development</strong><span>Partnerships &amp; institutional supply</span></span></a>
+      <a class="quick-link reveal" href="{{ROOT}}careers.html"><span class="pillar__icon">{{icon:briefcase}}</span><span><strong>Careers</strong><span>Open roles &amp; internships</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container contact-layout">
+    <div class="form-card">
+      <form id="contact-form" novalidate>
+        <h2>Send us a message</h2>
+        <p class="form-hint" style="margin-bottom:22px">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="cf-name">Full name *</label>
+            <input id="cf-name" name="name" autocomplete="name" required aria-describedby="cf-name-err">
+            <p class="field__error" id="cf-name-err"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email *</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-err">
+            <p class="field__error" id="cf-email-err"></p>
+          </div>
+          <div class="field">
+            <label for="cf-phone">Phone <span class="opt">(optional)</span></label>
+            <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+          </div>
+          <div class="field">
+            <label for="cf-org">Hospital / organisation <span class="opt">(optional)</span></label>
+            <input id="cf-org" name="organisation" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="cf-topic">What is it about? *</label>
+            <select id="cf-topic" name="topic" required aria-describedby="cf-topic-err">
+              <option value="">Choose a topic</option>
+              <option value="product">Product information</option>
+              <option value="medical">Medical information / side-effect report</option>
+              <option value="supply">Institutional or tender supply</option>
+              <option value="distribution">Becoming a distributor</option>
+              <option value="partnership">Manufacturing partnership</option>
+              <option value="careers">Careers</option>
+              <option value="other">Something else</option>
+            </select>
+            <p class="field__error" id="cf-topic-err"></p>
+          </div>
+          <div class="field">
+            <label for="cf-product">Product <span class="opt">(optional)</span></label>
+            <select id="cf-product" name="product">
+              <option value="">Not product specific</option>
+              {{PRODUCT_OPTIONS}}
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="cf-message">Your message *</label>
+            <textarea id="cf-message" name="message" required minlength="10" aria-describedby="cf-message-err"></textarea>
+            <p class="field__error" id="cf-message-err"></p>
+          </div>
+          <div class="field field--full">
+            <label class="consent"><input type="checkbox" id="cf-consent" name="consent" required aria-describedby="cf-consent-err"> I agree that Biomerck may use these details to reply to my enquiry.</label>
+            <p class="field__error" id="cf-consent-err"></p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn--cta" type="submit">Send message {{icon:send}}</button>
+          <p class="form-hint">Demo form: messages aren't sent anywhere yet.</p>
+        </div>
+      </form>
+      <div class="form-success" id="form-success" hidden tabindex="-1">
+        <span class="float-card__icon float-card__icon--green">{{icon:check}}</span>
+        <h2>Thank you, we've got your message</h2>
+        <p class="lead" style="margin-inline:auto">In the live website this would reach our team, who reply within one working day. (Demo: nothing was sent.)</p>
+        <button type="button" class="btn btn--ghost" id="form-reset">Send another message</button>
+      </div>
+    </div>
+
+    <aside class="offices" aria-label="Our offices">
+      <div class="office reveal">
+        <h3>Head Office <span class="tag">Lahore</span></h3>
+        <ul>
+          <li>{{icon:map-pin}}<span>Main Boulevard, Lahore, Pakistan<br><small>(sample address)</small></span></li>
+          <li>{{icon:phone}}<a href="tel:+920000000000">+92 (000) 000-0000</a></li>
+          <li>{{icon:mail}}<a href="mailto:info@biomerck.example">info@biomerck.example</a></li>
+        </ul>
+      </div>
+      <div class="office reveal">
+        <h3>Regional Office <span class="tag">Karachi</span></h3>
+        <ul>
+          <li>{{icon:map-pin}}<span>Shahrah-e-Faisal, Karachi, Pakistan<br><small>(sample address)</small></span></li>
+          <li>{{icon:phone}}<a href="tel:+920000000001">+92 (000) 000-0001</a></li>
+        </ul>
+      </div>
+      <div class="office reveal">
+        <h3>Regional Office <span class="tag">Islamabad</span></h3>
+        <ul>
+          <li>{{icon:map-pin}}<span>Blue Area, Islamabad, Pakistan<br><small>(sample address)</small></span></li>
+          <li>{{icon:phone}}<a href="tel:+920000000002">+92 (000) 000-0002</a></li>
+        </ul>
+      </div>
+      <div class="office reveal">
+        <h3>Office hours</h3>
+        <ul>
+          <li>{{icon:clock}}<span>Monday–Friday, 9:00 am – 5:30 pm<br>Saturday, 9:00 am – 1:00 pm</span></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>

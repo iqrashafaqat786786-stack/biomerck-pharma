@@ -1,0 +1,197 @@
+<!--meta
+{"title": "Biomerck Pharma | Quality Medicines, Made Affordable", "description": "Biomerck Pharma brings trusted antibiotics, transplant-care, critical-care and wellness medicines to hospitals and pharmacies across Pakistan. (Sample website)", "nav": "home"}
+-->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__inner">
+    <div>
+      <p class="eyebrow">Caring for life since 2004</p>
+      <h1 id="hero-title">Medicines you can trust, <span class="accent">care everyone can afford</span></h1>
+      <p class="lead">Biomerck Pharma partners with proven manufacturers at home and abroad to bring high-quality, cost-effective therapies to hospitals, clinics and pharmacies, from big cities to remote towns.</p>
+      <div class="hero__actions">
+        <a class="btn btn--cta" href="{{ROOT}}products.html">Explore our products {{icon:arrow-right}}</a>
+        <a class="btn btn--ghost" href="{{ROOT}}about.html">Who we are</a>
+      </div>
+      <ul class="hero__trust">
+        <li>{{icon:shield-check}} Quality-checked batches</li>
+        <li>{{icon:truck}} Nationwide supply</li>
+        <li>{{icon:users}} Trusted by doctors</li>
+      </ul>
+    </div>
+    <div class="hero__visual" aria-hidden="false">
+      <div class="hero__orb"></div>
+      <div class="hero__ring"></div>
+      {{HERO_PACKS}}
+      <div class="float-card float-card--a">
+        <span class="float-card__icon">{{icon:pill}}</span>
+        <span><strong>{{PRODUCT_COUNT}} medicines</strong>across {{CATEGORY_COUNT}} therapy areas</span>
+      </div>
+      <div class="float-card float-card--b">
+        <span class="float-card__icon float-card__icon--green">{{icon:clipboard-check}}</span>
+        <span><strong>Every batch tested</strong>before it reaches you</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Biomerck at a glance">
+  <div class="container">
+    <div class="stats__grid">
+      <div class="stat"><span class="stat__icon">{{icon:award}}</span><div><div class="stat__num" data-count="20" data-suffix="+">20+</div><div class="stat__label">Years of service</div></div></div>
+      <div class="stat"><span class="stat__icon">{{icon:pill}}</span><div><div class="stat__num" data-count="{{PRODUCT_COUNT}}">{{PRODUCT_COUNT}}</div><div class="stat__label">Trusted medicines</div></div></div>
+      <div class="stat"><span class="stat__icon">{{icon:users}}</span><div><div class="stat__num" data-count="250" data-suffix="+">250+</div><div class="stat__label">Team members</div></div></div>
+      <div class="stat"><span class="stat__icon">{{icon:truck}}</span><div><div class="stat__num" data-count="60" data-suffix="+">60+</div><div class="stat__label">Distribution partners</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="areas-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div>
+        <p class="eyebrow">Therapeutic areas</p>
+        <h2 id="areas-title">Focused expertise where patients need it most</h2>
+        <p class="lead">Nine specialised divisions, each backed by a dedicated field team that knows its doctors, hospitals and patients.</p>
+      </div>
+      <a class="link-arrow" href="{{ROOT}}products.html">View all products {{icon:arrow-right}}</a>
+    </div>
+    <div class="areas">
+      {{CATEGORY_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--soft" aria-labelledby="about-title">
+  <div class="container split">
+    <div class="about-visual reveal" role="img" aria-label="Illustration of a molecule over a teal background">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="ab-glow" cx=".7" cy=".25" r=".6"><stop offset="0" stop-color="#A5F3FC" stop-opacity=".55"/><stop offset="1" stop-color="#A5F3FC" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="500" height="400" fill="url(#ab-glow)"/>
+        <g stroke="#E0FBFF" stroke-opacity=".55" stroke-width="3" fill="none">
+          <path d="M120 130 L200 90 L280 130 L280 215 L200 255 L120 215 Z"/>
+          <path d="M280 130 L360 95"/><path d="M280 215 L360 250"/><path d="M200 255 L200 330"/>
+          <path d="M120 130 L60 95"/><path d="M360 95 L430 130"/>
+        </g>
+        <g fill="#ffffff">
+          <circle cx="120" cy="130" r="14"/><circle cx="200" cy="90" r="18" fill="#67E8F9"/><circle cx="280" cy="130" r="14"/>
+          <circle cx="280" cy="215" r="18" fill="#67E8F9"/><circle cx="200" cy="255" r="14"/><circle cx="120" cy="215" r="14"/>
+          <circle cx="360" cy="95" r="10"/><circle cx="360" cy="250" r="12" fill="#A7F3D0"/><circle cx="200" cy="330" r="10"/>
+          <circle cx="60" cy="95" r="9" fill="#A7F3D0"/><circle cx="430" cy="130" r="9"/>
+        </g>
+        <g opacity=".18" fill="#fff"><circle cx="430" cy="320" r="70"/><circle cx="60" cy="350" r="40"/></g>
+      </svg>
+      <div class="about-visual__badge">
+        <span class="float-card__icon float-card__icon--green">{{icon:shield-check}}</span>
+        <span><strong>Quality first, always</strong><span>Every product is tested and approved before launch.</span></span>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">About Biomerck</p>
+      <h2 id="about-title">Two decades of making good medicine accessible</h2>
+      <p class="lead">We are a fast-growing pharmaceutical company with a simple belief: everyone deserves safe, effective and affordable treatment.</p>
+      <p>Our management brings decades of industry experience, and our people bring the care. Together we select, register and launch medicines from renowned local and international manufacturers, then support doctors with education and dependable supply.</p>
+      <div class="pillars">
+        <div class="pillar"><span class="pillar__icon">{{icon:target}}</span><div><h3>Mission</h3><p>Bring people health and happiness through innovative, high-quality and cost-effective medicines.</p></div></div>
+        <div class="pillar"><span class="pillar__icon">{{icon:eye}}</span><div><h3>Vision</h3><p>A focused portfolio that gives every community up-to-date, efficient treatment.</p></div></div>
+      </div>
+      <a class="btn" href="{{ROOT}}about.html">Read our story {{icon:arrow-right}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div>
+        <p class="eyebrow">Featured products</p>
+        <h2 id="featured-title">Trusted in wards, clinics and homes</h2>
+        <p class="lead">A selection from our portfolio. Open any product for indications, dosage guidance, availability and storage.</p>
+      </div>
+      <a class="btn btn--ghost" href="{{ROOT}}products.html">Browse the catalogue {{icon:arrow-right}}</a>
+    </div>
+    <div class="product-grid">
+      {{FEATURED_PRODUCTS}}
+    </div>
+  </div>
+</section>
+
+<section class="section why" aria-labelledby="why-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Why Biomerck</p>
+      <h2 id="why-title">Strengths that doctors and partners rely on</h2>
+      <p class="lead">We don't just supply medicines. We stand behind them with people, knowledge and logistics.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:users}}</span><h3>Dedicated specialty teams</h3><p>Exclusive field teams for each therapeutic area, trained every quarter.</p></div>
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:flag}}</span><h3>First to bring new therapies</h3><p>A track record of introducing innovative molecules to the local market first.</p></div>
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:graduation}}</span><h3>Medical education</h3><p>CME sessions, hospital presentations and clinical updates for healthcare professionals.</p></div>
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:flask}}</span><h3>Local clinical insight</h3><p>Products assessed with leading local consultants and key opinion leaders.</p></div>
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:clipboard-check}}</span><h3>Rigorous quality control</h3><p>Sourced from audited manufacturers and checked against strict specifications.</p></div>
+      <div class="why-item reveal"><span class="why-item__icon">{{icon:truck}}</span><h3>Cold-chain-ready logistics</h3><p>Distributors follow good distribution and storage practices, audited monthly.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="reach-title">
+  <div class="container reach">
+    <div>
+      <p class="eyebrow">Distribution network</p>
+      <h2 id="reach-title">From major cities to remote towns</h2>
+      <p class="lead">Our distribution partners cover the north, centre and south of the country so our medicines are on the shelf when patients need them.</p>
+      <ul class="reach__list">
+        <li>{{icon:check}} Monthly storage and warehousing audits</li>
+        <li>{{icon:check}} Good Distribution &amp; Storage Practices followed by every partner</li>
+        <li>{{icon:check}} Hospital, clinic and retail pharmacy supply</li>
+      </ul>
+      <a class="link-arrow" href="{{ROOT}}distribution.html">See our network {{icon:arrow-right}}</a>
+    </div>
+    <div class="region-cards">
+      <div class="region reveal"><div class="region__name">North</div><div class="region__num">18</div><p class="region__cities">Partners in Islamabad, Peshawar and the northern areas</p><div class="region-bar"><span style="--w:60%"></span></div></div>
+      <div class="region reveal"><div class="region__name">Central</div><div class="region__num">27</div><p class="region__cities">Partners in Lahore, Faisalabad, Multan and beyond</p><div class="region-bar"><span style="--w:90%"></span></div></div>
+      <div class="region reveal"><div class="region__name">South</div><div class="region__num">15</div><p class="region__cities">Partners in Karachi, Hyderabad, Quetta and Sukkur</p><div class="region-bar"><span style="--w:50%"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight partners" aria-labelledby="partners-title">
+  <div class="container">
+    <p class="partners__label" id="partners-title">Working with trusted manufacturers worldwide</p>
+  </div>
+  <div class="marquee">
+    <div class="marquee__track">
+      <span class="partner-logo">{{icon:globe}} Velmora Labs</span>
+      <span class="partner-logo">{{icon:flask}} Kestrayne Bio</span>
+      <span class="partner-logo">{{icon:leaf}} Aurivio Pharmatech</span>
+      <span class="partner-logo">{{icon:shield-plus}} Thalonix Therapeutics</span>
+      <span class="partner-logo">{{icon:activity}} Cresvane Pharma</span>
+      <span class="partner-logo">{{icon:droplet}} Solvantis Biotech</span>
+      <span class="partner-logo">{{icon:award}} Indravo Formulations</span>
+      <span class="partner-logo">{{icon:handshake}} Ostrel Lifesciences</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:globe}} Velmora Labs</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:flask}} Kestrayne Bio</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:leaf}} Aurivio Pharmatech</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:shield-plus}} Thalonix Therapeutics</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:activity}} Cresvane Pharma</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:droplet}} Solvantis Biotech</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:award}} Indravo Formulations</span>
+      <span class="partner-logo" aria-hidden="true">{{icon:handshake}} Ostrel Lifesciences</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 id="cta-title">Let's improve patient care together</h2>
+        <p>For product information, institutional supply, distribution or partnership enquiries, our team is ready to help.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--white" href="{{ROOT}}contact.html">Contact our team {{icon:arrow-right}}</a>
+        <a class="btn btn--ghost" href="{{ROOT}}careers.html">Join Biomerck</a>
+      </div>
+    </div>
+  </div>
+</section>
