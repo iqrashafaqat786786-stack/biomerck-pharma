@@ -83,6 +83,12 @@ it real, connect it to GHL (form webhook) or Formspree in Phase 5 or later. It a
 2. About + Company pages ✅
 3. Products catalogue + detail pages ✅
 4. Partners, Careers, Events/Gallery, Contact, 404 ✅
+
+**Phase 5 progress 2026-11-29:** share image (og-image.png), sitemap.xml and robots.txt added; QA
+passed (38 pages, unique titles and descriptions, one h1 each, alt text, 0 broken links, no sideways
+overflow, no console/resource errors). Git initialised on `main`; first commit `1ce8584`.
+⏸ Waiting for Iqra to create the empty GitHub repo `biomerck-pharma`, then: push → Vercel import
+(Root Directory `site`, Framework Other) → update SITE_URL in build.py if Vercel gives a different address.
 2. About + Company pages
 3. Products catalogue + detail pages
 4. Partners, Careers, Events/Gallery, Contact, 404
