@@ -1,0 +1,4703 @@
+{
+ "live": "https://biomerck-pharma-site.vercel.app",
+ "shared": [
+  {
+   "name": "Top bar (thin strip above the menu)",
+   "items": [
+    {
+     "kind": "Short text",
+     "text": "+92 (000) 000-0000",
+     "id": "ALL-01"
+    },
+    {
+     "kind": "Short text",
+     "text": "info@biomerck.example",
+     "id": "ALL-02"
+    },
+    {
+     "kind": "Short text",
+     "text": "Committed to quality, affordable healthcare",
+     "id": "ALL-03"
+    }
+   ]
+  },
+  {
+   "name": "Main menu",
+   "items": [
+    {
+     "kind": "Menu item",
+     "text": "Home",
+     "target": "goes to Home",
+     "id": "ALL-04"
+    },
+    {
+     "kind": "Menu item",
+     "text": "About",
+     "target": "",
+     "id": "ALL-05"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Our Story (description: How we started and where we're going)",
+     "target": "goes to About Us",
+     "id": "ALL-06"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Leadership Message (description: A word from our CEO and MD)",
+     "target": "goes to About Us",
+     "id": "ALL-07"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Mission, Vision & Goal (description: What drives every decision)",
+     "target": "goes to About Us",
+     "id": "ALL-08"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Corporate Objectives (description: Our commitments to customers)",
+     "target": "goes to About Us",
+     "id": "ALL-09"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Ethics & Strengths (description: How we work, and why it works)",
+     "target": "goes to About Us",
+     "id": "ALL-10"
+    },
+    {
+     "kind": "Menu item",
+     "text": "Company",
+     "target": "",
+     "id": "ALL-11"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Organogram (description: Our team structure)",
+     "target": "goes to Company › Organogram",
+     "id": "ALL-12"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Growth Trend (description: Two decades of steady growth)",
+     "target": "goes to Company › Growth Trend",
+     "id": "ALL-13"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Achievements (description: Milestones and firsts)",
+     "target": "goes to Company › Achievements",
+     "id": "ALL-14"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Major Projects (description: Institutional and public-health supply)",
+     "target": "goes to Company › Major Projects",
+     "id": "ALL-15"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Distribution Network (description: Nationwide reach)",
+     "target": "goes to Company › Distribution Network",
+     "id": "ALL-16"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "Future Pipeline (description: What's coming next)",
+     "target": "goes to Company › Future Pipeline",
+     "id": "ALL-17"
+    },
+    {
+     "kind": "Menu item",
+     "text": "Products",
+     "target": "goes to Products (catalogue page)",
+     "id": "ALL-18"
+    },
+    {
+     "kind": "Menu item",
+     "text": "Partners",
+     "target": "goes to Partners",
+     "id": "ALL-19"
+    },
+    {
+     "kind": "Menu item",
+     "text": "Careers",
+     "target": "goes to Careers",
+     "id": "ALL-20"
+    },
+    {
+     "kind": "Menu item",
+     "text": "Media",
+     "target": "goes to Media (Events & Gallery)",
+     "id": "ALL-21"
+    },
+    {
+     "kind": "Button (CTA)",
+     "text": "Contact us",
+     "target": "goes to Contact Us",
+     "id": "ALL-22"
+    }
+   ]
+  },
+  {
+   "name": "Footer (bottom of every page)",
+   "items": [
+    {
+     "kind": "Short text",
+     "text": "Biomerck",
+     "id": "ALL-23"
+    },
+    {
+     "kind": "Short text",
+     "text": "PHARMA",
+     "id": "ALL-24"
+    },
+    {
+     "kind": "Paragraph",
+     "text": "Quality medicines, made affordable. We partner with trusted manufacturers to bring proven therapies to hospitals, clinics and pharmacies nationwide.",
+     "id": "ALL-25"
+    },
+    {
+     "kind": "Section heading",
+     "text": "Company",
+     "id": "ALL-26"
+    },
+    {
+     "kind": "List item",
+     "text": "About us",
+     "id": "ALL-27"
+    },
+    {
+     "kind": "List item",
+     "text": "Achievements",
+     "id": "ALL-28"
+    },
+    {
+     "kind": "List item",
+     "text": "Distribution network",
+     "id": "ALL-29"
+    },
+    {
+     "kind": "List item",
+     "text": "Business partners",
+     "id": "ALL-30"
+    },
+    {
+     "kind": "List item",
+     "text": "Careers",
+     "id": "ALL-31"
+    },
+    {
+     "kind": "List item",
+     "text": "Events & gallery",
+     "id": "ALL-32"
+    },
+    {
+     "kind": "Section heading",
+     "text": "Therapeutic areas",
+     "id": "ALL-33"
+    },
+    {
+     "kind": "List item",
+     "text": "Antibiotics",
+     "id": "ALL-34"
+    },
+    {
+     "kind": "List item",
+     "text": "Transplant care",
+     "id": "ALL-35"
+    },
+    {
+     "kind": "List item",
+     "text": "Gastro & liver",
+     "id": "ALL-36"
+    },
+    {
+     "kind": "List item",
+     "text": "Antiemetics",
+     "id": "ALL-37"
+    },
+    {
+     "kind": "List item",
+     "text": "Nutraceuticals",
+     "id": "ALL-38"
+    },
+    {
+     "kind": "List item",
+     "text": "All 24 products",
+     "id": "ALL-39"
+    },
+    {
+     "kind": "Section heading",
+     "text": "Get in touch",
+     "id": "ALL-40"
+    },
+    {
+     "kind": "List item",
+     "text": "Head Office (sample address) Main Boulevard, Lahore, Pakistan",
+     "id": "ALL-41"
+    },
+    {
+     "kind": "List item",
+     "text": "+92 (000) 000-0000",
+     "id": "ALL-42"
+    },
+    {
+     "kind": "List item",
+     "text": "info@biomerck.example",
+     "id": "ALL-43"
+    },
+    {
+     "kind": "Paragraph",
+     "text": "Sample website. Biomerck Pharma, its people, figures and brand names are fictional demo content. Product information is general and for healthcare professionals; always follow the advice of a qualified doctor or pharmacist.",
+     "id": "ALL-44"
+    },
+    {
+     "kind": "Short text",
+     "text": "© 2026 Biomerck Pharma. All rights reserved.",
+     "id": "ALL-45"
+    },
+    {
+     "kind": "Link",
+     "text": "Contact",
+     "target": "goes to Contact Us",
+     "id": "ALL-46"
+    },
+    {
+     "kind": "Link",
+     "text": "Back to top ↑",
+     "target": "jumps to section on this page",
+     "id": "ALL-47"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "title": "Biomerck Pharma | Quality Medicines, Made Affordable",
+   "description": "Biomerck Pharma brings trusted antibiotics, transplant-care, critical-care and wellness medicines to hospitals and pharmacies across Pakistan. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Caring for life since 2004",
+       "id": "HOME-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Medicines you can trust, care everyone can afford",
+       "id": "HOME-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Biomerck Pharma partners with proven manufacturers at home and abroad to bring high-quality, cost-effective therapies to hospitals, clinics and pharmacies, from big cities to remote towns.",
+       "id": "HOME-03"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Explore our products",
+       "target": "goes to Products (catalogue page)",
+       "id": "HOME-04"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Who we are",
+       "target": "goes to About Us",
+       "id": "HOME-05"
+      },
+      {
+       "kind": "List item",
+       "text": "Quality-checked batches",
+       "id": "HOME-06"
+      },
+      {
+       "kind": "List item",
+       "text": "Nationwide supply",
+       "id": "HOME-07"
+      },
+      {
+       "kind": "List item",
+       "text": "Trusted by doctors",
+       "id": "HOME-08"
+      },
+      {
+       "kind": "Auto-generated",
+       "text": "Product box pictures: these come from the product list. To change them, edit the product in the Products part of this document.",
+       "auto": true,
+       "id": "—"
+      }
+     ]
+    },
+    {
+     "name": "Biomerck at a glance",
+     "items": [
+      {
+       "kind": "Number",
+       "text": "20+",
+       "id": "HOME-09"
+      },
+      {
+       "kind": "Number label",
+       "text": "Years of service",
+       "id": "HOME-10"
+      },
+      {
+       "kind": "Number",
+       "text": "24",
+       "id": "HOME-11"
+      },
+      {
+       "kind": "Number label",
+       "text": "Trusted medicines",
+       "id": "HOME-12"
+      },
+      {
+       "kind": "Number",
+       "text": "250+",
+       "id": "HOME-13"
+      },
+      {
+       "kind": "Number label",
+       "text": "Team members",
+       "id": "HOME-14"
+      },
+      {
+       "kind": "Number",
+       "text": "60+",
+       "id": "HOME-15"
+      },
+      {
+       "kind": "Number label",
+       "text": "Distribution partners",
+       "id": "HOME-16"
+      }
+     ]
+    },
+    {
+     "name": "Focused expertise where patients need it most",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Therapeutic areas",
+       "id": "HOME-17"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Focused expertise where patients need it most",
+       "id": "HOME-18"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Nine specialised divisions, each backed by a dedicated field team that knows its doctors, hospitals and patients.",
+       "id": "HOME-19"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "View all products",
+       "target": "goes to Products (catalogue page)",
+       "id": "HOME-20"
+      },
+      {
+       "kind": "Auto-generated",
+       "text": "Therapy-area cards: these come from the product list. To change them, edit the product in the Products part of this document.",
+       "auto": true,
+       "id": "—"
+      }
+     ]
+    },
+    {
+     "name": "Two decades of making good medicine accessible",
+     "items": [
+      {
+       "kind": "Short text",
+       "text": "Quality first, always",
+       "id": "HOME-21"
+      },
+      {
+       "kind": "Short text",
+       "text": "Every product is tested and approved before launch.",
+       "id": "HOME-22"
+      },
+      {
+       "kind": "Small label above heading",
+       "text": "About Biomerck",
+       "id": "HOME-23"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Two decades of making good medicine accessible",
+       "id": "HOME-24"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "We are a fast-growing pharmaceutical company with a simple belief: everyone deserves safe, effective and affordable treatment.",
+       "id": "HOME-25"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Our management brings decades of industry experience, and our people bring the care. Together we select, register and launch medicines from renowned local and international manufacturers, then support doctors with education and dependable supply.",
+       "id": "HOME-26"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Mission",
+       "id": "HOME-27"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Bring people health and happiness through innovative, high-quality and cost-effective medicines.",
+       "id": "HOME-28"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Vision",
+       "id": "HOME-29"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "A focused portfolio that gives every community up-to-date, efficient treatment.",
+       "id": "HOME-30"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Read our story",
+       "target": "goes to About Us",
+       "id": "HOME-31"
+      }
+     ]
+    },
+    {
+     "name": "Trusted in wards, clinics and homes",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Featured products",
+       "id": "HOME-32"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Trusted in wards, clinics and homes",
+       "id": "HOME-33"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "A selection from our portfolio. Open any product for indications, dosage guidance, availability and storage.",
+       "id": "HOME-34"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Browse the catalogue",
+       "target": "goes to Products (catalogue page)",
+       "id": "HOME-35"
+      },
+      {
+       "kind": "Auto-generated",
+       "text": "Product cards: these come from the product list. To change them, edit the product in the Products part of this document.",
+       "auto": true,
+       "id": "—"
+      }
+     ]
+    },
+    {
+     "name": "Strengths that doctors and partners rely on",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Why Biomerck",
+       "id": "HOME-36"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Strengths that doctors and partners rely on",
+       "id": "HOME-37"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "We don't just supply medicines. We stand behind them with people, knowledge and logistics.",
+       "id": "HOME-38"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Dedicated specialty teams",
+       "id": "HOME-39"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Exclusive field teams for each therapeutic area, trained every quarter.",
+       "id": "HOME-40"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "First to bring new therapies",
+       "id": "HOME-41"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "A track record of introducing innovative molecules to the local market first.",
+       "id": "HOME-42"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Medical education",
+       "id": "HOME-43"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "CME sessions, hospital presentations and clinical updates for healthcare professionals.",
+       "id": "HOME-44"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Local clinical insight",
+       "id": "HOME-45"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Products assessed with leading local consultants and key opinion leaders.",
+       "id": "HOME-46"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Rigorous quality control",
+       "id": "HOME-47"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Sourced from audited manufacturers and checked against strict specifications.",
+       "id": "HOME-48"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Cold-chain-ready logistics",
+       "id": "HOME-49"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Distributors follow good distribution and storage practices, audited monthly.",
+       "id": "HOME-50"
+      }
+     ]
+    },
+    {
+     "name": "From major cities to remote towns",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Distribution network",
+       "id": "HOME-51"
+      },
+      {
+       "kind": "Section heading",
+       "text": "From major cities to remote towns",
+       "id": "HOME-52"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Our distribution partners cover the north, centre and south of the country so our medicines are on the shelf when patients need them.",
+       "id": "HOME-53"
+      },
+      {
+       "kind": "List item",
+       "text": "Monthly storage and warehousing audits",
+       "id": "HOME-54"
+      },
+      {
+       "kind": "List item",
+       "text": "Good Distribution & Storage Practices followed by every partner",
+       "id": "HOME-55"
+      },
+      {
+       "kind": "List item",
+       "text": "Hospital, clinic and retail pharmacy supply",
+       "id": "HOME-56"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "See our network",
+       "target": "goes to Company › Distribution Network",
+       "id": "HOME-57"
+      },
+      {
+       "kind": "Short text",
+       "text": "North",
+       "id": "HOME-58"
+      },
+      {
+       "kind": "Number",
+       "text": "18",
+       "id": "HOME-59"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Partners in Islamabad, Peshawar and the northern areas",
+       "id": "HOME-60"
+      },
+      {
+       "kind": "Short text",
+       "text": "Central",
+       "id": "HOME-61"
+      },
+      {
+       "kind": "Number",
+       "text": "27",
+       "id": "HOME-62"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Partners in Lahore, Faisalabad, Multan and beyond",
+       "id": "HOME-63"
+      },
+      {
+       "kind": "Short text",
+       "text": "South",
+       "id": "HOME-64"
+      },
+      {
+       "kind": "Number",
+       "text": "15",
+       "id": "HOME-65"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Partners in Karachi, Hyderabad, Quetta and Sukkur",
+       "id": "HOME-66"
+      }
+     ]
+    },
+    {
+     "name": "Working with trusted manufacturers worldwide",
+     "items": [
+      {
+       "kind": "Paragraph",
+       "text": "Working with trusted manufacturers worldwide",
+       "id": "HOME-67"
+      },
+      {
+       "kind": "Short text",
+       "text": "Velmora Labs",
+       "id": "HOME-68"
+      },
+      {
+       "kind": "Short text",
+       "text": "Kestrayne Bio",
+       "id": "HOME-69"
+      },
+      {
+       "kind": "Short text",
+       "text": "Aurivio Pharmatech",
+       "id": "HOME-70"
+      },
+      {
+       "kind": "Short text",
+       "text": "Thalonix Therapeutics",
+       "id": "HOME-71"
+      },
+      {
+       "kind": "Short text",
+       "text": "Cresvane Pharma",
+       "id": "HOME-72"
+      },
+      {
+       "kind": "Short text",
+       "text": "Solvantis Biotech",
+       "id": "HOME-73"
+      },
+      {
+       "kind": "Short text",
+       "text": "Indravo Formulations",
+       "id": "HOME-74"
+      },
+      {
+       "kind": "Short text",
+       "text": "Ostrel Lifesciences",
+       "id": "HOME-75"
+      }
+     ]
+    },
+    {
+     "name": "Let's improve patient care together",
+     "items": [
+      {
+       "kind": "Section heading",
+       "text": "Let's improve patient care together",
+       "id": "HOME-76"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "For product information, institutional supply, distribution or partnership enquiries, our team is ready to help.",
+       "id": "HOME-77"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Contact our team",
+       "target": "goes to Contact Us",
+       "id": "HOME-78"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Join Biomerck",
+       "target": "goes to Careers",
+       "id": "HOME-79"
+      }
+     ]
+    }
+   ],
+   "file": "index.html",
+   "code": "HOME",
+   "name": "Home",
+   "url": "https://biomerck-pharma-site.vercel.app/"
+  },
+  {
+   "title": "About Us | Biomerck Pharma",
+   "description": "The story, leadership, mission and values of Biomerck Pharma, a fast-growing pharmaceutical company committed to safe, effective and affordable medicines. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "About Biomerck",
+       "id": "ABOUT-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Built on experience, driven by care",
+       "id": "ABOUT-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "For more than twenty years, we have been bringing proven medicines to the people who need them, with quality we stand behind and prices families can manage.",
+       "id": "ABOUT-03"
+      }
+     ]
+    },
+    {
+     "name": "From two divisions to nine therapy areas",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Our story",
+       "id": "ABOUT-04"
+      },
+      {
+       "kind": "Section heading",
+       "text": "From two divisions to nine therapy areas",
+       "id": "ABOUT-05"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Biomerck Pharma was founded after careful market research with one idea in mind: medicines should be effective and economical.",
+       "id": "ABOUT-06"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "We began with a small team, a handful of products and a promise to doctors that every medicine we carried would meet the standard they expect. That promise built our reputation. Today more than 250 people work across our sales, marketing, regulatory, quality and distribution teams.",
+       "id": "ABOUT-07"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Our medicines are manufactured by well-renowned local and international partners. Every product is launched only after proper evaluation, testing and registration, and supported afterwards with medical education and dependable supply.",
+       "id": "ABOUT-08"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Our motto is simple: “We care for life.”",
+       "id": "ABOUT-09"
+      },
+      {
+       "kind": "List item",
+       "text": "2003 The idea takes shape Market research and planning for an affordable, quality-first pharma company.",
+       "id": "ABOUT-10"
+      },
+      {
+       "kind": "List item",
+       "text": "2004 Operations begin Launch with two divisions, Anti-infectives and Hepatology, and three products.",
+       "id": "ABOUT-11"
+      },
+      {
+       "kind": "List item",
+       "text": "2009 A national first First to introduce a new injectable antibiotic combination to the local market.",
+       "id": "ABOUT-12"
+      },
+      {
+       "kind": "List item",
+       "text": "2014 Transplant care division Immunosuppressant range launched with dedicated nephrology teams.",
+       "id": "ABOUT-13"
+      },
+      {
+       "kind": "List item",
+       "text": "2020 Nationwide reach Distribution partners active across the north, centre and south.",
+       "id": "ABOUT-14"
+      },
+      {
+       "kind": "List item",
+       "text": "2025 Nine therapy areas 24 products, with more in registration and late development.",
+       "id": "ABOUT-15"
+      }
+     ]
+    },
+    {
+     "name": "A word from our leaders",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Leadership message",
+       "id": "ABOUT-16"
+      },
+      {
+       "kind": "Section heading",
+       "text": "A word from our leaders",
+       "id": "ABOUT-17"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "Nothing takes more of our attention than delivering high-quality, cost-effective medicines to doctors and their patients.",
+       "id": "ABOUT-18"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "We focus on continuous improvement in everything: our products, the lives of our customers and the growth of our people. Above all, care for patients comes first. We believe in doing business responsibly, transparently and accountably, and we hold ourselves to the best practices of our industry.",
+       "id": "ABOUT-19"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "It is a privilege to lead such a talented, dedicated team, and I look forward to everything we will accomplish together.",
+       "id": "ABOUT-20"
+      },
+      {
+       "kind": "Short text",
+       "text": "Dr. Ayesha Rahim",
+       "id": "ABOUT-21"
+      },
+      {
+       "kind": "Short text",
+       "text": "Chief Executive Officer (sample)",
+       "id": "ABOUT-22"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "Our team's commitment to quality and safety is why doctors trust the Biomerck name.",
+       "id": "ABOUT-23"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "As we serve patients and communities for another year, I am proud of what we have built: a thorough customer-care system and a culture that refuses to compromise on quality. Our next chapter is about bringing new, innovative medicines to our healthcare system.",
+       "id": "ABOUT-24"
+      },
+      {
+       "kind": "Quote paragraph",
+       "text": "My special thanks go to the medical professionals whose trust in our products moves us forward.",
+       "id": "ABOUT-25"
+      },
+      {
+       "kind": "Short text",
+       "text": "Kamran Siddiq",
+       "id": "ABOUT-26"
+      },
+      {
+       "kind": "Short text",
+       "text": "Managing Director (sample)",
+       "id": "ABOUT-27"
+      }
+     ]
+    },
+    {
+     "name": "What drives every decision we make",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Mission, vision & goal",
+       "id": "ABOUT-28"
+      },
+      {
+       "kind": "Section heading",
+       "text": "What drives every decision we make",
+       "id": "ABOUT-29"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Mission",
+       "id": "ABOUT-30"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "To bring people health and happiness through innovative, high-quality and cost-effective medicines.",
+       "id": "ABOUT-31"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Vision",
+       "id": "ABOUT-32"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "To build a carefully selected, distinctive portfolio in the main therapy areas, so every community has efficient, up-to-date treatment that improves its quality of life.",
+       "id": "ABOUT-33"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Goal",
+       "id": "ABOUT-34"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "To leave a lasting legacy through an energetic, motivated and committed team that adds real value to pharmaceutical services.",
+       "id": "ABOUT-35"
+      }
+     ]
+    },
+    {
+     "name": "Our commitments to doctors, pharmacists and patients",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Corporate objectives",
+       "id": "ABOUT-36"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Our commitments to doctors, pharmacists and patients",
+       "id": "ABOUT-37"
+      },
+      {
+       "kind": "List item",
+       "text": "Provide medicines manufactured under rigorous quality control and assurance standards.",
+       "id": "ABOUT-38"
+      },
+      {
+       "kind": "List item",
+       "text": "Collect and share the information needed for the safe and effective use of every product we supply.",
+       "id": "ABOUT-39"
+      },
+      {
+       "kind": "List item",
+       "text": "Earn the confidence of doctors, pharmacists and patients by consistently meeting their needs.",
+       "id": "ABOUT-40"
+      },
+      {
+       "kind": "List item",
+       "text": "Involve our employees in continuous improvement and ambitious performance goals.",
+       "id": "ABOUT-41"
+      },
+      {
+       "kind": "List item",
+       "text": "Turn each of our products into a brand that healthcare professionals recognise and trust.",
+       "id": "ABOUT-42"
+      },
+      {
+       "kind": "List item",
+       "text": "Keep quality medicine affordable, so cost is never the reason a patient goes without treatment.",
+       "id": "ABOUT-43"
+      }
+     ]
+    },
+    {
+     "name": "How we work, and why it works",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Ethics & strengths",
+       "id": "ABOUT-44"
+      },
+      {
+       "kind": "Section heading",
+       "text": "How we work, and why it works",
+       "id": "ABOUT-45"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "An ethical workplace is a shared responsibility, from our newest team member to our board.",
+       "id": "ABOUT-46"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Shared responsibility",
+       "id": "ABOUT-47"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Employees, managers and directors share ownership of an ethical working environment.",
+       "id": "ABOUT-48"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Intellectual honesty",
+       "id": "ABOUT-49"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "We are truthful and open to new ideas, and we respect the rights of others.",
+       "id": "ABOUT-50"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Personal conduct",
+       "id": "ABOUT-51"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Everyone avoids conflicts of interest and uses authority within clear accountability.",
+       "id": "ABOUT-52"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Our strengths",
+       "id": "ABOUT-53"
+      },
+      {
+       "kind": "List item",
+       "text": "Exclusive teams for each therapy area",
+       "id": "ABOUT-54"
+      },
+      {
+       "kind": "List item",
+       "text": "A pioneer in introducing innovative medicines locally",
+       "id": "ABOUT-55"
+      },
+      {
+       "kind": "List item",
+       "text": "A well-trained, motivated field force",
+       "id": "ABOUT-56"
+      },
+      {
+       "kind": "List item",
+       "text": "Quarterly training for managers",
+       "id": "ABOUT-57"
+      },
+      {
+       "kind": "List item",
+       "text": "Concept-led sales and marketing",
+       "id": "ABOUT-58"
+      },
+      {
+       "kind": "List item",
+       "text": "Product presentations at major hospitals and institutions",
+       "id": "ABOUT-59"
+      },
+      {
+       "kind": "List item",
+       "text": "Support from key opinion leaders",
+       "id": "ABOUT-60"
+      },
+      {
+       "kind": "List item",
+       "text": "Local clinical assessment with renowned consultants",
+       "id": "ABOUT-61"
+      },
+      {
+       "kind": "List item",
+       "text": "Educational services for medical professionals",
+       "id": "ABOUT-62"
+      },
+      {
+       "kind": "List item",
+       "text": "A cohesive distribution network across the country",
+       "id": "ABOUT-63"
+      }
+     ]
+    },
+    {
+     "name": "See the medicines behind our mission",
+     "items": [
+      {
+       "kind": "Section heading",
+       "text": "See the medicines behind our mission",
+       "id": "ABOUT-64"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Explore 24 products across 9 therapy areas.",
+       "id": "ABOUT-65"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "View products",
+       "target": "goes to Products (catalogue page)",
+       "id": "ABOUT-66"
+      }
+     ]
+    }
+   ],
+   "file": "about.html",
+   "code": "ABOUT",
+   "name": "About Us",
+   "url": "https://biomerck-pharma-site.vercel.app/about.html"
+  },
+  {
+   "title": "Organogram | Biomerck Pharma",
+   "description": "How Biomerck Pharma is organised: leadership, and the sales, marketing, regulatory, quality, supply-chain and support teams behind every product. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Company structure",
+       "id": "ORG-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "The teams behind every medicine",
+       "id": "ORG-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "A lean leadership team and specialised departments working together, from registration to the pharmacy shelf.",
+       "id": "ORG-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Short text",
+       "text": "Board of Directors",
+       "id": "ORG-04"
+      },
+      {
+       "kind": "Short text",
+       "text": "Governance & strategy",
+       "id": "ORG-05"
+      },
+      {
+       "kind": "Short text",
+       "text": "Chief Executive Officer",
+       "id": "ORG-06"
+      },
+      {
+       "kind": "Short text",
+       "text": "Overall leadership",
+       "id": "ORG-07"
+      },
+      {
+       "kind": "Short text",
+       "text": "Managing Director",
+       "id": "ORG-08"
+      },
+      {
+       "kind": "Short text",
+       "text": "Operations & growth",
+       "id": "ORG-09"
+      },
+      {
+       "kind": "Short text",
+       "text": "Sales",
+       "id": "ORG-10"
+      },
+      {
+       "kind": "Short text",
+       "text": "National Sales Manager",
+       "id": "ORG-11"
+      },
+      {
+       "kind": "List item",
+       "text": "3 specialty sales teams",
+       "id": "ORG-12"
+      },
+      {
+       "kind": "List item",
+       "text": "Regional & area managers",
+       "id": "ORG-13"
+      },
+      {
+       "kind": "List item",
+       "text": "Institutional & tender sales",
+       "id": "ORG-14"
+      },
+      {
+       "kind": "Short text",
+       "text": "Marketing",
+       "id": "ORG-15"
+      },
+      {
+       "kind": "Short text",
+       "text": "Head of Marketing",
+       "id": "ORG-16"
+      },
+      {
+       "kind": "List item",
+       "text": "Product managers by division",
+       "id": "ORG-17"
+      },
+      {
+       "kind": "List item",
+       "text": "Medical education (CME)",
+       "id": "ORG-18"
+      },
+      {
+       "kind": "List item",
+       "text": "Digital & brand",
+       "id": "ORG-19"
+      },
+      {
+       "kind": "Short text",
+       "text": "Regulatory & Medical",
+       "id": "ORG-20"
+      },
+      {
+       "kind": "Short text",
+       "text": "Head of Regulatory Affairs",
+       "id": "ORG-21"
+      },
+      {
+       "kind": "List item",
+       "text": "Product registration",
+       "id": "ORG-22"
+      },
+      {
+       "kind": "List item",
+       "text": "Pharmacovigilance",
+       "id": "ORG-23"
+      },
+      {
+       "kind": "List item",
+       "text": "Medical information",
+       "id": "ORG-24"
+      },
+      {
+       "kind": "Short text",
+       "text": "Quality Assurance",
+       "id": "ORG-25"
+      },
+      {
+       "kind": "Short text",
+       "text": "QA Manager",
+       "id": "ORG-26"
+      },
+      {
+       "kind": "List item",
+       "text": "Supplier & batch audits",
+       "id": "ORG-27"
+      },
+      {
+       "kind": "List item",
+       "text": "Storage compliance",
+       "id": "ORG-28"
+      },
+      {
+       "kind": "List item",
+       "text": "Complaint handling",
+       "id": "ORG-29"
+      },
+      {
+       "kind": "Short text",
+       "text": "Supply Chain",
+       "id": "ORG-30"
+      },
+      {
+       "kind": "Short text",
+       "text": "Supply Chain Manager",
+       "id": "ORG-31"
+      },
+      {
+       "kind": "List item",
+       "text": "Imports & procurement",
+       "id": "ORG-32"
+      },
+      {
+       "kind": "List item",
+       "text": "Warehousing",
+       "id": "ORG-33"
+      },
+      {
+       "kind": "List item",
+       "text": "Distributor management",
+       "id": "ORG-34"
+      },
+      {
+       "kind": "Short text",
+       "text": "Finance, HR & Admin",
+       "id": "ORG-35"
+      },
+      {
+       "kind": "Short text",
+       "text": "Chief Financial Officer",
+       "id": "ORG-36"
+      },
+      {
+       "kind": "List item",
+       "text": "Finance & accounts",
+       "id": "ORG-37"
+      },
+      {
+       "kind": "List item",
+       "text": "Human resources & training",
+       "id": "ORG-38"
+      },
+      {
+       "kind": "List item",
+       "text": "IT & administration",
+       "id": "ORG-39"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample structure for demonstration. Roles and reporting lines are illustrative.",
+       "id": "ORG-40"
+      }
+     ]
+    }
+   ],
+   "file": "organogram.html",
+   "code": "ORG",
+   "name": "Company › Organogram",
+   "url": "https://biomerck-pharma-site.vercel.app/organogram.html"
+  },
+  {
+   "title": "Growth Trend 2005–2025 | Biomerck Pharma",
+   "description": "Two decades of steady growth at Biomerck Pharma: net sales by year from 2005 to 2025, driven by new launches, wider reach and lasting demand. (Sample data)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Growth trend 2005–2025",
+       "id": "GROW-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Twenty years of steady growth",
+       "id": "GROW-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Sales have risen year after year, driven by successful launches, expansion into new markets and lasting demand for our established therapies.",
+       "id": "GROW-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Number",
+       "text": "PKR 1.06 bn",
+       "id": "GROW-04"
+      },
+      {
+       "kind": "Number label",
+       "text": "Net sales, 2025",
+       "id": "GROW-05"
+      },
+      {
+       "kind": "Number",
+       "text": "8.8×",
+       "id": "GROW-06"
+      },
+      {
+       "kind": "Number label",
+       "text": "Growth since 2005",
+       "id": "GROW-07"
+      },
+      {
+       "kind": "Number",
+       "text": "11.5%",
+       "id": "GROW-08"
+      },
+      {
+       "kind": "Number label",
+       "text": "Average yearly growth",
+       "id": "GROW-09"
+      },
+      {
+       "kind": "Number",
+       "text": "20 / 20",
+       "id": "GROW-10"
+      },
+      {
+       "kind": "Number label",
+       "text": "Years with higher sales",
+       "id": "GROW-11"
+      }
+     ]
+    },
+    {
+     "name": "Net sales by year",
+     "items": [
+      {
+       "kind": "Section heading",
+       "text": "Net sales by year",
+       "id": "GROW-12"
+      },
+      {
+       "kind": "Table header row",
+       "text": "Year | Net sales (PKR million) | Growth vs prior year",
+       "id": "GROW-13"
+      },
+      {
+       "kind": "Table row",
+       "text": "2005 | 120 | —",
+       "id": "GROW-14"
+      },
+      {
+       "kind": "Table row",
+       "text": "2006 | 150 | +25.0%",
+       "id": "GROW-15"
+      },
+      {
+       "kind": "Table row",
+       "text": "2007 | 185 | +23.3%",
+       "id": "GROW-16"
+      },
+      {
+       "kind": "Table row",
+       "text": "2008 | 230 | +24.3%",
+       "id": "GROW-17"
+      },
+      {
+       "kind": "Table row",
+       "text": "2009 | 270 | +17.4%",
+       "id": "GROW-18"
+      },
+      {
+       "kind": "Table row",
+       "text": "2010 | 300 | +11.1%",
+       "id": "GROW-19"
+      },
+      {
+       "kind": "Table row",
+       "text": "2011 | 340 | +13.3%",
+       "id": "GROW-20"
+      },
+      {
+       "kind": "Table row",
+       "text": "2012 | 375 | +10.3%",
+       "id": "GROW-21"
+      },
+      {
+       "kind": "Table row",
+       "text": "2013 | 410 | +9.3%",
+       "id": "GROW-22"
+      },
+      {
+       "kind": "Table row",
+       "text": "2014 | 465 | +13.4%",
+       "id": "GROW-23"
+      },
+      {
+       "kind": "Table row",
+       "text": "2015 | 500 | +7.5%",
+       "id": "GROW-24"
+      },
+      {
+       "kind": "Table row",
+       "text": "2016 | 550 | +10.0%",
+       "id": "GROW-25"
+      },
+      {
+       "kind": "Table row",
+       "text": "2017 | 590 | +7.3%",
+       "id": "GROW-26"
+      },
+      {
+       "kind": "Table row",
+       "text": "2018 | 640 | +8.5%",
+       "id": "GROW-27"
+      },
+      {
+       "kind": "Table row",
+       "text": "2019 | 700 | +9.4%",
+       "id": "GROW-28"
+      },
+      {
+       "kind": "Table row",
+       "text": "2020 | 745 | +6.4%",
+       "id": "GROW-29"
+      },
+      {
+       "kind": "Table row",
+       "text": "2021 | 810 | +8.7%",
+       "id": "GROW-30"
+      },
+      {
+       "kind": "Table row",
+       "text": "2022 | 870 | +7.4%",
+       "id": "GROW-31"
+      },
+      {
+       "kind": "Table row",
+       "text": "2023 | 925 | +6.3%",
+       "id": "GROW-32"
+      },
+      {
+       "kind": "Table row",
+       "text": "2024 | 990 | +7.0%",
+       "id": "GROW-33"
+      },
+      {
+       "kind": "Table row",
+       "text": "2025 | 1,060 | +7.1%",
+       "id": "GROW-34"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Illustrative sample data for a fictional company.",
+       "id": "GROW-35"
+      },
+      {
+       "kind": "Chart",
+       "text": "Bar chart of yearly sales. The numbers are in the table rows below (change those to change the chart).",
+       "auto": true,
+       "id": "—"
+      }
+     ]
+    },
+    {
+     "name": "Behind the numbers",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "What drives it",
+       "id": "GROW-36"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Behind the numbers",
+       "id": "GROW-37"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "New launches",
+       "id": "GROW-38"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "A steady pipeline of medicines, several of them introduced to the local market for the first time.",
+       "id": "GROW-39"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Wider reach",
+       "id": "GROW-40"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "More distribution partners and field staff in both major and smaller cities.",
+       "id": "GROW-41"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Lasting trust",
+       "id": "GROW-42"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Repeat prescribing and institutional supply built on consistent quality.",
+       "id": "GROW-43"
+      }
+     ]
+    }
+   ],
+   "file": "growth.html",
+   "code": "GROW",
+   "name": "Company › Growth Trend",
+   "url": "https://biomerck-pharma-site.vercel.app/growth.html"
+  },
+  {
+   "title": "Achievements | Biomerck Pharma",
+   "description": "Milestones and firsts at Biomerck Pharma: new therapies introduced, public-health programmes supported and a nationwide field force built. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Achievements",
+       "id": "ACH-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Growing fast, earning trust at every step",
+       "id": "ACH-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Despite strong competition from national and multinational companies, Biomerck has kept a firm position through innovative marketing, an educated field force and medicines doctors rely on.",
+       "id": "ACH-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Number",
+       "text": "160+",
+       "id": "ACH-04"
+      },
+      {
+       "kind": "Number label",
+       "text": "Field force personnel",
+       "id": "ACH-05"
+      },
+      {
+       "kind": "Number",
+       "text": "60+",
+       "id": "ACH-06"
+      },
+      {
+       "kind": "Number label",
+       "text": "Distribution partners",
+       "id": "ACH-07"
+      },
+      {
+       "kind": "Number",
+       "text": "4",
+       "id": "ACH-08"
+      },
+      {
+       "kind": "Number label",
+       "text": "Medicines introduced locally for the first time",
+       "id": "ACH-09"
+      },
+      {
+       "kind": "Number",
+       "text": "5",
+       "id": "ACH-10"
+      },
+      {
+       "kind": "Number label",
+       "text": "Consecutive years supporting a public-health programme",
+       "id": "ACH-11"
+      }
+     ]
+    },
+    {
+     "name": "Section 3",
+     "items": [
+      {
+       "kind": "Card / sub-heading",
+       "text": "A pioneer in new therapies",
+       "id": "ACH-12"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Recognised for introducing innovative medicines to the local market, including an injectable antibiotic combination, an IV macrolide, a high-strength polymyxin and an oral non-opioid analgesic.",
+       "id": "ACH-13"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Chosen for public-health programmes",
+       "id": "ACH-14"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Selected for five consecutive years to supply a national hepatitis-control programme, a strong endorsement of our quality assurance.",
+       "id": "ACH-15"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Trusted by institutions",
+       "id": "ACH-16"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Satisfied customers in government, private and armed-forces hospitals have helped us win both small and large tenders.",
+       "id": "ACH-17"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Nationwide footprint",
+       "id": "ACH-18"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "The distribution network and field force now reach every major city and many smaller towns.",
+       "id": "ACH-19"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Investing in people",
+       "id": "ACH-20"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Quarterly management training and continuous field-force development keep our teams sharp and credible.",
+       "id": "ACH-21"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Twenty years of growth",
+       "id": "ACH-22"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Sales have grown every year since launch. See the growth trend .",
+       "id": "ACH-23"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample achievements for a fictional company.",
+       "id": "ACH-24"
+      }
+     ]
+    }
+   ],
+   "file": "achievements.html",
+   "code": "ACH",
+   "name": "Company › Achievements",
+   "url": "https://biomerck-pharma-site.vercel.app/achievements.html"
+  },
+  {
+   "title": "Major Projects | Biomerck Pharma",
+   "description": "Institutional and public-health supply projects delivered by Biomerck Pharma for programmes, hospitals and public-sector organisations. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Major projects",
+       "id": "PROJ-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Supplying the programmes that protect public health",
+       "id": "PROJ-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "From national disease-control programmes to hospital networks, institutions trust us to deliver on time and to specification.",
+       "id": "PROJ-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Number",
+       "text": "8.2 M+",
+       "id": "PROJ-04"
+      },
+      {
+       "kind": "Number label",
+       "text": "Units supplied through major projects",
+       "id": "PROJ-05"
+      },
+      {
+       "kind": "Number",
+       "text": "16",
+       "id": "PROJ-06"
+      },
+      {
+       "kind": "Number label",
+       "text": "Major contracts delivered",
+       "id": "PROJ-07"
+      },
+      {
+       "kind": "Number",
+       "text": "9",
+       "id": "PROJ-08"
+      },
+      {
+       "kind": "Number label",
+       "text": "Programme supply years",
+       "id": "PROJ-09"
+      },
+      {
+       "kind": "Number",
+       "text": "100%",
+       "id": "PROJ-10"
+      },
+      {
+       "kind": "Number label",
+       "text": "Orders delivered to specification",
+       "id": "PROJ-11"
+      }
+     ]
+    },
+    {
+     "name": "Projects list",
+     "items": [
+      {
+       "kind": "Table header row",
+       "text": "Project | Type | Period | Units supplied",
+       "id": "PROJ-12"
+      },
+      {
+       "kind": "Table row",
+       "text": "National Hepatitis Control Programme | Public-health programme | 2006–07 | 370,000",
+       "id": "PROJ-13"
+      },
+      {
+       "kind": "Table row",
+       "text": "National Hepatitis Control Programme | Public-health programme | 2007–08 | 530,000",
+       "id": "PROJ-14"
+      },
+      {
+       "kind": "Table row",
+       "text": "National Hepatitis Control Programme | Public-health programme | 2009–10 | 628,000",
+       "id": "PROJ-15"
+      },
+      {
+       "kind": "Table row",
+       "text": "National Hepatitis Control Programme | Public-health programme | 2010–11 | 366,000",
+       "id": "PROJ-16"
+      },
+      {
+       "kind": "Table row",
+       "text": "National Hepatitis Control Programme | Public-health programme | 2011–12 | 638,000",
+       "id": "PROJ-17"
+      },
+      {
+       "kind": "Table row",
+       "text": "Provincial Hepatitis Initiative | Public-health programme | 2009–10 | 1,200,000",
+       "id": "PROJ-18"
+      },
+      {
+       "kind": "Table row",
+       "text": "Provincial Hepatitis Initiative | Public-health programme | 2012–13 | 900,000",
+       "id": "PROJ-19"
+      },
+      {
+       "kind": "Table row",
+       "text": "Provincial Hepatitis Initiative | Public-health programme | 2013–14 | 1,190,000",
+       "id": "PROJ-20"
+      },
+      {
+       "kind": "Table row",
+       "text": "Provincial Hepatitis Initiative | Public-health programme | 2014–15 | 1,160,000",
+       "id": "PROJ-21"
+      },
+      {
+       "kind": "Table row",
+       "text": "Social-security hospitals | Institutional tender | Multi-year | 300,000",
+       "id": "PROJ-22"
+      },
+      {
+       "kind": "Table row",
+       "text": "District health procurement | Institutional tender | Multi-year | 250,000",
+       "id": "PROJ-23"
+      },
+      {
+       "kind": "Table row",
+       "text": "Armed-forces hospital network | Institutional tender | Multi-year | 300,000",
+       "id": "PROJ-24"
+      },
+      {
+       "kind": "Table row",
+       "text": "Teaching hospitals group | Institutional tender | Multi-year | 150,000",
+       "id": "PROJ-25"
+      },
+      {
+       "kind": "Table row",
+       "text": "Public-sector utility medical services | Corporate healthcare | Multi-year | 100,000",
+       "id": "PROJ-26"
+      },
+      {
+       "kind": "Table row",
+       "text": "Railway medical services | Corporate healthcare | Multi-year | 90,000",
+       "id": "PROJ-27"
+      },
+      {
+       "kind": "Table row",
+       "text": "Welfare foundation hospitals | Charitable healthcare | Multi-year | 120,000",
+       "id": "PROJ-28"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample projects for a fictional company. Programme names and figures are illustrative.",
+       "id": "PROJ-29"
+      }
+     ]
+    }
+   ],
+   "file": "projects.html",
+   "code": "PROJ",
+   "name": "Company › Major Projects",
+   "url": "https://biomerck-pharma-site.vercel.app/projects.html"
+  },
+  {
+   "title": "Distribution Network | Biomerck Pharma",
+   "description": "Biomerck Pharma&#x27;s nationwide distribution network: partners in the north, centre and south following good distribution and storage practices. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Distribution network",
+       "id": "DIST-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "On the shelf wherever patients need us",
+       "id": "DIST-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "More than 60 distribution partners keep our medicines available in hospitals, clinics and pharmacies across major cities, smaller towns and remote areas.",
+       "id": "DIST-03"
+      }
+     ]
+    },
+    {
+     "name": "Three regions, one standard",
+     "items": [
+      {
+       "kind": "List item",
+       "text": "North region",
+       "id": "DIST-04"
+      },
+      {
+       "kind": "List item",
+       "text": "Central region",
+       "id": "DIST-05"
+      },
+      {
+       "kind": "List item",
+       "text": "South region",
+       "id": "DIST-06"
+      },
+      {
+       "kind": "List item",
+       "text": "Office",
+       "id": "DIST-07"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Three regions, one standard",
+       "id": "DIST-08"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Each region is managed from a regional office, with partners selected for coverage and storage capability.",
+       "id": "DIST-09"
+      },
+      {
+       "kind": "Short text",
+       "text": "North region",
+       "id": "DIST-10"
+      },
+      {
+       "kind": "Number",
+       "text": "18",
+       "id": "DIST-11"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Managed from Islamabad · covers the capital, Khyber Pakhtunkhwa and the northern areas",
+       "id": "DIST-12"
+      },
+      {
+       "kind": "Short text",
+       "text": "Central region",
+       "id": "DIST-13"
+      },
+      {
+       "kind": "Number",
+       "text": "27",
+       "id": "DIST-14"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Managed from Lahore · covers Punjab's major and secondary cities",
+       "id": "DIST-15"
+      },
+      {
+       "kind": "Short text",
+       "text": "South region",
+       "id": "DIST-16"
+      },
+      {
+       "kind": "Number",
+       "text": "15",
+       "id": "DIST-17"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Managed from Karachi · covers Sindh and Balochistan",
+       "id": "DIST-18"
+      }
+     ]
+    },
+    {
+     "name": "From our warehouse to the pharmacy shelf",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "How we protect quality",
+       "id": "DIST-19"
+      },
+      {
+       "kind": "Section heading",
+       "text": "From our warehouse to the pharmacy shelf",
+       "id": "DIST-20"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Every partner follows current Good Distribution Practices and Good Storage Practices. A Biomerck representative visits each one every month to check storage and warehousing conditions.",
+       "id": "DIST-21"
+      },
+      {
+       "kind": "List item",
+       "text": "Receive & release Shipments are checked against specifications and released by Quality Assurance.",
+       "id": "DIST-22"
+      },
+      {
+       "kind": "List item",
+       "text": "Store right Temperature, light and humidity are controlled to each product's label requirements.",
+       "id": "DIST-23"
+      },
+      {
+       "kind": "List item",
+       "text": "Deliver reliably Partners serve hospitals, clinics and pharmacies on planned routes, so supply isn't interrupted.",
+       "id": "DIST-24"
+      },
+      {
+       "kind": "List item",
+       "text": "Audit monthly On-site visits confirm storage conditions, stock rotation and record keeping.",
+       "id": "DIST-25"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample network for a fictional company. Partner counts are illustrative; city locations are approximate.",
+       "id": "DIST-26"
+      }
+     ]
+    }
+   ],
+   "file": "distribution.html",
+   "code": "DIST",
+   "name": "Company › Distribution Network",
+   "url": "https://biomerck-pharma-site.vercel.app/distribution.html"
+  },
+  {
+   "title": "Future Pipeline | Biomerck Pharma",
+   "description": "What&#x27;s next at Biomerck Pharma: upcoming medicines in registration and development across antiemetics, antibiotics, antifungals, pain relief, critical care and anesthesia. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Future pipeline",
+       "id": "PIPE-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Bringing tomorrow's treatments here first",
+       "id": "PIPE-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Many of our upcoming medicines are in final registration or launch planning. Several aren't yet available locally, and Biomerck will be the first to introduce them.",
+       "id": "PIPE-03"
+      }
+     ]
+    },
+    {
+     "name": "Where our portfolio is growing",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Upcoming areas",
+       "id": "PIPE-04"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Where our portfolio is growing",
+       "id": "PIPE-05"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Upcoming products come from both local and imported sources.",
+       "id": "PIPE-06"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Antiemetics",
+       "id": "PIPE-07"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "New options for nausea and vomiting after surgery and chemotherapy.",
+       "id": "PIPE-08"
+      },
+      {
+       "kind": "Short text",
+       "text": "Final registration",
+       "id": "PIPE-09"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Antibiotics",
+       "id": "PIPE-10"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Next-generation agents for resistant hospital infections.",
+       "id": "PIPE-11"
+      },
+      {
+       "kind": "Short text",
+       "text": "Final registration",
+       "id": "PIPE-12"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Antifungals",
+       "id": "PIPE-13"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Systemic antifungals for critically ill and immunocompromised patients.",
+       "id": "PIPE-14"
+      },
+      {
+       "kind": "Short text",
+       "text": "Late development",
+       "id": "PIPE-15"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Pain relief (NSAIDs)",
+       "id": "PIPE-16"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "New formats that extend our non-opioid pain range.",
+       "id": "PIPE-17"
+      },
+      {
+       "kind": "Short text",
+       "text": "Launch planning",
+       "id": "PIPE-18"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Vasoconstrictors",
+       "id": "PIPE-19"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Critical-care support for emergency and intensive-care units.",
+       "id": "PIPE-20"
+      },
+      {
+       "kind": "Short text",
+       "text": "Late development",
+       "id": "PIPE-21"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Anesthetics",
+       "id": "PIPE-22"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Additions to our anesthesia range for operating theatres.",
+       "id": "PIPE-23"
+      },
+      {
+       "kind": "Short text",
+       "text": "Launch planning",
+       "id": "PIPE-24"
+      }
+     ]
+    },
+    {
+     "name": "How a medicine joins our portfolio",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Our process",
+       "id": "PIPE-25"
+      },
+      {
+       "kind": "Section heading",
+       "text": "How a medicine joins our portfolio",
+       "id": "PIPE-26"
+      },
+      {
+       "kind": "List item",
+       "text": "Identify the need Doctors' feedback and market research show where patients are underserved.",
+       "id": "PIPE-27"
+      },
+      {
+       "kind": "List item",
+       "text": "Select the partner We audit manufacturers for quality systems, track record and supply capacity.",
+       "id": "PIPE-28"
+      },
+      {
+       "kind": "List item",
+       "text": "Register & test Dossiers are filed with the regulator, and products are evaluated before approval.",
+       "id": "PIPE-29"
+      },
+      {
+       "kind": "List item",
+       "text": "Launch & educate Field teams and CME programmes help healthcare professionals use the medicine well.",
+       "id": "PIPE-30"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample pipeline for a fictional company.",
+       "id": "PIPE-31"
+      }
+     ]
+    },
+    {
+     "name": "Interested in partnering on a launch?",
+     "items": [
+      {
+       "kind": "Section heading",
+       "text": "Interested in partnering on a launch?",
+       "id": "PIPE-32"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "We welcome manufacturers looking for a committed marketing partner.",
+       "id": "PIPE-33"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Talk to business development",
+       "target": "goes to Contact Us",
+       "id": "PIPE-34"
+      }
+     ]
+    }
+   ],
+   "file": "pipeline.html",
+   "code": "PIPE",
+   "name": "Company › Future Pipeline",
+   "url": "https://biomerck-pharma-site.vercel.app/pipeline.html"
+  },
+  {
+   "title": "Products | Biomerck Pharma",
+   "description": "Browse Biomerck Pharma&#x27;s 24 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Product catalogue",
+       "id": "CAT-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Medicines for every stage of care",
+       "id": "CAT-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "24 products across 9 therapy areas. Search by brand, active ingredient or condition, or filter by area.",
+       "id": "CAT-03"
+      }
+     ]
+    },
+    {
+     "name": "No products match your search",
+     "items": [
+      {
+       "kind": "Auto-generated",
+       "text": "Therapy-area filter buttons: these come from the product list. To change them, edit the product in the Products part of this document.",
+       "auto": true,
+       "id": "—"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Showing all 24 products",
+       "id": "CAT-04"
+      },
+      {
+       "kind": "Section heading",
+       "text": "No products match your search",
+       "id": "CAT-05"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Try a different word, or clear the filters.",
+       "id": "CAT-06"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Clear filters",
+       "target": "",
+       "id": "CAT-07"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Sample catalogue. Brand names are invented; product information is general and for healthcare professionals.",
+       "id": "CAT-08"
+      }
+     ]
+    }
+   ],
+   "file": "products.html",
+   "code": "CAT",
+   "name": "Products (catalogue page)",
+   "url": "https://biomerck-pharma-site.vercel.app/products.html"
+  },
+  {
+   "title": "Business Partners | Biomerck Pharma",
+   "description": "Biomerck Pharma works with audited local and international manufacturers to bring quality medicines to market, and welcomes new partners. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Business partners",
+       "id": "PART-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Trusted manufacturers, shared standards",
+       "id": "PART-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "We work with carefully audited manufacturers at home and abroad, so every medicine carrying our name meets the same high standard.",
+       "id": "PART-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Number",
+       "text": "8",
+       "id": "PART-04"
+      },
+      {
+       "kind": "Number label",
+       "text": "Local manufacturing partners",
+       "id": "PART-05"
+      },
+      {
+       "kind": "Number",
+       "text": "10",
+       "id": "PART-06"
+      },
+      {
+       "kind": "Number label",
+       "text": "International partners",
+       "id": "PART-07"
+      },
+      {
+       "kind": "Number",
+       "text": "5",
+       "id": "PART-08"
+      },
+      {
+       "kind": "Number label",
+       "text": "Countries of origin",
+       "id": "PART-09"
+      },
+      {
+       "kind": "Number",
+       "text": "100%",
+       "id": "PART-10"
+      },
+      {
+       "kind": "Number label",
+       "text": "Partners audited before onboarding",
+       "id": "PART-11"
+      }
+     ]
+    },
+    {
+     "name": "Manufacturing partners in Pakistan",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Local partners",
+       "id": "PART-12"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Manufacturing partners in Pakistan",
+       "id": "PART-13"
+      },
+      {
+       "kind": "Short text",
+       "text": "Indravo Formulations",
+       "id": "PART-14"
+      },
+      {
+       "kind": "Short text",
+       "text": "Lahore · Oral solids",
+       "id": "PART-15"
+      },
+      {
+       "kind": "Short text",
+       "text": "Cresvane Pharma",
+       "id": "PART-16"
+      },
+      {
+       "kind": "Short text",
+       "text": "Lahore · Sterile injectables",
+       "id": "PART-17"
+      },
+      {
+       "kind": "Short text",
+       "text": "Rovaline Laboratories",
+       "id": "PART-18"
+      },
+      {
+       "kind": "Short text",
+       "text": "Islamabad · Capsules",
+       "id": "PART-19"
+      },
+      {
+       "kind": "Short text",
+       "text": "Medivane Pharmaceuticals",
+       "id": "PART-20"
+      },
+      {
+       "kind": "Short text",
+       "text": "Lahore · Liquids & sachets",
+       "id": "PART-21"
+      },
+      {
+       "kind": "Short text",
+       "text": "Elkaro Pharma",
+       "id": "PART-22"
+      },
+      {
+       "kind": "Short text",
+       "text": "Karachi · Tablets",
+       "id": "PART-23"
+      },
+      {
+       "kind": "Short text",
+       "text": "Levanta Pharma",
+       "id": "PART-24"
+      },
+      {
+       "kind": "Short text",
+       "text": "Islamabad · Injectables",
+       "id": "PART-25"
+      },
+      {
+       "kind": "Short text",
+       "text": "Athriva Therapeutics",
+       "id": "PART-26"
+      },
+      {
+       "kind": "Short text",
+       "text": "Karachi · Oral solids",
+       "id": "PART-27"
+      },
+      {
+       "kind": "Short text",
+       "text": "Nurivo Nutraceuticals",
+       "id": "PART-28"
+      },
+      {
+       "kind": "Short text",
+       "text": "Lahore · Supplements",
+       "id": "PART-29"
+      }
+     ]
+    },
+    {
+     "name": "Global manufacturers we work with",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "International partners",
+       "id": "PART-30"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Global manufacturers we work with",
+       "id": "PART-31"
+      },
+      {
+       "kind": "Short text",
+       "text": "Velmora Labs",
+       "id": "PART-32"
+      },
+      {
+       "kind": "Short text",
+       "text": "China · Antibiotics",
+       "id": "PART-33"
+      },
+      {
+       "kind": "Short text",
+       "text": "Kestrayne Bio",
+       "id": "PART-34"
+      },
+      {
+       "kind": "Short text",
+       "text": "China · Biologics",
+       "id": "PART-35"
+      },
+      {
+       "kind": "Short text",
+       "text": "Aurivio Pharmatech",
+       "id": "PART-36"
+      },
+      {
+       "kind": "Short text",
+       "text": "China · Sterile powders",
+       "id": "PART-37"
+      },
+      {
+       "kind": "Short text",
+       "text": "Thalonix Therapeutics",
+       "id": "PART-38"
+      },
+      {
+       "kind": "Short text",
+       "text": "China · Immunosuppressants",
+       "id": "PART-39"
+      },
+      {
+       "kind": "Short text",
+       "text": "Solvantis Biotech",
+       "id": "PART-40"
+      },
+      {
+       "kind": "Short text",
+       "text": "China · Injectables",
+       "id": "PART-41"
+      },
+      {
+       "kind": "Short text",
+       "text": "Ostrel Lifesciences",
+       "id": "PART-42"
+      },
+      {
+       "kind": "Short text",
+       "text": "Türkiye · Critical care",
+       "id": "PART-43"
+      },
+      {
+       "kind": "Short text",
+       "text": "Marisol Health",
+       "id": "PART-44"
+      },
+      {
+       "kind": "Short text",
+       "text": "Thailand · Anesthetics",
+       "id": "PART-45"
+      },
+      {
+       "kind": "Short text",
+       "text": "Pranova Medika",
+       "id": "PART-46"
+      },
+      {
+       "kind": "Short text",
+       "text": "Indonesia · Oral solids",
+       "id": "PART-47"
+      },
+      {
+       "kind": "Short text",
+       "text": "Daravell Pharma",
+       "id": "PART-48"
+      },
+      {
+       "kind": "Short text",
+       "text": "Indonesia · Antiemetics",
+       "id": "PART-49"
+      },
+      {
+       "kind": "Short text",
+       "text": "Haluxa Pharmaceutical",
+       "id": "PART-50"
+      },
+      {
+       "kind": "Short text",
+       "text": "Italy · Nutraceuticals",
+       "id": "PART-51"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "Partner names are invented for this sample website.",
+       "id": "PART-52"
+      }
+     ]
+    },
+    {
+     "name": "Looking for a committed marketing partner?",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Become a partner",
+       "id": "PART-53"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Looking for a committed marketing partner?",
+       "id": "PART-54"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "We bring registration expertise, specialty field teams and nationwide distribution to every launch.",
+       "id": "PART-55"
+      },
+      {
+       "kind": "List item",
+       "text": "Regulatory dossier preparation and registration support",
+       "id": "PART-56"
+      },
+      {
+       "kind": "List item",
+       "text": "Dedicated field teams in nine therapy areas",
+       "id": "PART-57"
+      },
+      {
+       "kind": "List item",
+       "text": "Access to hospitals, tenders and retail pharmacies",
+       "id": "PART-58"
+      },
+      {
+       "kind": "List item",
+       "text": "Transparent reporting and pharmacovigilance",
+       "id": "PART-59"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Start a conversation",
+       "target": "goes to Contact Us (topic pre-selected)",
+       "id": "PART-60"
+      },
+      {
+       "kind": "List item",
+       "text": "Introduce Share your company and product portfolio with our business development team.",
+       "id": "PART-61"
+      },
+      {
+       "kind": "List item",
+       "text": "Evaluate We assess market fit, quality systems and regulatory status.",
+       "id": "PART-62"
+      },
+      {
+       "kind": "List item",
+       "text": "Agree We agree terms, then prepare and file registration.",
+       "id": "PART-63"
+      },
+      {
+       "kind": "List item",
+       "text": "Launch A coordinated launch with education, supply and follow-up.",
+       "id": "PART-64"
+      }
+     ]
+    }
+   ],
+   "file": "partners.html",
+   "code": "PART",
+   "name": "Partners",
+   "url": "https://biomerck-pharma-site.vercel.app/partners.html"
+  },
+  {
+   "title": "Careers | Biomerck Pharma",
+   "description": "Build your career at Biomerck Pharma. Open roles in sales, marketing, regulatory affairs and quality, plus an internship programme for students and graduates. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Careers",
+       "id": "CAR-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Do work that keeps people well",
+       "id": "CAR-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "We believe success starts with the right people. If you have the skills and mindset to improve healthcare, we would love to hear from you.",
+       "id": "CAR-03"
+      }
+     ]
+    },
+    {
+     "name": "A place to learn, grow and lead",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Why Biomerck",
+       "id": "CAR-04"
+      },
+      {
+       "kind": "Section heading",
+       "text": "A place to learn, grow and lead",
+       "id": "CAR-05"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Continuous training",
+       "id": "CAR-06"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Quarterly programmes in product science, selling and leadership.",
+       "id": "CAR-07"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Clear growth paths",
+       "id": "CAR-08"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Most of our managers started in the field and were promoted from within.",
+       "id": "CAR-09"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Health cover",
+       "id": "CAR-10"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Medical cover for you and your family, plus life insurance.",
+       "id": "CAR-11"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Recognition",
+       "id": "CAR-12"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Performance incentives and annual awards for top achievers.",
+       "id": "CAR-13"
+      }
+     ]
+    },
+    {
+     "name": "Current openings",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Open positions",
+       "id": "CAR-14"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Current openings",
+       "id": "CAR-15"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Medical Sales Representative, Antibiotics",
+       "id": "CAR-16"
+      },
+      {
+       "kind": "List item",
+       "text": "Lahore",
+       "id": "CAR-17"
+      },
+      {
+       "kind": "List item",
+       "text": "Sales",
+       "id": "CAR-18"
+      },
+      {
+       "kind": "List item",
+       "text": "Full-time",
+       "id": "CAR-19"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-20"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Area Sales Manager, Transplant Care",
+       "id": "CAR-21"
+      },
+      {
+       "kind": "List item",
+       "text": "Karachi",
+       "id": "CAR-22"
+      },
+      {
+       "kind": "List item",
+       "text": "Sales",
+       "id": "CAR-23"
+      },
+      {
+       "kind": "List item",
+       "text": "Full-time",
+       "id": "CAR-24"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-25"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Product Manager, Critical Care",
+       "id": "CAR-26"
+      },
+      {
+       "kind": "List item",
+       "text": "Lahore (Head Office)",
+       "id": "CAR-27"
+      },
+      {
+       "kind": "List item",
+       "text": "Marketing",
+       "id": "CAR-28"
+      },
+      {
+       "kind": "List item",
+       "text": "Full-time",
+       "id": "CAR-29"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-30"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Regulatory Affairs Officer",
+       "id": "CAR-31"
+      },
+      {
+       "kind": "List item",
+       "text": "Islamabad",
+       "id": "CAR-32"
+      },
+      {
+       "kind": "List item",
+       "text": "Regulatory",
+       "id": "CAR-33"
+      },
+      {
+       "kind": "List item",
+       "text": "Full-time",
+       "id": "CAR-34"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-35"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Quality Assurance Pharmacist",
+       "id": "CAR-36"
+      },
+      {
+       "kind": "List item",
+       "text": "Lahore",
+       "id": "CAR-37"
+      },
+      {
+       "kind": "List item",
+       "text": "Quality",
+       "id": "CAR-38"
+      },
+      {
+       "kind": "List item",
+       "text": "Full-time",
+       "id": "CAR-39"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-40"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Don't see your role? Send your CV to careers@biomerck.example and we'll be in touch when a suitable opening comes up.",
+       "id": "CAR-41"
+      }
+     ]
+    },
+    {
+     "name": "Start your pharma career with real experience",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Internship programme",
+       "id": "CAR-42"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Start your pharma career with real experience",
+       "id": "CAR-43"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Our internship gives students and recent graduates an immersive introduction to the pharmaceutical industry.",
+       "id": "CAR-44"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "You'll work alongside experienced professionals on real projects and get hands-on experience in:",
+       "id": "CAR-45"
+      },
+      {
+       "kind": "List item",
+       "text": "Research & development",
+       "id": "CAR-46"
+      },
+      {
+       "kind": "List item",
+       "text": "Marketing",
+       "id": "CAR-47"
+      },
+      {
+       "kind": "List item",
+       "text": "Sales",
+       "id": "CAR-48"
+      },
+      {
+       "kind": "List item",
+       "text": "Business development",
+       "id": "CAR-49"
+      },
+      {
+       "kind": "List item",
+       "text": "Regulatory affairs",
+       "id": "CAR-50"
+      },
+      {
+       "kind": "List item",
+       "text": "Quality assurance",
+       "id": "CAR-51"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Apply for an internship",
+       "target": "opens email to careers@biomerck.example",
+       "id": "CAR-52"
+      },
+      {
+       "kind": "List item",
+       "text": "Week 1 Orientation Meet the teams, learn our portfolio and quality standards.",
+       "id": "CAR-53"
+      },
+      {
+       "kind": "List item",
+       "text": "Weeks 2–6 Department rotation Spend time in two departments that match your interests.",
+       "id": "CAR-54"
+      },
+      {
+       "kind": "List item",
+       "text": "Weeks 7–8 Final project Present a project to managers, with feedback and a certificate.",
+       "id": "CAR-55"
+      }
+     ]
+    }
+   ],
+   "file": "careers.html",
+   "code": "CAR",
+   "name": "Careers",
+   "url": "https://biomerck-pharma-site.vercel.app/careers.html"
+  },
+  {
+   "title": "Events & Gallery | Biomerck Pharma",
+   "description": "News, medical education events, conferences and community health camps from Biomerck Pharma, plus a picture gallery. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Events & gallery",
+       "id": "MEDIA-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "Life at Biomerck",
+       "id": "MEDIA-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Medical education, conferences, community health camps and the people who make it all happen.",
+       "id": "MEDIA-03"
+      }
+     ]
+    },
+    {
+     "name": "Where we've been",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Recent events",
+       "id": "MEDIA-04"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Where we've been",
+       "id": "MEDIA-05"
+      },
+      {
+       "kind": "Short text",
+       "text": "12 Oct 2025",
+       "id": "MEDIA-06"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Transplant Care CME, Lahore",
+       "id": "MEDIA-07"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "A half-day update for nephrologists on immunosuppression and long-term graft care.",
+       "id": "MEDIA-08"
+      },
+      {
+       "kind": "Short text",
+       "text": "8 Jun 2025",
+       "id": "MEDIA-09"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Annual National Sales Conference",
+       "id": "MEDIA-10"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Our field teams gathered to recognise top performers and plan the year ahead.",
+       "id": "MEDIA-11"
+      },
+      {
+       "kind": "Short text",
+       "text": "22 Mar 2025",
+       "id": "MEDIA-12"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Critical Care Symposium, Karachi",
+       "id": "MEDIA-13"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Intensivists discussed antimicrobial stewardship and resistant infections.",
+       "id": "MEDIA-14"
+      },
+      {
+       "kind": "Short text",
+       "text": "14 Nov 2024",
+       "id": "MEDIA-15"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "World Diabetes Day Health Camp",
+       "id": "MEDIA-16"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Free screenings and awareness sessions for the community, run with local volunteers.",
+       "id": "MEDIA-17"
+      },
+      {
+       "kind": "Short text",
+       "text": "5 Sep 2024",
+       "id": "MEDIA-18"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "New Antiemetic Launch Meeting",
+       "id": "MEDIA-19"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Oncologists and pharmacists joined the launch of our latest antiemetic.",
+       "id": "MEDIA-20"
+      },
+      {
+       "kind": "Short text",
+       "text": "18 Feb 2024",
+       "id": "MEDIA-21"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Managers' Quarterly Training",
+       "id": "MEDIA-22"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Leadership, coaching and scientific selling workshops for regional managers.",
+       "id": "MEDIA-23"
+      }
+     ]
+    },
+    {
+     "name": "Moments we're proud of",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Picture gallery",
+       "id": "MEDIA-24"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Moments we're proud of",
+       "id": "MEDIA-25"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Select any picture to enlarge it.",
+       "id": "MEDIA-26"
+      },
+      {
+       "kind": "Short text",
+       "text": "Annual sales conference",
+       "id": "MEDIA-27"
+      },
+      {
+       "kind": "Short text",
+       "text": "Transplant care CME",
+       "id": "MEDIA-28"
+      },
+      {
+       "kind": "Short text",
+       "text": "Community health camp",
+       "id": "MEDIA-29"
+      },
+      {
+       "kind": "Short text",
+       "text": "Quality audit at a partner warehouse",
+       "id": "MEDIA-30"
+      },
+      {
+       "kind": "Short text",
+       "text": "Critical care symposium",
+       "id": "MEDIA-31"
+      },
+      {
+       "kind": "Short text",
+       "text": "Product launch meeting",
+       "id": "MEDIA-32"
+      },
+      {
+       "kind": "Short text",
+       "text": "Head office team",
+       "id": "MEDIA-33"
+      },
+      {
+       "kind": "Short text",
+       "text": "Hospital product presentation",
+       "id": "MEDIA-34"
+      },
+      {
+       "kind": "Short text",
+       "text": "Distribution partners meet",
+       "id": "MEDIA-35"
+      },
+      {
+       "kind": "Short text",
+       "text": "Internship graduation",
+       "id": "MEDIA-36"
+      },
+      {
+       "kind": "Sample-site note (remove for a real site)",
+       "text": "These are illustration placeholders, to be replaced with real event photos.",
+       "id": "MEDIA-37"
+      }
+     ]
+    }
+   ],
+   "file": "media.html",
+   "code": "MEDIA",
+   "name": "Media (Events & Gallery)",
+   "url": "https://biomerck-pharma-site.vercel.app/media.html"
+  },
+  {
+   "title": "Contact Us | Biomerck Pharma",
+   "description": "Contact Biomerck Pharma for product and medical information, institutional supply, distribution, partnerships or careers. Offices in Lahore, Karachi and Islamabad. (Sample website)",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Small label above heading",
+       "text": "Contact us",
+       "id": "CON-01"
+      },
+      {
+       "kind": "Main page heading",
+       "text": "We're here to help",
+       "id": "CON-02"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "Product questions, supply enquiries or partnership ideas: tell us what you need and the right team will get back to you within one working day.",
+       "id": "CON-03"
+      }
+     ]
+    },
+    {
+     "name": "Section 2",
+     "items": [
+      {
+       "kind": "Button (CTA)",
+       "text": "Medical information Product questions & side-effect reports",
+       "target": "opens email to medinfo@biomerck.example",
+       "id": "CON-04"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Business development Partnerships & institutional supply",
+       "target": "opens email to bd@biomerck.example",
+       "id": "CON-05"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Careers Open roles & internships",
+       "target": "goes to Careers",
+       "id": "CON-06"
+      }
+     ]
+    },
+    {
+     "name": "Send us a message",
+     "items": [
+      {
+       "kind": "Section heading",
+       "text": "Send us a message",
+       "id": "CON-07"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Fields marked are required.",
+       "id": "CON-08"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Full name *",
+       "id": "CON-09"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Email *",
+       "id": "CON-10"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Phone (optional)",
+       "id": "CON-11"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Hospital / organisation (optional)",
+       "id": "CON-12"
+      },
+      {
+       "kind": "Form field label",
+       "text": "What is it about? *",
+       "id": "CON-13"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Product (optional)",
+       "id": "CON-14"
+      },
+      {
+       "kind": "Form field label",
+       "text": "Your message *",
+       "id": "CON-15"
+      },
+      {
+       "kind": "Form field label",
+       "text": "I agree that Biomerck may use these details to reply to my enquiry.",
+       "id": "CON-16"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Send message",
+       "target": "",
+       "id": "CON-17"
+      },
+      {
+       "kind": "Paragraph",
+       "text": "Demo form: messages aren't sent anywhere yet.",
+       "id": "CON-18"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Thank you, we've got your message",
+       "id": "CON-19"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "In the live website this would reach our team, who reply within one working day. (Demo: nothing was sent.)",
+       "id": "CON-20"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Send another message",
+       "target": "",
+       "id": "CON-21"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Head Office Lahore",
+       "id": "CON-22"
+      },
+      {
+       "kind": "List item",
+       "text": "Main Boulevard, Lahore, Pakistan (sample address)",
+       "id": "CON-23"
+      },
+      {
+       "kind": "List item",
+       "text": "+92 (000) 000-0000",
+       "id": "CON-24"
+      },
+      {
+       "kind": "List item",
+       "text": "info@biomerck.example",
+       "id": "CON-25"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Regional Office Karachi",
+       "id": "CON-26"
+      },
+      {
+       "kind": "List item",
+       "text": "Shahrah-e-Faisal, Karachi, Pakistan (sample address)",
+       "id": "CON-27"
+      },
+      {
+       "kind": "List item",
+       "text": "+92 (000) 000-0001",
+       "id": "CON-28"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Regional Office Islamabad",
+       "id": "CON-29"
+      },
+      {
+       "kind": "List item",
+       "text": "Blue Area, Islamabad, Pakistan (sample address)",
+       "id": "CON-30"
+      },
+      {
+       "kind": "List item",
+       "text": "+92 (000) 000-0002",
+       "id": "CON-31"
+      },
+      {
+       "kind": "Card / sub-heading",
+       "text": "Office hours",
+       "id": "CON-32"
+      },
+      {
+       "kind": "List item",
+       "text": "Monday–Friday, 9:00 am – 5:30 pm Saturday, 9:00 am – 1:00 pm",
+       "id": "CON-33"
+      }
+     ]
+    }
+   ],
+   "file": "contact.html",
+   "code": "CON",
+   "name": "Contact Us",
+   "url": "https://biomerck-pharma-site.vercel.app/contact.html"
+  },
+  {
+   "title": "Page Not Found | Biomerck Pharma",
+   "description": "Sorry, we couldn&#x27;t find that page on the Biomerck Pharma website.",
+   "sections": [
+    {
+     "name": "Top banner",
+     "items": [
+      {
+       "kind": "Main page heading",
+       "text": "We couldn't find that page",
+       "id": "NF-01"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "The page may have moved, or the link may be mistyped. These links might help.",
+       "id": "NF-02"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Back to home",
+       "target": "goes to Home",
+       "id": "NF-03"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Browse products",
+       "target": "goes to Products (catalogue page)",
+       "id": "NF-04"
+      },
+      {
+       "kind": "Button (CTA)",
+       "text": "Contact us",
+       "target": "goes to Contact Us",
+       "id": "NF-05"
+      }
+     ]
+    }
+   ],
+   "file": "404.html",
+   "code": "NF",
+   "name": "Page Not Found (shown for broken links)",
+   "url": "https://biomerck-pharma-site.vercel.app/404.html"
+  }
+ ],
+ "products": [
+  {
+   "id": "PRD-01",
+   "url": "https://biomerck-pharma-site.vercel.app/products/cefora-s.html",
+   "fields": [
+    [
+     "Brand name",
+     "Cefora-S"
+    ],
+    [
+     "Active ingredient(s)",
+     "Cefoperazone + Sulbactam"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection (IM/IV)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 g, 2 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Synergy that stands up to resistance"
+    ],
+    [
+     "Short description",
+     "A third-generation cephalosporin paired with a beta-lactamase inhibitor, widely used as empiric therapy for serious mixed and hospital-acquired infections."
+    ],
+    [
+     "Indications (uses)",
+     "Hospital-acquired pneumonia; Intra-abdominal infections; Complicated urinary tract infections; Skin and soft-tissue infections; Surgical site infections; Bacterial septicaemia"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light. Use reconstituted solution promptly."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-02",
+   "url": "https://biomerck-pharma-site.vercel.app/products/piprazo.html",
+   "fields": [
+    [
+     "Brand name",
+     "Piprazo"
+    ],
+    [
+     "Active ingredient(s)",
+     "Piperacillin + Tazobactam"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for IV infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "2.25 g, 4.5 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Broad spectrum, extended reach"
+    ],
+    [
+     "Short description",
+     "An extended-spectrum penicillin with a beta-lactamase inhibitor, covering a wide range of Gram-positive, Gram-negative and anaerobic organisms."
+    ],
+    [
+     "Indications (uses)",
+     "Lower respiratory tract infections; Intra-abdominal infections; Febrile neutropenia; Complicated skin infections; Polymicrobial infections"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C in a dry place."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-03",
+   "url": "https://biomerck-pharma-site.vercel.app/products/azivan-iv.html",
+   "fields": [
+    [
+     "Brand name",
+     "Azivan IV"
+    ],
+    [
+     "Active ingredient(s)",
+     "Azithromycin"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for IV infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "500 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Once daily, tissue-directed action"
+    ],
+    [
+     "Short description",
+     "An intravenous macrolide with high tissue penetration and a convenient once-daily schedule for hospitalised patients."
+    ],
+    [
+     "Indications (uses)",
+     "Community-acquired pneumonia; Pelvic inflammatory disease; Atypical respiratory infections"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-04",
+   "url": "https://biomerck-pharma-site.vercel.app/products/trixone.html",
+   "fields": [
+    [
+     "Brand name",
+     "Trixone"
+    ],
+    [
+     "Active ingredient(s)",
+     "Ceftriaxone"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection (IM/IV)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "250 mg, 500 mg, 1 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "The trusted empiric choice"
+    ],
+    [
+     "Short description",
+     "A long-acting third-generation cephalosporin used across a wide range of serious bacterial infections."
+    ],
+    [
+     "Indications (uses)",
+     "Lower respiratory tract infections; Meningitis; Typhoid fever; Bone and joint infections; Surgical prophylaxis"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-05",
+   "url": "https://biomerck-pharma-site.vercel.app/products/aztrevo.html",
+   "fields": [
+    [
+     "Brand name",
+     "Aztrevo"
+    ],
+    [
+     "Active ingredient(s)",
+     "Aztreonam"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection (IM/IV)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Precision against Gram-negatives"
+    ],
+    [
+     "Short description",
+     "A monobactam focused on aerobic Gram-negative bacteria, useful when beta-lactam allergy limits other options."
+    ],
+    [
+     "Indications (uses)",
+     "Urinary tract infections; Lower respiratory tract infections; Septicaemia; Intra-abdominal infections"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-06",
+   "url": "https://biomerck-pharma-site.vercel.app/products/meronix.html",
+   "fields": [
+    [
+     "Brand name",
+     "Meronix"
+    ],
+    [
+     "Active ingredient(s)",
+     "Meropenem"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for IV injection/infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "500 mg, 1 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Carbapenem strength for critical cases"
+    ],
+    [
+     "Short description",
+     "A broad-spectrum carbapenem reserved for severe and resistant infections in hospital settings."
+    ],
+    [
+     "Indications (uses)",
+     "Nosocomial pneumonia; Complicated intra-abdominal infections; Bacterial meningitis; Febrile neutropenia"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-07",
+   "url": "https://biomerck-pharma-site.vercel.app/products/vancora.html",
+   "fields": [
+    [
+     "Brand name",
+     "Vancora"
+    ],
+    [
+     "Active ingredient(s)",
+     "Vancomycin"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for IV infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "500 mg, 1 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "A gold standard against MRSA"
+    ],
+    [
+     "Short description",
+     "A glycopeptide antibiotic for serious Gram-positive infections, including methicillin-resistant Staphylococcus aureus."
+    ],
+    [
+     "Indications (uses)",
+     "MRSA infections; Endocarditis; Bone and joint infections; Severe skin and soft-tissue infections"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-08",
+   "url": "https://biomerck-pharma-site.vercel.app/products/moxiva.html",
+   "fields": [
+    [
+     "Brand name",
+     "Moxiva"
+    ],
+    [
+     "Active ingredient(s)",
+     "Moxifloxacin"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "400 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Powerful on infection, gentle on patients"
+    ],
+    [
+     "Short description",
+     "A fourth-generation fluoroquinolone with once-daily oral dosing for respiratory and skin infections."
+    ],
+    [
+     "Indications (uses)",
+     "Community-acquired pneumonia; Acute bacterial sinusitis; Skin and skin-structure infections"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C in the original pack."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-09",
+   "url": "https://biomerck-pharma-site.vercel.app/products/colimerk.html",
+   "fields": [
+    [
+     "Brand name",
+     "Colimerk"
+    ],
+    [
+     "Active ingredient(s)",
+     "Colistimethate Sodium"
+    ],
+    [
+     "Therapy area",
+     "Antibiotics"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection, infusion or inhalation"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 MIU, 2 MIU, 4.5 MIU"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "A last line against multi-drug resistance"
+    ],
+    [
+     "Short description",
+     "A polymyxin antibiotic used for serious infections caused by multi-drug-resistant Gram-negative bacteria."
+    ],
+    [
+     "Indications (uses)",
+     "MDR Gram-negative infections; Ventilator-associated pneumonia; Respiratory infections in cystic fibrosis (inhaled)"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-10",
+   "url": "https://biomerck-pharma-site.vercel.app/products/omezol-iv.html",
+   "fields": [
+    [
+     "Brand name",
+     "Omezol IV"
+    ],
+    [
+     "Active ingredient(s)",
+     "Omeprazole Sodium"
+    ],
+    [
+     "Therapy area",
+     "Gastroenterology & Hepatology"
+    ],
+    [
+     "Dosage form",
+     "Lyophilised powder for IV injection"
+    ],
+    [
+     "Strengths / pack sizes",
+     "40 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Round-the-clock acid control"
+    ],
+    [
+     "Short description",
+     "An intravenous proton-pump inhibitor for patients who cannot take oral therapy."
+    ],
+    [
+     "Indications (uses)",
+     "Upper GI bleeding prophylaxis; Peptic ulcer disease; Stress ulcer prophylaxis; Zollinger-Ellison syndrome"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-11",
+   "url": "https://biomerck-pharma-site.vercel.app/products/ribamerk.html",
+   "fields": [
+    [
+     "Brand name",
+     "Ribamerk"
+    ],
+    [
+     "Active ingredient(s)",
+     "Ribavirin"
+    ],
+    [
+     "Therapy area",
+     "Gastroenterology & Hepatology"
+    ],
+    [
+     "Dosage form",
+     "Capsule"
+    ],
+    [
+     "Strengths / pack sizes",
+     "200 mg, 400 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Antiviral support for liver care"
+    ],
+    [
+     "Short description",
+     "A broad-spectrum antiviral used as part of combination regimens under specialist supervision."
+    ],
+    [
+     "Indications (uses)",
+     "Chronic viral hepatitis (in combination therapy); Selected viral infections as directed by a specialist"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-12",
+   "url": "https://biomerck-pharma-site.vercel.app/products/cyclomune.html",
+   "fields": [
+    [
+     "Brand name",
+     "Cyclomune"
+    ],
+    [
+     "Active ingredient(s)",
+     "Cyclosporine (microemulsion)"
+    ],
+    [
+     "Therapy area",
+     "Nephrology & Immunosuppressants"
+    ],
+    [
+     "Dosage form",
+     "Soft gelatin capsule"
+    ],
+    [
+     "Strengths / pack sizes",
+     "25 mg, 50 mg, 100 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Proven, reliable immunosuppression"
+    ],
+    [
+     "Short description",
+     "A calcineurin inhibitor in a microemulsion form designed for consistent absorption in transplant patients."
+    ],
+    [
+     "Indications (uses)",
+     "Prevention of organ rejection; Severe psoriasis; Nephrotic syndrome; Rheumatoid arthritis"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C. Keep in the blister until use."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-13",
+   "url": "https://biomerck-pharma-site.vercel.app/products/mycofen.html",
+   "fields": [
+    [
+     "Brand name",
+     "Mycofen"
+    ],
+    [
+     "Active ingredient(s)",
+     "Mycophenolate Mofetil"
+    ],
+    [
+     "Therapy area",
+     "Nephrology & Immunosuppressants"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "500 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Strengthening transplant outcomes"
+    ],
+    [
+     "Short description",
+     "An antiproliferative immunosuppressant typically combined with a calcineurin inhibitor and corticosteroids."
+    ],
+    [
+     "Indications (uses)",
+     "Prevention of kidney, heart and liver transplant rejection; Lupus nephritis (specialist use)"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C, protected from moisture."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-14",
+   "url": "https://biomerck-pharma-site.vercel.app/products/tacrovia.html",
+   "fields": [
+    [
+     "Brand name",
+     "Tacrovia"
+    ],
+    [
+     "Active ingredient(s)",
+     "Tacrolimus"
+    ],
+    [
+     "Therapy area",
+     "Nephrology & Immunosuppressants"
+    ],
+    [
+     "Dosage form",
+     "Capsule"
+    ],
+    [
+     "Strengths / pack sizes",
+     "0.5 mg, 1 mg, 5 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "The right therapy to prevent rejection"
+    ],
+    [
+     "Short description",
+     "A potent calcineurin inhibitor used as the cornerstone of many transplant regimens."
+    ],
+    [
+     "Indications (uses)",
+     "Prophylaxis of kidney, liver and heart transplant rejection; Treatment of allograft rejection"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C. Protect from moisture."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-15",
+   "url": "https://biomerck-pharma-site.vercel.app/products/isoflura.html",
+   "fields": [
+    [
+     "Brand name",
+     "Isoflura"
+    ],
+    [
+     "Active ingredient(s)",
+     "Isoflurane"
+    ],
+    [
+     "Therapy area",
+     "Anesthetics"
+    ],
+    [
+     "Dosage form",
+     "Inhalation liquid"
+    ],
+    [
+     "Strengths / pack sizes",
+     "100 ml, 250 ml"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Time-tested, theatre-trusted"
+    ],
+    [
+     "Short description",
+     "A halogenated inhalational anesthetic for the induction and maintenance of general anesthesia."
+    ],
+    [
+     "Indications (uses)",
+     "Induction of general anesthesia; Maintenance of general anesthesia"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C. Keep the bottle tightly closed."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-16",
+   "url": "https://biomerck-pharma-site.vercel.app/products/ketorel-injection.html",
+   "fields": [
+    [
+     "Brand name",
+     "Ketorel Injection"
+    ],
+    [
+     "Active ingredient(s)",
+     "Ketorolac Tromethamine"
+    ],
+    [
+     "Therapy area",
+     "Pain Relief"
+    ],
+    [
+     "Dosage form",
+     "Solution for injection"
+    ],
+    [
+     "Strengths / pack sizes",
+     "30 mg/ml"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Opioid-sparing pain control"
+    ],
+    [
+     "Short description",
+     "A potent NSAID for short-term management of moderate to severe acute pain."
+    ],
+    [
+     "Indications (uses)",
+     "Post-operative pain; Renal colic; Acute musculoskeletal pain"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C, protected from light."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-17",
+   "url": "https://biomerck-pharma-site.vercel.app/products/ketorel-tablet.html",
+   "fields": [
+    [
+     "Brand name",
+     "Ketorel Tablet"
+    ],
+    [
+     "Active ingredient(s)",
+     "Ketorolac Tromethamine"
+    ],
+    [
+     "Therapy area",
+     "Pain Relief"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "10 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Continuing relief, step-down ready"
+    ],
+    [
+     "Short description",
+     "The oral form of ketorolac, used to continue short-term analgesia after parenteral therapy."
+    ],
+    [
+     "Indications (uses)",
+     "Short-term moderate to severe acute pain; Dental and post-surgical pain"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-18",
+   "url": "https://biomerck-pharma-site.vercel.app/products/granex-injection.html",
+   "fields": [
+    [
+     "Brand name",
+     "Granex Injection"
+    ],
+    [
+     "Active ingredient(s)",
+     "Granisetron"
+    ],
+    [
+     "Therapy area",
+     "Antiemetics"
+    ],
+    [
+     "Dosage form",
+     "Solution for IV injection/infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "3 mg/3 ml"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Calm after chemotherapy"
+    ],
+    [
+     "Short description",
+     "A selective 5-HT3 receptor antagonist for preventing nausea and vomiting linked to chemotherapy and surgery."
+    ],
+    [
+     "Indications (uses)",
+     "Chemotherapy-induced nausea and vomiting; Post-operative nausea and vomiting; Radiotherapy-induced nausea"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C. Do not freeze."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-19",
+   "url": "https://biomerck-pharma-site.vercel.app/products/granex-tablet.html",
+   "fields": [
+    [
+     "Brand name",
+     "Granex Tablet"
+    ],
+    [
+     "Active ingredient(s)",
+     "Granisetron"
+    ],
+    [
+     "Therapy area",
+     "Antiemetics"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Oral antiemetic confidence"
+    ],
+    [
+     "Short description",
+     "Oral granisetron for continued control of nausea and vomiting during treatment cycles."
+    ],
+    [
+     "Indications (uses)",
+     "Chemotherapy-induced nausea and vomiting; Radiotherapy-induced nausea"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-20",
+   "url": "https://biomerck-pharma-site.vercel.app/products/urozopyr.html",
+   "fields": [
+    [
+     "Brand name",
+     "Urozopyr"
+    ],
+    [
+     "Active ingredient(s)",
+     "Phenazopyridine"
+    ],
+    [
+     "Therapy area",
+     "Urology"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "100 mg, 200 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Fast relief for urinary discomfort"
+    ],
+    [
+     "Short description",
+     "A urinary tract analgesic that soothes burning, urgency and pain while the underlying cause is treated."
+    ],
+    [
+     "Indications (uses)",
+     "Symptomatic relief of dysuria; Urinary urgency and frequency; Discomfort after urological procedures"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C. May colour urine orange-red."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-21",
+   "url": "https://biomerck-pharma-site.vercel.app/products/norvexa.html",
+   "fields": [
+    [
+     "Brand name",
+     "Norvexa"
+    ],
+    [
+     "Active ingredient(s)",
+     "Norepinephrine"
+    ],
+    [
+     "Therapy area",
+     "Critical Care"
+    ],
+    [
+     "Dosage form",
+     "Concentrate for IV infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "4 mg/4 ml"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Support when every minute counts"
+    ],
+    [
+     "Short description",
+     "A vasopressor used to restore blood pressure in acute hypotensive states in intensive care."
+    ],
+    [
+     "Indications (uses)",
+     "Septic shock; Acute hypotension; Cardiogenic shock (adjunct)"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-22",
+   "url": "https://biomerck-pharma-site.vercel.app/products/mannocran.html",
+   "fields": [
+    [
+     "Brand name",
+     "Mannocran"
+    ],
+    [
+     "Active ingredient(s)",
+     "D-Mannose + Cranberry extract + Vitamin C"
+    ],
+    [
+     "Therapy area",
+     "Nutraceuticals"
+    ],
+    [
+     "Dosage form",
+     "Sachet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "10 sachets"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "Everyday urinary tract wellbeing"
+    ],
+    [
+     "Short description",
+     "A nutritional supplement combining D-mannose, cranberry extract and vitamin C to support urinary tract health."
+    ],
+    [
+     "Indications (uses)",
+     "Urinary tract health support; Adjunct for people prone to recurrent discomfort"
+    ],
+    [
+     "Storage",
+     "Store in a cool, dry place."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-23",
+   "url": "https://biomerck-pharma-site.vercel.app/products/calvita-k.html",
+   "fields": [
+    [
+     "Brand name",
+     "Calvita-K"
+    ],
+    [
+     "Active ingredient(s)",
+     "Calcium + Vitamin D3 + Vitamin K2 + Magnesium"
+    ],
+    [
+     "Therapy area",
+     "Nutraceuticals"
+    ],
+    [
+     "Dosage form",
+     "Tablet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "30 tablets"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "Complete support for stronger bones"
+    ],
+    [
+     "Short description",
+     "An advanced bone-health formula that pairs calcium with vitamins D3 and K2 and magnesium for better utilisation."
+    ],
+    [
+     "Indications (uses)",
+     "Bone health support; Calcium and vitamin D supplementation; Pregnancy and post-menopausal nutrition (on advice)"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C in a dry place."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-24",
+   "url": "https://biomerck-pharma-site.vercel.app/products/zincora-c.html",
+   "fields": [
+    [
+     "Brand name",
+     "Zincora C"
+    ],
+    [
+     "Active ingredient(s)",
+     "Vitamin C + Zinc"
+    ],
+    [
+     "Therapy area",
+     "Nutraceuticals"
+    ],
+    [
+     "Dosage form",
+     "Effervescent sachet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1000 mg / 10 mg"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "Daily immunity in one sachet"
+    ],
+    [
+     "Short description",
+     "High-strength vitamin C with zinc to support normal immune function and recovery."
+    ],
+    [
+     "Indications (uses)",
+     "Immune support; Recovery during seasonal illness; Antioxidant support"
+    ],
+    [
+     "Storage",
+     "Store in a cool, dry place. Close tightly after use."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "name": "Antibiotics",
+   "short": "Antibiotics",
+   "desc": "Injectable and oral anti-infectives for hospital and community infections."
+  },
+  {
+   "name": "Gastroenterology & Hepatology",
+   "short": "Gastro & Liver",
+   "desc": "Acid control and liver-care therapies for in-patient and out-patient use."
+  },
+  {
+   "name": "Nephrology & Immunosuppressants",
+   "short": "Transplant Care",
+   "desc": "Proven immunosuppressive options that support transplant and renal care."
+  },
+  {
+   "name": "Anesthetics",
+   "short": "Anesthetics",
+   "desc": "Inhalational anesthesia trusted in operating theatres."
+  },
+  {
+   "name": "Pain Relief",
+   "short": "Pain Relief",
+   "desc": "Non-opioid analgesics for moderate to severe acute pain."
+  },
+  {
+   "name": "Antiemetics",
+   "short": "Antiemetics",
+   "desc": "Control of nausea and vomiting, including after chemotherapy and surgery."
+  },
+  {
+   "name": "Urology",
+   "short": "Urology",
+   "desc": "Fast symptomatic relief for urinary tract discomfort."
+  },
+  {
+   "name": "Critical Care",
+   "short": "Critical Care",
+   "desc": "Life-support medicines for intensive care and emergency settings."
+  },
+  {
+   "name": "Nutraceuticals",
+   "short": "Nutraceuticals",
+   "desc": "Science-backed supplements for everyday wellbeing."
+  }
+ ]
+}

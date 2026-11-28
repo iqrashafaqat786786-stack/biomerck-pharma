@@ -568,6 +568,8 @@ def build():
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(SRC / "assets", OUT / "assets")
+    for f in (SRC / "root").glob("*"):  # files served from the site root, e.g. .htaccess for Apache hosts
+        shutil.copy2(f, OUT / f.name)
 
     # product pack illustrations
     img_dir = OUT / "assets" / "img" / "products"

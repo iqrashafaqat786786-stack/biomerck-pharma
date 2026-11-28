@@ -1,0 +1,19 @@
+# Used only on Apache/LiteSpeed hosting (GoDaddy cPanel, Hostinger). Vercel ignores this file.
+ErrorDocument 404 /404.html
+Options -Indexes
+
+# Force HTTPS once an SSL certificate is active
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+# Cache images, styles and scripts for a week
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/svg+xml "access plus 7 days"
+  ExpiresByType image/png "access plus 7 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
