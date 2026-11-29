@@ -109,6 +109,12 @@ pipeline, careers, media). It has the real logo, the CEO photo, and contact deta
 (top bar, footer, Contact). The nationwide map comes from `NETWORK` in build.py. Product pages show only facts
 from the packs; add `indications`/`storage` to products.json only if the client supplies them.
 
+**Update 2026-11-30 (live):** contact form REMOVED at Iqra's request, so the Contact page shows detail cards only.
+There are 6 manufacturing partners, from `site.json` "partners". The top-banner photos are Mepnum, Zonactam and
+Tabozip (`hero` in build.py). Floating hero labels are hidden on phones.
+**Open items:** the Google Doc content review is outdated (the Word doc in Handover is current). Distribution
+map cities are a representative nationwide set; swap in the client's exact list if supplied.
+
 **Possible next steps:** wire the contact form to GHL; add a custom domain (see hosting guide);
 swap placeholder illustrations for real photos.
 2. About + Company pages
