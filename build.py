@@ -549,8 +549,9 @@ def page_shell(meta, body, header, footer, root, out_path):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(meta['description'])}">
 <meta property="og:image" content="{SITE_URL}/assets/img/og-image.png">
-<meta name="theme-color" content="#0E7490">
-<link rel="icon" href="{root}assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#163F5E">
+<link rel="icon" href="{root}assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{root}assets/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
