@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-LIVE = "https://biomerck-pharma-site.vercel.app"
+LIVE = "https://biomerckpharma.com"
 
 PAGES = [  # (file, code, name)
     ("index.html", "HOME", "Home"),

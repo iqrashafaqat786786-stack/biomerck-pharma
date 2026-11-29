@@ -1,5 +1,5 @@
 {
- "live": "https://biomerck-pharma-site.vercel.app",
+ "live": "https://biomerckpharma.com",
  "shared": [
   {
    "name": "Top bar (thin strip above the menu)",
@@ -694,7 +694,7 @@
    "file": "index.html",
    "code": "HOME",
    "name": "Home",
-   "url": "https://biomerck-pharma-site.vercel.app/"
+   "url": "https://biomerckpharma.com/"
   },
   {
    "title": "About Us | Biomerck Pharma",
@@ -945,7 +945,7 @@
    "file": "about.html",
    "code": "ABOUT",
    "name": "About Us",
-   "url": "https://biomerck-pharma-site.vercel.app/about.html"
+   "url": "https://biomerckpharma.com/about.html"
   },
   {
    "title": "CEO Message | Biomerck Pharma",
@@ -1090,7 +1090,7 @@
    "file": "ceo.html",
    "code": "CEO",
    "name": "CEO Message",
-   "url": "https://biomerck-pharma-site.vercel.app/ceo.html"
+   "url": "https://biomerckpharma.com/ceo.html"
   },
   {
    "title": "Our Business | Biomerck Pharma",
@@ -1301,7 +1301,7 @@
    "file": "business.html",
    "code": "BIZ",
    "name": "Our Business",
-   "url": "https://biomerck-pharma-site.vercel.app/business.html"
+   "url": "https://biomerckpharma.com/business.html"
   },
   {
    "title": "Products | Biomerck Pharma",
@@ -1363,7 +1363,7 @@
    "file": "products.html",
    "code": "CAT",
    "name": "Products (catalogue page)",
-   "url": "https://biomerck-pharma-site.vercel.app/products.html"
+   "url": "https://biomerckpharma.com/products.html"
   },
   {
    "title": "Manufacturing Partners | Biomerck Pharma",
@@ -1473,7 +1473,7 @@
    "file": "partners.html",
    "code": "PART",
    "name": "Manufacturing Partners",
-   "url": "https://biomerck-pharma-site.vercel.app/partners.html"
+   "url": "https://biomerckpharma.com/partners.html"
   },
   {
    "title": "Contact Us | Biomerck Pharma",
@@ -1568,7 +1568,7 @@
    "file": "contact.html",
    "code": "CON",
    "name": "Contact Us",
-   "url": "https://biomerck-pharma-site.vercel.app/contact.html"
+   "url": "https://biomerckpharma.com/contact.html"
   },
   {
    "title": "Page Not Found | Biomerck Pharma",
@@ -1611,13 +1611,13 @@
    "file": "404.html",
    "code": "NF",
    "name": "Page Not Found (shown for broken links)",
-   "url": "https://biomerck-pharma-site.vercel.app/404.html"
+   "url": "https://biomerckpharma.com/404.html"
   }
  ],
  "products": [
   {
    "id": "PRD-01",
-   "url": "https://biomerck-pharma-site.vercel.app/products/mepnum.html",
+   "url": "https://biomerckpharma.com/products/mepnum.html",
    "fields": [
     [
      "Brand name",
@@ -1659,7 +1659,7 @@
   },
   {
    "id": "PRD-02",
-   "url": "https://biomerck-pharma-site.vercel.app/products/tabozip.html",
+   "url": "https://biomerckpharma.com/products/tabozip.html",
    "fields": [
     [
      "Brand name",
@@ -1701,7 +1701,7 @@
   },
   {
    "id": "PRD-03",
-   "url": "https://biomerck-pharma-site.vercel.app/products/vancotech.html",
+   "url": "https://biomerckpharma.com/products/vancotech.html",
    "fields": [
     [
      "Brand name",
@@ -1743,7 +1743,7 @@
   },
   {
    "id": "PRD-04",
-   "url": "https://biomerck-pharma-site.vercel.app/products/zonactam.html",
+   "url": "https://biomerckpharma.com/products/zonactam.html",
    "fields": [
     [
      "Brand name",
@@ -1785,7 +1785,7 @@
   },
   {
    "id": "PRD-05",
-   "url": "https://biomerck-pharma-site.vercel.app/products/ceflina.html",
+   "url": "https://biomerckpharma.com/products/ceflina.html",
    "fields": [
     [
      "Brand name",
@@ -1827,7 +1827,7 @@
   },
   {
    "id": "PRD-06",
-   "url": "https://biomerck-pharma-site.vercel.app/products/gosoft.html",
+   "url": "https://biomerckpharma.com/products/gosoft.html",
    "fields": [
     [
      "Brand name",
@@ -1869,7 +1869,7 @@
   },
   {
    "id": "PRD-07",
-   "url": "https://biomerck-pharma-site.vercel.app/products/h-corita.html",
+   "url": "https://biomerckpharma.com/products/h-corita.html",
    "fields": [
     [
      "Brand name",
@@ -1911,7 +1911,7 @@
   },
   {
    "id": "PRD-08",
-   "url": "https://biomerck-pharma-site.vercel.app/products/linzovent.html",
+   "url": "https://biomerckpharma.com/products/linzovent.html",
    "fields": [
     [
      "Brand name",
@@ -1953,7 +1953,7 @@
   },
   {
    "id": "PRD-09",
-   "url": "https://biomerck-pharma-site.vercel.app/products/akxi.html",
+   "url": "https://biomerckpharma.com/products/akxi.html",
    "fields": [
     [
      "Brand name",
@@ -1995,7 +1995,7 @@
   },
   {
    "id": "PRD-10",
-   "url": "https://biomerck-pharma-site.vercel.app/products/kalgiene.html",
+   "url": "https://biomerckpharma.com/products/kalgiene.html",
    "fields": [
     [
      "Brand name",
@@ -2037,7 +2037,7 @@
   },
   {
    "id": "PRD-11",
-   "url": "https://biomerck-pharma-site.vercel.app/products/cran-mark.html",
+   "url": "https://biomerckpharma.com/products/cran-mark.html",
    "fields": [
     [
      "Brand name",
@@ -2079,7 +2079,7 @@
   },
   {
    "id": "PRD-12",
-   "url": "https://biomerck-pharma-site.vercel.app/products/k3-d.html",
+   "url": "https://biomerckpharma.com/products/k3-d.html",
    "fields": [
     [
      "Brand name",
