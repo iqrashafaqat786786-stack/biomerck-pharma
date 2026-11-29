@@ -205,6 +205,60 @@ def growth_chart():
 </details>'''
 
 
+# Nationwide distribution map: head office in Lahore connected to major cities in every province.
+NETWORK = [  # (city, lat, lon, label?)
+    ("Lahore", 31.55, 74.34, True), ("Islamabad", 33.68, 73.05, True), ("Rawalpindi", 33.60, 73.04, False),
+    ("Peshawar", 34.01, 71.58, True), ("Mardan", 34.20, 72.04, False), ("Abbottabad", 34.15, 73.21, False),
+    ("Swat", 34.77, 72.36, False), ("D.I. Khan", 31.83, 70.90, False),
+    ("Sialkot", 32.49, 74.53, False), ("Gujranwala", 32.16, 74.19, False), ("Sargodha", 32.08, 72.67, False),
+    ("Faisalabad", 31.42, 73.08, False), ("Sahiwal", 30.66, 73.10, False), ("Multan", 30.16, 71.52, True),
+    ("Bahawalpur", 29.40, 71.68, False), ("Rahim Yar Khan", 28.42, 70.30, False), ("D.G. Khan", 30.05, 70.64, False),
+    ("Sukkur", 27.70, 68.86, True), ("Larkana", 27.56, 68.21, False), ("Nawabshah", 26.24, 68.41, False),
+    ("Hyderabad", 25.40, 68.37, True), ("Karachi", 24.86, 67.00, True),
+    ("Quetta", 30.18, 67.00, True), ("Khuzdar", 27.80, 66.61, False),
+]
+PROVINCES = [("PUNJAB", 29.2, 73.3), ("SINDH", 26.6, 70.3), ("KHYBER PAKHTUNKHWA", 35.0, 71.6), ("BALOCHISTAN", 28.9, 66.4)]
+
+
+def network_map(uid="m"):
+    lon0, lon1, lat0, lat1 = 64.6, 75.6, 24.2, 35.4
+    w, h = 560, 560
+
+    def xy(lat, lon):
+        return (30 + (lon - lon0) / (lon1 - lon0) * (w - 60), 24 + (lat1 - lat) / (lat1 - lat0) * (h - 48))
+    hx, hy = xy(31.55, 74.34)
+    parts = [f'<defs><radialGradient id="{uid}-glow"><stop offset="0" stop-color="#22D3EE" stop-opacity=".35"/>'
+             f'<stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient></defs>']
+    for name, lat, lon in PROVINCES:
+        x, y = xy(lat, lon)
+        parts.append(f'<text class="map-region" x="{x:.0f}" y="{y:.0f}" text-anchor="middle">{name}</text>')
+    for i, (name, lat, lon, _) in enumerate(NETWORK):
+        if name == "Lahore":
+            continue
+        x, y = xy(lat, lon)
+        mx, my = (hx + x) / 2, (hy + y) / 2
+        dx, dy = x - hx, y - hy
+        cx, cy = mx - dy * .18, my + dx * .18  # gentle curve
+        parts.append(f'<path class="map-link" style="--d:{i * 0.06:.2f}s" d="M{hx:.1f} {hy:.1f} Q{cx:.1f} {cy:.1f} {x:.1f} {y:.1f}" pathLength="1"/>')
+    for name, lat, lon, label in NETWORK:
+        x, y = xy(lat, lon)
+        if name == "Lahore":
+            continue
+        parts.append(f'<circle class="map-city" cx="{x:.1f}" cy="{y:.1f}" r="{5.5 if label else 4}"><title>{name}</title></circle>')
+        if label:
+            anchor, dx = ("start", 10) if name in ("Hyderabad", "Sukkur", "Multan", "Islamabad") else ("end", -10)
+            parts.append(f'<text class="map-label" x="{x + dx:.1f}" y="{y + 4:.1f}" text-anchor="{anchor}">{name}</text>')
+    parts.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="34" fill="url(#{uid}-glow)"/>'
+                 f'<circle class="map-pulse" cx="{hx:.1f}" cy="{hy:.1f}" r="10"/>'
+                 f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="9" fill="#163F5E" stroke="#fff" stroke-width="3"><title>Lahore head office</title></circle>'
+                 f'<text class="map-hq" x="{hx + 14:.1f}" y="{hy + 5:.1f}">Lahore</text>'
+                 f'<text class="map-hq-sub" x="{hx + 14:.1f}" y="{hy + 20:.1f}">Head Office</text>')
+    return (f'<svg class="network-map" viewBox="0 0 {w} {h}" role="img" aria-labelledby="{uid}-title">'
+            f'<title id="{uid}-title">Nationwide distribution network: Lahore head office connected to major cities across Punjab, '
+            f'Sindh, Khyber Pakhtunkhwa and Balochistan</title>{"".join(parts)}</svg>'
+            f'<ul class="legend"><li><i class="hub"></i>Head office, Lahore</li><li><i style="background:#0891B2"></i>Cities served</li></ul>')
+
+
 def coverage_map():
     lon0, lon1, lat0, lat1 = 60.8, 76.2, 23.6, 37.0
     w, h = 520, 470
@@ -488,6 +542,65 @@ def product_page(p, cat, products, cats):
 </section>'''
 
 
+def load_site():
+    p = SRC / "data" / "site.json"
+    return json.loads(p.read_text(encoding="utf-8-sig")) if p.exists() else {}
+
+
+def socials_html(s, cls="socials"):
+    links = []
+    if s.get("linkedin"):
+        links.append(f'<a href="{esc(s["linkedin"])}" target="_blank" rel="noopener" aria-label="Biomerck Pharma on LinkedIn">{icon("linkedin")}</a>')
+    if s.get("facebook"):
+        links.append(f'<a href="{esc(s["facebook"])}" target="_blank" rel="noopener" aria-label="Biomerck Pharma on Facebook">{icon("facebook")}</a>')
+    return f'<div class="{cls}">{"".join(links)}</div>' if links else ""
+
+
+def tel(s):
+    return s.get("phone_link") or "+" + "".join(ch for ch in s.get("phone", "") if ch.isdigit())
+
+
+def contact_parts(s):
+    """Top bar, footer column and contact-page cards, built only from details that exist in site.json."""
+    phone, email, addr = s.get("phone"), s.get("email"), s.get("address")
+    left = []
+    if phone:
+        left.append(f'<a href="tel:{tel(s)}">{icon("phone")}<span>{esc(phone)}</span></a>')
+    if email:
+        left.append(f'<a href="mailto:{esc(email)}">{icon("mail")}<span>{esc(email)}</span></a>')
+    soc = socials_html(s, "topbar__social")
+    topbar = ""
+    if left or soc:
+        topbar = (f'<div class="topbar"><div class="container"><div class="topbar__contact">{"".join(left)}</div>'
+                  f'<div class="topbar__right"><span class="topbar__note">Your Health Is Our Concern</span>{soc}</div></div></div>')
+    items = []
+    map_open = f'<a href="{esc(s["map_link"])}" target="_blank" rel="noopener">' if s.get("map_link") else ""
+    map_close = "</a>" if map_open else ""
+    if addr:
+        items.append(f'<li>{icon("map-pin")}<span>{map_open}{esc(addr)}{map_close}</span></li>')
+    if phone:
+        items.append(f'<li>{icon("phone")}<a href="tel:{tel(s)}">{esc(phone)}</a></li>')
+    if email:
+        items.append(f'<li>{icon("mail")}<a href="mailto:{esc(email)}">{esc(email)}</a></li>')
+    footer = ""
+    if items or socials_html(s):
+        footer = (f'<div><h2 class="footer-title">Get in touch</h2><ul class="footer-contact">{"".join(items)}</ul>'
+                  f'{socials_html(s)}</div>')
+    cards = []
+    if addr:
+        cards.append(f'<div class="office reveal"><h3>{icon("map-pin")} Address</h3><p>{esc(addr)}</p>'
+                     + (f'<a class="link-arrow" href="{esc(s["map_link"])}" target="_blank" rel="noopener">Get directions {icon("arrow-right")}</a>' if s.get("map_link") else "")
+                     + '</div>')
+    if phone:
+        cards.append(f'<div class="office reveal"><h3>{icon("phone")} Phone</h3><p><a href="tel:{tel(s)}">{esc(phone)}</a></p></div>')
+    if email:
+        cards.append(f'<div class="office reveal"><h3>{icon("mail")} Email</h3><p><a href="mailto:{esc(email)}">{esc(email)}</a></p></div>')
+    if socials_html(s):
+        cards.append(f'<div class="office reveal"><h3>{icon("users")} Follow us</h3>{socials_html(s, "socials socials--light")}</div>')
+    info = f'<aside class="offices" aria-label="Contact details">{"".join(cards)}</aside>' if cards else ""
+    return topbar, footer, info
+
+
 def ceo_photo(root):
     """Uses src/assets/img/ceo.jpg if the client has supplied a photo, else a monogram placeholder."""
     if (SRC / "assets" / "img" / "ceo.jpg").exists():
@@ -594,14 +707,23 @@ def build():
     featured = [p for p in products if p.get("featured")]
     hero = [next(p for p in products if p["slug"] == s) for s in ("ceflina", "vancotech", "tabozip")]
 
+    topbar, footer_contact, contact_info = contact_parts(load_site())
+
     def make_ctx(root):
         return {
             "ROOT": root,
+            "TOPBAR": topbar,
+            "FOOTER_CONTACT": footer_contact,
+            "FOOTER_COLS": "4" if footer_contact else "3",
+            "CONTACT_INFO": contact_info,
+            "CONTACT_LAYOUT": "" if contact_info else " contact-layout--single",
             "YEAR": date.today().year,
             "PRODUCT_COUNT": len(products),
             "CATEGORY_COUNT": len(cats),
             "FEATURED_PRODUCTS": "\n".join(product_card(p, cats, root) for p in featured[:6]),
             "CEO_PHOTO": ceo_photo(root),
+            "NETWORK_MAP": network_map(),
+            "CITY_TOTAL": len(NETWORK),
             "NAV_DIVISIONS": "\n".join(
                 f'<li><a href="{root}products.html?category={c["id"]}">{esc(c["name"])}<span>{counts[c["id"]]} products</span></a></li>'
                 for c in data["categories"]),
