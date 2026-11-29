@@ -8,7 +8,9 @@
 |---|---|
 | **Website project folder** (everything) | `C:\Users\Iqra\Desktop\Biomerck-Pharma` |
 | **This handover folder** | `C:\Users\Iqra\Desktop\Biomerck-Pharma\Handover` |
-| **Live website** | https://biomerck-pharma-site.vercel.app |
+| **Live website (main)** | **https://biomerkpharma.com** (domain spelled without the "c"), hosted on the client's Hostinger |
+| **Preview copy** | https://biomerck-pharma-site.vercel.app (updates automatically from GitHub) |
+| **Updating Hostinger** | Claude makes a fresh `biomerck-site-upload.zip` on the Desktop → hPanel → File Manager → `public_html` → Upload → Extract (overwrite) → delete the ZIP |
 | **GitHub repository** (online copy of the code) | https://github.com/iqrashafaqat786786-stack/biomerck-pharma |
 | **Vercel** (the host that puts it online) | vercel.com → sign in with GitHub → project **biomerck-pharma-site** |
 | **Reference site we redesigned** | https://biocare.com.pk (only its page structure was used) |
