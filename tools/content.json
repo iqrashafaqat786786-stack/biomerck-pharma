@@ -6,7 +6,7 @@
    "items": [
     {
      "kind": "Short text",
-     "text": "042 3728 0385",
+     "text": "0324 2434643",
      "id": "ALL-01"
     },
     {
@@ -200,7 +200,7 @@
     },
     {
      "kind": "List item",
-     "text": "042 3728 0385",
+     "text": "0324 2434643",
      "id": "ALL-35"
     },
     {
@@ -1477,7 +1477,7 @@
   },
   {
    "title": "Contact Us | Biomerck Pharma",
-   "description": "Contact Biomerck Pharma: Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore. Phone 042 3728 0385, email biomerckpharma@yahoo.com.",
+   "description": "Contact Biomerck Pharma: Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore. Phone 0324 2434643, email biomerckpharma@yahoo.com.",
    "sections": [
     {
      "name": "Top banner",
@@ -1520,13 +1520,13 @@
       },
       {
        "kind": "Paragraph",
-       "text": "042 3728 0385",
+       "text": "0324 2434643",
        "id": "CON-07"
       },
       {
        "kind": "Button (CTA)",
        "text": "Call us",
-       "target": "calls +924237280385",
+       "target": "calls +923242434643",
        "id": "CON-08"
       },
       {
