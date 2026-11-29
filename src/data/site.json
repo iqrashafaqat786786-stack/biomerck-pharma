@@ -6,5 +6,13 @@
   "address": "Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore",
   "map_link": "https://www.google.com/maps/search/?api=1&query=Empress+Tower+46+Empress+Road+Lahore",
   "linkedin": "https://www.linkedin.com/in/biomerck-pharma-9934303b1",
-  "facebook": "https://www.facebook.com/share/1A4z4qei1R/"
+  "facebook": "https://www.facebook.com/share/1A4z4qei1R/",
+  "partners": [
+    "Bio Labs Pharmaceuticals",
+    "English Pharmaceuticals",
+    "Nicholas Pharmaceuticals",
+    "Fynk Pharmaceuticals",
+    "Wenovo Pharmaceuticals",
+    "Biomark Pharmaceuticals"
+  ]
 }

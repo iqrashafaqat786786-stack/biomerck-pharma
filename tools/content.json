@@ -590,6 +590,36 @@
        "kind": "Short text",
        "text": "Manufacturing partner",
        "id": "HOME-59"
+      },
+      {
+       "kind": "Short text",
+       "text": "Fynk Pharmaceuticals",
+       "id": "HOME-60"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "HOME-61"
+      },
+      {
+       "kind": "Short text",
+       "text": "Wenovo Pharmaceuticals",
+       "id": "HOME-62"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "HOME-63"
+      },
+      {
+       "kind": "Short text",
+       "text": "Biomark Pharmaceuticals",
+       "id": "HOME-64"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "HOME-65"
       }
      ]
     },
@@ -599,48 +629,48 @@
       {
        "kind": "List item",
        "text": "Head office, Lahore",
-       "id": "HOME-60"
-      },
-      {
-       "kind": "List item",
-       "text": "Cities served",
-       "id": "HOME-61"
-      },
-      {
-       "kind": "Small label above heading",
-       "text": "Our business",
-       "id": "HOME-62"
-      },
-      {
-       "kind": "Section heading",
-       "text": "Nationwide reach, from Lahore to every province",
-       "id": "HOME-63"
-      },
-      {
-       "kind": "Intro paragraph",
-       "text": "To ensure consistent product availability and accessibility, Biomerck Pharma operates through a nationwide distribution network across Pakistan.",
-       "id": "HOME-64"
-      },
-      {
-       "kind": "List item",
-       "text": "Sales & Marketing Excellence A dedicated and professional sales and marketing team strengthening our market presence.",
-       "id": "HOME-65"
-      },
-      {
-       "kind": "List item",
-       "text": "Institutional Business Serving both government and private healthcare institutions across Pakistan.",
        "id": "HOME-66"
       },
       {
        "kind": "List item",
-       "text": "Nationwide Distribution Network Efficient supply to hospitals, healthcare institutions, pharmacies, and other healthcare channels.",
+       "text": "Cities served",
        "id": "HOME-67"
+      },
+      {
+       "kind": "Small label above heading",
+       "text": "Our business",
+       "id": "HOME-68"
+      },
+      {
+       "kind": "Section heading",
+       "text": "Nationwide reach, from Lahore to every province",
+       "id": "HOME-69"
+      },
+      {
+       "kind": "Intro paragraph",
+       "text": "To ensure consistent product availability and accessibility, Biomerck Pharma operates through a nationwide distribution network across Pakistan.",
+       "id": "HOME-70"
+      },
+      {
+       "kind": "List item",
+       "text": "Sales & Marketing Excellence A dedicated and professional sales and marketing team strengthening our market presence.",
+       "id": "HOME-71"
+      },
+      {
+       "kind": "List item",
+       "text": "Institutional Business Serving both government and private healthcare institutions across Pakistan.",
+       "id": "HOME-72"
+      },
+      {
+       "kind": "List item",
+       "text": "Nationwide Distribution Network Efficient supply to hospitals, healthcare institutions, pharmacies, and other healthcare channels.",
+       "id": "HOME-73"
       },
       {
        "kind": "Button (CTA)",
        "text": "More about our business",
        "target": "goes to Our Business",
-       "id": "HOME-68"
+       "id": "HOME-74"
       }
      ]
     },
@@ -650,13 +680,13 @@
       {
        "kind": "Section heading",
        "text": "Biomerck Pharma — Committed to Quality, Dedicated to Healthcare.",
-       "id": "HOME-69"
+       "id": "HOME-75"
       },
       {
        "kind": "Button (CTA)",
        "text": "Contact us",
        "target": "goes to Contact Us",
-       "id": "HOME-70"
+       "id": "HOME-76"
       }
      ]
     }
@@ -1337,7 +1367,7 @@
   },
   {
    "title": "Manufacturing Partners | Biomerck Pharma",
-   "description": "Biomerck Pharma collaborates with reputable pharmaceutical manufacturers in Pakistan: Bio Labs Pharmaceuticals, English Pharmaceuticals and Nicholas Pharmaceuticals.",
+   "description": "Biomerck Pharma collaborates with reputable pharmaceutical manufacturers in Pakistan, including Bio Labs Pharmaceuticals, English Pharmaceuticals, Nicholas Pharmaceuticals, Fynk Pharmaceuticals, Wenovo Pharmaceuticals, Biomark Pharmaceuticals.",
    "sections": [
     {
      "name": "Top banner",
@@ -1403,9 +1433,39 @@
        "id": "PART-11"
       },
       {
+       "kind": "Short text",
+       "text": "Fynk Pharmaceuticals",
+       "id": "PART-12"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "PART-13"
+      },
+      {
+       "kind": "Short text",
+       "text": "Wenovo Pharmaceuticals",
+       "id": "PART-14"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "PART-15"
+      },
+      {
+       "kind": "Short text",
+       "text": "Biomark Pharmaceuticals",
+       "id": "PART-16"
+      },
+      {
+       "kind": "Short text",
+       "text": "Manufacturing partner",
+       "id": "PART-17"
+      },
+      {
        "kind": "Paragraph",
        "text": "Through these collaborations, we aim to maintain consistent product quality, reliability, and adherence to applicable pharmaceutical quality and regulatory standards.",
-       "id": "PART-12"
+       "id": "PART-18"
       }
      ]
     }

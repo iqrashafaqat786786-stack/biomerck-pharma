@@ -619,6 +619,19 @@ def contact_parts(s):
     return topbar, footer, info
 
 
+PARTNER_COLORS = ["#0E7490", "#2F64A8", "#15803D", "#6D28D9", "#B45309", "#BE185D"]
+
+
+def partner_cards(s):
+    """Manufacturing partner cards from site.json 'partners' (initials as a logo tile)."""
+    out = []
+    for i, name in enumerate(s.get("partners", [])):
+        initials = "".join(w[0] for w in name.split()[:2]).upper()
+        out.append(f'<div class="partner-card reveal"><span class="monogram" style="--m:{PARTNER_COLORS[i % len(PARTNER_COLORS)]}">{esc(initials)}</span>'
+                   f'<div><strong>{esc(name)}</strong><span>Manufacturing partner</span></div></div>')
+    return "\n".join(out)
+
+
 def ceo_photo(root):
     """Uses src/assets/img/ceo.jpg if the client has supplied a photo, else a monogram placeholder."""
     if (SRC / "assets" / "img" / "ceo.jpg").exists():
@@ -725,7 +738,8 @@ def build():
     featured = [p for p in products if p.get("featured")]
     hero = [next(p for p in products if p["slug"] == s) for s in ("ceflina", "vancotech", "tabozip")]
 
-    topbar, footer_contact, contact_info = contact_parts(load_site())
+    site_data = load_site()
+    topbar, footer_contact, contact_info = contact_parts(site_data)
 
     def make_ctx(root):
         return {
@@ -741,6 +755,8 @@ def build():
             "FEATURED_PRODUCTS": "\n".join(product_card(p, cats, root) for p in featured[:6]),
             "CEO_PHOTO": ceo_photo(root),
             "NETWORK_MAP": network_map(),
+            "PARTNER_CARDS": partner_cards(site_data),
+            "PARTNER_LIST": ", ".join(site_data.get("partners", [])),
             "CITY_TOTAL": len(NETWORK),
             "NAV_DIVISIONS": "\n".join(
                 f'<li><a href="{root}products.html?category={c["id"]}">{esc(c["name"])}<span>{counts[c["id"]]} products</span></a></li>'
