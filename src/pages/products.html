@@ -1,12 +1,12 @@
 <!--meta
-{"title": "Products", "description": "Browse Biomerck Pharma's {{PRODUCT_COUNT}} medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)", "nav": "products"}
+{"title": "Products", "description": "Biomerck Pharma's therapeutic portfolio: Critical Care & Advanced Antibiotics, General Pharmaceuticals, and Wellness & Nutraceutical divisions.", "nav": "products"}
 -->
 <section class="page-hero">
   <div class="container">
     <ol class="breadcrumb"><li><a href="{{ROOT}}index.html">Home</a></li><li aria-current="page">Products</li></ol>
-    <p class="eyebrow">Product catalogue</p>
-    <h1>Medicines for every stage of care</h1>
-    <p class="lead">{{PRODUCT_COUNT}} products in two divisions: <strong>VITALIS</strong> (General Therapeutics &amp; Wellness) and <strong>AEGIS</strong> (Critical Care &amp; Advanced Anti-Infectives). Search by brand, active ingredient or condition, or filter by division.</p>
+    <p class="eyebrow">Our therapeutic portfolio</p>
+    <h1>Specialized business divisions</h1>
+    <p class="lead">Biomerck Pharma offers a diversified product portfolio designed to address a broad spectrum of healthcare needs through its specialized business divisions.</p>
   </div>
 </section>
 
@@ -16,7 +16,7 @@
       <div class="search">
         <label for="product-search" class="visually-hidden">Search products</label>
         {{icon:search}}
-        <input id="product-search" type="search" placeholder="Search e.g. meropenem, transplant, nausea…" autocomplete="off">
+        <input id="product-search" type="search" placeholder="Search by brand or ingredient, e.g. meropenem" autocomplete="off">
       </div>
       <div class="form-filter" role="group" aria-label="Dosage form">
         <button type="button" class="seg" data-form-filter="all" aria-pressed="true">All forms</button>
@@ -24,7 +24,7 @@
         <button type="button" class="seg" data-form-filter="oral" aria-pressed="false">Oral</button>
       </div>
     </div>
-    <div class="filter-row" role="group" aria-label="Therapy area">
+    <div class="filter-row" role="group" aria-label="Division">
       {{CATEGORY_FILTERS}}
     </div>
     <p class="results-count" id="results-count" aria-live="polite">Showing all {{PRODUCT_COUNT}} products</p>
@@ -37,6 +37,5 @@
       <p>Try a different word, or clear the filters.</p>
       <button type="button" class="btn btn--ghost" id="clear-filters">Clear filters</button>
     </div>
-    <p class="sample-note">{{icon:info}} Sample catalogue. Brand names are invented; product information is general and for healthcare professionals.</p>
   </div>
 </section>

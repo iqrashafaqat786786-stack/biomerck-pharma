@@ -1,47 +1,32 @@
 <footer class="site-footer">
   <div class="container">
-    <div class="footer-grid">
+    <div class="footer-grid footer-grid--3">
       <div>
         <a class="brand" href="{{ROOT}}index.html" aria-label="Biomerck Pharma home">
           <img class="brand__mark" src="{{ROOT}}assets/img/favicon.svg" alt="" width="44" height="44">
           <span class="brand__text"><span class="brand__name">Biomerck</span><span class="brand__tag">PHARMA</span></span>
         </a>
-        <p class="footer-about">Quality medicines, made affordable. We partner with trusted manufacturers to bring proven therapies to hospitals, clinics and pharmacies nationwide.</p>
-        <div class="socials">
-          <a href="#" aria-label="Biomerck on Facebook">{{icon:facebook}}</a>
-          <a href="#" aria-label="Biomerck on LinkedIn">{{icon:linkedin}}</a>
-          <a href="#" aria-label="Biomerck on Instagram">{{icon:instagram}}</a>
-        </div>
+        <p class="footer-about">Advancing Healthcare. Delivering Quality. Building Trust.</p>
+        <p class="footer-about">Biomerck Pharma — Committed to Quality, Dedicated to Healthcare.</p>
       </div>
       <div>
         <h2 class="footer-title">Company</h2>
         <ul class="footer-links">
           <li><a href="{{ROOT}}about.html">About us</a></li>
-          <li><a href="{{ROOT}}achievements.html">Achievements</a></li>
-          <li><a href="{{ROOT}}distribution.html">Distribution network</a></li>
-          <li><a href="{{ROOT}}partners.html">Business partners</a></li>
-          <li><a href="{{ROOT}}careers.html">Careers</a></li>
-          <li><a href="{{ROOT}}media.html">Events &amp; gallery</a></li>
+          <li><a href="{{ROOT}}ceo.html">CEO message</a></li>
+          <li><a href="{{ROOT}}business.html">Our business</a></li>
+          <li><a href="{{ROOT}}partners.html">Manufacturing partners</a></li>
+          <li><a href="{{ROOT}}contact.html">Contact us</a></li>
         </ul>
       </div>
       <div>
         <h2 class="footer-title">Our divisions</h2>
         <ul class="footer-links">
-          <li><a href="{{ROOT}}products.html?category=vitalis">VITALIS: General Therapeutics &amp; Wellness</a></li>
-          <li><a href="{{ROOT}}products.html?category=aegis">AEGIS: Critical Care &amp; Anti-Infectives</a></li>
-          <li><a href="{{ROOT}}products.html">All {{PRODUCT_COUNT}} products</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="footer-title">Get in touch</h2>
-        <ul class="footer-contact">
-          <li>{{icon:map-pin}}<span>Head Office (sample address)<br>Main Boulevard, Lahore, Pakistan</span></li>
-          <li>{{icon:phone}}<a href="tel:+920000000000">+92 (000) 000-0000</a></li>
-          <li>{{icon:mail}}<a href="mailto:info@biomerck.example">info@biomerck.example</a></li>
+          {{FOOTER_DIVISIONS}}
+          <li><a href="{{ROOT}}products.html">All products</a></li>
         </ul>
       </div>
     </div>
-    <p class="footer-note"><strong>Sample website.</strong> Biomerck Pharma, its people, figures and brand names are fictional demo content. Product information is general and for healthcare professionals; always follow the advice of a qualified doctor or pharmacist.</p>
     <div class="footer-bottom">
       <span>&copy; {{YEAR}} Biomerck Pharma. All rights reserved.</span>
       <span class="footer-bottom__links"><a href="{{ROOT}}contact.html">Contact</a><a href="#top">Back to top &uarr;</a></span>

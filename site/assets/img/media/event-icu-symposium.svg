@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-hidden="true">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dc8d8d"/><stop offset=".55" stop-color="#B91C1C"/><stop offset="1" stop-color="#6f1010"/></linearGradient></defs>
-<rect width="800" height="500" fill="url(#bg)"/><circle cx="265" cy="148" r="77" fill="#fff" fill-opacity="0.1"/><circle cx="236" cy="341" r="67" fill="#fff" fill-opacity="0.05"/><circle cx="656" cy="375" r="77" fill="#fff" fill-opacity="0.05"/><circle cx="72" cy="272" r="84" fill="#fff" fill-opacity="0.1"/><circle cx="301" cy="15" r="140" fill="#fff" fill-opacity="0.05"/><circle cx="700" cy="311" r="33" fill="#fff" fill-opacity="0.07"/><circle cx="150" cy="43" r="97" fill="#fff" fill-opacity="0.07"/>
-<circle cx="400.0" cy="250.0" r="152" fill="#fff" fill-opacity=".14"/>
-<circle cx="400.0" cy="250.0" r="112" fill="#fff" fill-opacity=".18"/>
-<g transform="translate(320.0 170.0) scale(6.667)" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></g>
-</svg>

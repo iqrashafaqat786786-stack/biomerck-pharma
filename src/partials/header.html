@@ -1,12 +1,3 @@
-<div class="topbar">
-  <div class="container">
-    <div class="topbar__contact">
-      <a href="tel:+920000000000">{{icon:phone}}<span>+92 (000) 000-0000</span></a>
-      <a href="mailto:info@biomerck.example">{{icon:mail}}<span>info@biomerck.example</span></a>
-    </div>
-    <span class="topbar__note">Committed to quality, affordable healthcare</span>
-  </div>
-</div>
 <header class="site-header" id="top">
   <div class="container site-header__inner">
     <a class="brand" href="{{ROOT}}index.html" aria-label="Biomerck Pharma home">
@@ -26,35 +17,21 @@
         <li class="nav__item">
           <button class="nav__toggle" type="button" aria-expanded="false" data-nav="about">About {{icon:chevron-down}}</button>
           <ul class="dropdown">
-            <li><a href="{{ROOT}}about.html#story">Our Story<span>How we started and where we're going</span></a></li>
-            <li><a href="{{ROOT}}about.html#leadership">Leadership Message<span>A word from our CEO and MD</span></a></li>
-            <li><a href="{{ROOT}}about.html#mission">Mission, Vision &amp; Goal<span>What drives every decision</span></a></li>
-            <li><a href="{{ROOT}}about.html#objectives">Corporate Objectives<span>Our commitments to customers</span></a></li>
-            <li><a href="{{ROOT}}about.html#values">Ethics &amp; Strengths<span>How we work, and why it works</span></a></li>
-          </ul>
-        </li>
-        <li class="nav__item">
-          <button class="nav__toggle" type="button" aria-expanded="false" data-nav="company">Company {{icon:chevron-down}}</button>
-          <ul class="dropdown">
-            <li><a href="{{ROOT}}organogram.html">Organogram<span>Our team structure</span></a></li>
-            <li><a href="{{ROOT}}growth.html">Growth Trend<span>Two decades of steady growth</span></a></li>
-            <li><a href="{{ROOT}}achievements.html">Achievements<span>Milestones and firsts</span></a></li>
-            <li><a href="{{ROOT}}projects.html">Major Projects<span>Institutional and public-health supply</span></a></li>
-            <li><a href="{{ROOT}}distribution.html">Distribution Network<span>Nationwide reach</span></a></li>
-            <li><a href="{{ROOT}}pipeline.html">Future Pipeline<span>What's coming next</span></a></li>
+            <li><a href="{{ROOT}}about.html#about">About Biomerck Pharma<span>Who we are</span></a></li>
+            <li><a href="{{ROOT}}about.html#overview">Corporate Overview<span>Our company profile</span></a></li>
+            <li><a href="{{ROOT}}about.html#mission">Mission &amp; Values<span>What guides our work</span></a></li>
+            <li><a href="{{ROOT}}ceo.html">CEO Message<span>Muhammad Ahmad Javed</span></a></li>
           </ul>
         </li>
         <li class="nav__item">
           <button class="nav__toggle" type="button" aria-expanded="false" data-nav="products">Products {{icon:chevron-down}}</button>
           <ul class="dropdown">
-            <li><a href="{{ROOT}}products.html?category=vitalis">VITALIS<span>General Therapeutics &amp; Wellness</span></a></li>
-            <li><a href="{{ROOT}}products.html?category=aegis">AEGIS<span>Critical Care &amp; Advanced Anti-Infectives</span></a></li>
-            <li><a href="{{ROOT}}products.html">All products<span>Search the full catalogue</span></a></li>
+            {{NAV_DIVISIONS}}
+            <li><a href="{{ROOT}}products.html">All products<span>The full product portfolio</span></a></li>
           </ul>
         </li>
-        <li class="nav__item"><a class="nav__link" href="{{ROOT}}partners.html" data-nav="partners">Partners</a></li>
-        <li class="nav__item"><a class="nav__link" href="{{ROOT}}careers.html" data-nav="careers">Careers</a></li>
-        <li class="nav__item"><a class="nav__link" href="{{ROOT}}media.html" data-nav="media">Media</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}business.html" data-nav="business">Our Business</a></li>
+        <li class="nav__item"><a class="nav__link" href="{{ROOT}}partners.html" data-nav="partners">Manufacturing Partners</a></li>
       </ul>
       <a class="btn btn--cta btn--sm nav__cta" href="{{ROOT}}contact.html" data-nav="contact">Contact us {{icon:arrow-right}}</a>
     </nav>

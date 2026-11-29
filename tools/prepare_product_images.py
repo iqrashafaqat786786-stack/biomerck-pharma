@@ -17,8 +17,7 @@ IMAGES = {  # slug -> one or two source photos (left to right)
     "ceflina": ["ceflina"],
     "gosoft": ["gosoft"],
     "h-corita": ["h-corita-100", "h-corita-250"],
-    "ronsuc": ["ronsuc"],
-    "kalgiene": ["kalgiene-tablets", "kalgiene-syrup"],
+    "kalgiene": ["kalgiene-tablets"],
     "k3-d": ["k3-d"],
     "cran-mark": ["cran-mark"],
     "mepnum": ["mepnum"],
@@ -48,7 +47,7 @@ def fit(im, w, h):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    for old in OUT.glob("*.svg"):
+    for old in list(OUT.glob("*.svg")) + list(OUT.glob("*.jpg")):
         old.unlink()
     for slug, parts in IMAGES.items():
         if len(parts) == 1:

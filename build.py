@@ -363,7 +363,7 @@ FORM_LABEL = {"injectable": "Injectable", "oral": "Oral", "other": "Inhalation"}
 
 def catalogue_card(p, cats, root):
     cat = cats[p["category"]]
-    search = " ".join([p["name"], p["generic"], cat["name"], cat.get("division", ""), p["form"], p["tagline"], " ".join(p["indications"])]).lower()
+    search = " ".join([p["name"], p["generic"], cat["name"], cat.get("division", ""), p["form"], p.get("tagline", ""), " ".join(p.get("indications", []))]).lower()
     rx = "Rx" if p["rx"] else "OTC supplement"
     return f'''<article class="product-card" data-category="{p['category']}" data-form="{form_group(p)}" data-search="{esc(search)}">
   <a class="product-card__media" href="{root}products/{p['slug']}.html" tabindex="-1" aria-hidden="true" style="--tint:{cat['color']}">
@@ -412,31 +412,23 @@ def product_page(p, cat, products, cats):
     related = related[:3]
     idx = products.index(p)
     prev_p, next_p = products[idx - 1], products[(idx + 1) % len(products)]
-    indications = "".join(f"<li>{icon('check')}<span>{esc(x)}</span></li>" for x in p["indications"])
+    # Only factual details from the packs and the client's division text are shown.
+    # Optional fields (indications, storage) appear only if the client supplies them in products.json.
     strengths = "".join(f'<li><span class="strength">{esc(s)}</span></li>' for s in p["strengths"])
-    status = "Prescription only (Rx)" if p["rx"] else "Food supplement (no prescription needed)"
-    dose_text = ("Dose, frequency and duration depend on the condition being treated, its severity, and the patient's age, weight and kidney and liver function. "
-                 "They must be decided by the prescribing physician using the approved prescribing information.") if p["rx"] else \
-                ("Use as directed on the pack or as advised by a doctor or pharmacist. Do not exceed the recommended daily intake. "
-                 "Supplements are not a substitute for a varied diet.")
-    tabs = [
-        ("indications", "Indications", f'<h2 class="tab-panel__title">Indications</h2><p>{esc(p["name"])} is used for:</p><ul class="ind-list">{indications}</ul>'),
-        ("dosage", "Dosage", f'<h2 class="tab-panel__title">Dosage &amp; administration</h2><p>{dose_text}</p>'
-                             f'<div class="callout">{icon("info")}<p><strong>How it is given:</strong> {administration_note(p)}</p></div>'),
-        ("availability", "Availability", f'<h2 class="tab-panel__title">Availability</h2><dl class="facts">'
-                                         f'<div><dt>Dosage form</dt><dd>{esc(p["form"])}</dd></div>'
-                                         f'<div><dt>Strengths / packs</dt><dd><ul class="strengths">{strengths}</ul></dd></div>'
-                                         f'<div><dt>Status</dt><dd>{status}</dd></div>'
-                                         f'<div><dt>Supplied to</dt><dd>Hospitals, clinics and retail pharmacies nationwide</dd></div></dl>'),
-        ("storage", "Storage", f'<h2 class="tab-panel__title">Storage</h2><p>{esc(p["storage"])}</p>'
-                               f'<p>Keep out of the reach and sight of children. Do not use after the expiry date printed on the pack.</p>'),
-    ]
-    tablist = "".join(
-        f'<button type="button" role="tab" id="tab-{k}" aria-controls="panel-{k}" aria-selected="{"true" if i == 0 else "false"}" tabindex="{0 if i == 0 else -1}">{label}</button>'
-        for i, (k, label, _) in enumerate(tabs))
-    panels = "".join(
-        f'<section class="tab-panel" role="tabpanel" id="panel-{k}" aria-labelledby="tab-{k}" tabindex="0">{content}</section>'
-        for k, _, content in tabs)
+    status = "Prescription medicine" if p["rx"] else "Wellness / nutraceutical product"
+    facts = (f'<div><dt>Brand</dt><dd>{esc(p["name"])}</dd></div>'
+             f'<div><dt>Active ingredient(s)</dt><dd>{esc(p["generic"])}</dd></div>'
+             f'<div><dt>Dosage form</dt><dd>{esc(p["form"])}</dd></div>'
+             f'<div><dt>Strengths / packs</dt><dd><ul class="strengths">{strengths}</ul></dd></div>'
+             f'<div><dt>Division</dt><dd>{esc(cat.get("division", cat["name"]))}</dd></div>'
+             f'<div><dt>Type</dt><dd>{status}</dd></div>')
+    extra = ""
+    if p.get("indications"):
+        tick = icon("check")
+        items = "".join(f"<li>{tick}<span>{esc(x)}</span></li>" for x in p["indications"])
+        extra += f'<h3>Indications</h3><ul class="ind-list">{items}</ul>'
+    if p.get("storage"):
+        extra += f'<h3>Storage</h3><p>{esc(p["storage"])}</p>'
     related_html = "\n".join(product_card(q, cats, root) for q in related)
     return f'''<section class="page-hero page-hero--product">
   <div class="container">
@@ -446,15 +438,14 @@ def product_page(p, cat, products, cats):
         <img src="{root}assets/img/products/{p['slug']}.jpg" alt="{esc(p['name'])} packs" width="1200" height="900">
       </div>
       <div class="pd__info">
-        <span class="chip" style="--chip:{color}">{icon(cat['icon'], 'icon icon--sm')} {esc(cat['name'])} · {esc(cat.get('division', '').replace(' Division', ''))}</span>
+        <span class="chip" style="--chip:{color}">{icon(cat['icon'], 'icon icon--sm')} {esc(cat.get('division', cat['name']))}</span>
         <h1 class="pd__title">{esc(p['name'])}</h1>
         <p class="pd__generic">{esc(p['generic'])}</p>
-        <p class="pd__tagline">“{esc(p['tagline'])}”</p>
-        <p class="pd__summary">{esc(p['summary'])}</p>
+        <p class="pd__summary">{esc(cat.get('desc', ''))}</p>
         <ul class="pd__meta">
           <li>{icon('pill', 'icon icon--sm')} {esc(p['form'])}</li>
           <li>{icon('flask', 'icon icon--sm')} {esc(' · '.join(p['strengths']))}</li>
-          <li>{icon('file-check', 'icon icon--sm')} {'Prescription only' if p['rx'] else 'Supplement'}</li>
+          <li>{icon('file-check', 'icon icon--sm')} {status}</li>
         </ul>
         <div class="hero__actions">
           <a class="btn btn--cta" href="{root}contact.html?product={p['slug']}">Request product information {icon('arrow-right')}</a>
@@ -467,16 +458,16 @@ def product_page(p, cat, products, cats):
 
 <section class="section section--tight">
   <div class="container pd-body">
-    <div class="tabs" data-tabs>
-      <div class="tabs__list" role="tablist" aria-label="{esc(p['name'])} information">{tablist}</div>
-      {panels}
+    <div>
+      <h2>Product details</h2>
+      <dl class="facts">{facts}</dl>
+      {extra}
     </div>
     <aside class="pd-aside">
-      <div class="disclaimer">{icon('info')}<div><strong>For healthcare professionals</strong><p>This summary is general information, not medical advice. Always read the full prescribing information and follow the advice of a qualified doctor or pharmacist. Report side effects to our medical information team.</p></div></div>
+      <div class="disclaimer">{icon('info')}<div><strong>For healthcare professionals</strong><p>For full prescribing information, please contact Biomerck Pharma. Always follow the advice of a qualified doctor or pharmacist.</p></div></div>
       <div class="pd-contact">
-        <strong>Medical information</strong>
-        <a href="mailto:medinfo@biomerck.example">{icon('mail', 'icon icon--sm')} medinfo@biomerck.example</a>
-        <a href="tel:+920000000000">{icon('phone', 'icon icon--sm')} +92 (000) 000-0000</a>
+        <strong>Product enquiries</strong>
+        <a href="{root}contact.html?product={p['slug']}">{icon('mail', 'icon icon--sm')} Send an enquiry</a>
       </div>
     </aside>
   </div>
@@ -497,6 +488,13 @@ def product_page(p, cat, products, cats):
 </section>'''
 
 
+def ceo_photo(root):
+    """Uses src/assets/img/ceo.jpg if the client has supplied a photo, else a monogram placeholder."""
+    if (SRC / "assets" / "img" / "ceo.jpg").exists():
+        return f'<img class="ceo-card__photo" src="{root}assets/img/ceo.jpg" alt="Muhammad Ahmad Javed, CEO of Biomerck Pharma" width="600" height="700">'
+    return '<div class="ceo-card__photo ceo-card__photo--mono" role="img" aria-label="Photo of Muhammad Ahmad Javed (to be added)"><span>MAJ</span></div>'
+
+
 def category_card(c, items, root):
     """Division card: name, division title, description, its medicines, tagline."""
     meds = "".join(
@@ -505,7 +503,7 @@ def category_card(c, items, root):
     return f'''<article class="division-card reveal" style="--area:{c['color']}">
   <div class="division-card__head">
     <span class="area-card__icon">{icon(c['icon'])}</span>
-    <div><h3 class="division-card__name">{esc(c['name'])}</h3><p class="division-card__title">{esc(c.get('division', ''))}</p></div>
+    <div><h3 class="division-card__name division-card__name--long">{esc(c['name'])}</h3><p class="division-card__title">Division</p></div>
   </div>
   <p class="division-card__desc">{esc(c['desc'])}</p>
   <ul class="division-card__meds">{meds}</ul>
@@ -588,13 +586,6 @@ def build():
         if not (img_dir / f"{p['slug']}.jpg").exists():  # real photos, made by tools/prepare_product_images.py
             raise FileNotFoundError(f"Missing product photo for {p['slug']}: run tools/prepare_product_images.py")
 
-    media_dir = OUT / "assets" / "img" / "media"
-    media_dir.mkdir(parents=True, exist_ok=True)
-    for n, (slug, _, _, _, col, ic) in enumerate(EVENTS):
-        (media_dir / f"event-{slug}.svg").write_text(scene_svg(col, ic, n + 11, 800, 500), encoding="utf-8")
-    for n, (_, _, col, ic, wide) in enumerate(GALLERY):
-        (media_dir / f"gallery-{n + 1}.svg").write_text(scene_svg(col, ic, n + 31, 800, 600), encoding="utf-8")
-
     header_t = (SRC / "partials" / "header.html").read_text(encoding="utf-8-sig")
     footer_t = (SRC / "partials" / "footer.html").read_text(encoding="utf-8-sig")
     counts = {c: sum(1 for p in products if p["category"] == c) for c in cats}
@@ -609,16 +600,17 @@ def build():
             "PRODUCT_COUNT": len(products),
             "CATEGORY_COUNT": len(cats),
             "FEATURED_PRODUCTS": "\n".join(product_card(p, cats, root) for p in featured[:6]),
-            "GROWTH_CHART": growth_chart(),
-            "COVERAGE_MAP": coverage_map(),
-            "CITY_COUNT": len(CITIES),
+            "CEO_PHOTO": ceo_photo(root),
+            "NAV_DIVISIONS": "\n".join(
+                f'<li><a href="{root}products.html?category={c["id"]}">{esc(c["name"])}<span>{counts[c["id"]]} products</span></a></li>'
+                for c in data["categories"]),
+            "FOOTER_DIVISIONS": "\n".join(
+                f'<li><a href="{root}products.html?category={c["id"]}">{esc(c["division"])}</a></li>' for c in data["categories"]),
             "CATEGORY_CARDS": "\n".join(
                 category_card(c, [p for p in products if p["category"] == c["id"]], root) for c in data["categories"]),
             "HERO_PACKS": "\n".join(
                 f'<img class="hero-pack hero-pack--{i}" src="{root}assets/img/products/{p["slug"]}.jpg" alt="{esc(p["name"])} pack" width="1200" height="900">'
                 for i, p in enumerate(hero, 1)),
-            "EVENTS": events_html(root),
-            "GALLERY": gallery_html(root),
             "PRODUCT_OPTIONS": "\n".join(f'<option value="{p["slug"]}">{esc(p["name"])} ({esc(p["generic"])})</option>' for p in products),
             "CATALOGUE": "\n".join(catalogue_card(p, cats, root) for p in products),
             "CATEGORY_FILTERS": category_filters(data["categories"], counts, len(products)),
@@ -645,7 +637,7 @@ def build():
         cat = cats[p["category"]]
         meta = {
             "title": f"{p['name']} ({p['generic']})",
-            "description": f"{p['name']} ({p['generic']}) by Biomerck Pharma: {p['tagline'].lower()}. Indications, dosage, availability and storage.",
+            "description": f"{p['name']} ({p['generic']}) {p['form'].lower()}, {', '.join(p['strengths'])}: part of the {cat['division']} of Biomerck Pharma.",
             "nav": "products",
         }
         write(f"products/{p['slug']}.html", meta, product_page(p, cat, products, cats))

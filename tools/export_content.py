@@ -18,16 +18,10 @@ LIVE = "https://biomerck-pharma-site.vercel.app"
 PAGES = [  # (file, code, name)
     ("index.html", "HOME", "Home"),
     ("about.html", "ABOUT", "About Us"),
-    ("organogram.html", "ORG", "Company › Organogram"),
-    ("growth.html", "GROW", "Company › Growth Trend"),
-    ("achievements.html", "ACH", "Company › Achievements"),
-    ("projects.html", "PROJ", "Company › Major Projects"),
-    ("distribution.html", "DIST", "Company › Distribution Network"),
-    ("pipeline.html", "PIPE", "Company › Future Pipeline"),
+    ("ceo.html", "CEO", "CEO Message"),
+    ("business.html", "BIZ", "Our Business"),
     ("products.html", "CAT", "Products (catalogue page)"),
-    ("partners.html", "PART", "Partners"),
-    ("careers.html", "CAR", "Careers"),
-    ("media.html", "MEDIA", "Media (Events & Gallery)"),
+    ("partners.html", "PART", "Manufacturing Partners"),
     ("contact.html", "CON", "Contact Us"),
     ("404.html", "NF", "Page Not Found (shown for broken links)"),
 ]
@@ -304,8 +298,8 @@ def main():
                 ("Therapy area", cats[p["category"]]["name"]), ("Dosage form", p["form"]),
                 ("Strengths / pack sizes", ", ".join(p["strengths"])),
                 ("Prescription status", "Prescription only (Rx)" if p["rx"] else "Supplement (no prescription)"),
-                ("Tagline", p["tagline"]), ("Short description", p["summary"]),
-                ("Indications (uses)", "; ".join(p["indications"])), ("Storage", p["storage"]),
+                ("Indications (uses), optional", "; ".join(p.get("indications", [])) or "(not shown yet; add if you want them on the website)"),
+                ("Storage, optional", p.get("storage", "") or "(not shown yet; add if you want it on the website)"),
                 ("Featured on Home page?", "Yes" if p.get("featured") else "No"),
             ]})
     areas = [{"name": c["name"], "short": c.get("short", c["name"]), "desc": c["desc"]} for c in data["categories"]]
