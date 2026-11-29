@@ -102,6 +102,13 @@ drop-down in the menu. Photos: originals in `product-photos-original/`, 1200×90
 `tools/prepare_product_images.py`, with both pack sizes side by side for H-Corita, Kalgiene, Vancotech and Zonactam.
 27 pages now. The old product URLs return 404 (expected).
 
+**Update 2026-11-29 (commits 297421c → 72b4869, live): real client content.** The site now uses ONLY the
+client's text (About, Company Profile, Mission, Values, CEO profile and message, business sections, 3 divisions,
+manufacturing partners). Placeholder pages were removed (organogram, growth, achievements, projects, distribution,
+pipeline, careers, media). It has the real logo, the CEO photo, and contact details in `src/data/site.json`
+(top bar, footer, Contact). The nationwide map comes from `NETWORK` in build.py. Product pages show only facts
+from the packs; add `indications`/`storage` to products.json only if the client supplies them.
+
 **Possible next steps:** wire the contact form to GHL; add a custom domain (see hosting guide);
 swap placeholder illustrations for real photos.
 2. About + Company pages
