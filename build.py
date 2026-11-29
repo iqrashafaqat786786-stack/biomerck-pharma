@@ -736,7 +736,7 @@ def build():
     counts = {c: sum(1 for p in products if p["category"] == c) for c in cats}
 
     featured = [p for p in products if p.get("featured")]
-    hero = [next(p for p in products if p["slug"] == s) for s in ("ceflina", "vancotech", "tabozip")]
+    hero = [next(p for p in products if p["slug"] == s) for s in ("mepnum", "zonactam", "tabozip")]
 
     site_data = load_site()
     topbar, footer_contact, contact_info = contact_parts(site_data)

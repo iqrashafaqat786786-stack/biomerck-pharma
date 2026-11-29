@@ -951,6 +951,7 @@ button { font: inherit; cursor: pointer; }
 .site-footer .brand__tag { color: var(--cyan-300); }
 @media (max-width: 400px) { .brand__mark { height: 34px; } .brand__name { font-size: 1rem; } .brand__tag { font-size: .68rem; } }
 .ceo-card__photo { object-position: center 15%; }
+@media (max-width: 600px) { .hero__visual .float-card { display: none; } .hero__visual { margin-top: 8px; } }
 ul.pillars { list-style: none; margin: 0; padding: 0; }
 .container.prose { max-width: none; }
 .container.prose > * { max-width: 70ch; }
