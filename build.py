@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT_DIR = Path(__file__).parent
 SRC = ROOT_DIR / "src"
 OUT = ROOT_DIR / "site"
-SITE_URL = "https://biomerckpharma.com"  # main address (Hostinger). Vercel copy: biomerck-pharma-site.vercel.app
+SITE_URL = "https://biomerkpharma.com"  # main address (client's Hostinger domain, spelled WITHOUT the c). Vercel copy: biomerck-pharma-site.vercel.app
 BRAND = "Biomerck Pharma"
 
 # Lucide-style stroke icons (24x24). ISC-licensed shapes, simplified.

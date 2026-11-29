@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "site"
-LIVE = "https://biomerckpharma.com"
+LIVE = "https://biomerkpharma.com"
 
 PAGES = [  # (file, code, name)
     ("index.html", "HOME", "Home"),
