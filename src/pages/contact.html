@@ -1,80 +1,16 @@
 <!--meta
-{"title": "Contact Us", "description": "Contact Biomerck Pharma for product information, institutional supply, distribution and business partnership enquiries.", "nav": "contact"}
+{"title": "Contact Us", "description": "Contact Biomerck Pharma: Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore. Phone 042 3728 0385, email biomerckpharma@yahoo.com.", "nav": "contact"}
 -->
 <section class="page-hero">
   <div class="container">
     <ol class="breadcrumb"><li><a href="{{ROOT}}index.html">Home</a></li><li aria-current="page">Contact</li></ol>
     <p class="eyebrow">Contact us</p>
     <h1>Get in touch with Biomerck Pharma</h1>
-    <p class="lead">For product information, institutional supply, distribution or business partnership enquiries.</p>
   </div>
 </section>
 
 <section class="section">
-  <div class="container contact-layout{{CONTACT_LAYOUT}}">
-    <div class="form-card">
-      <form id="contact-form" novalidate>
-        <h2>Send us a message</h2>
-        <p class="form-hint" style="margin-bottom:22px">Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
-        <div class="form-grid">
-          <div class="field">
-            <label for="cf-name">Full name *</label>
-            <input id="cf-name" name="name" autocomplete="name" required aria-describedby="cf-name-err">
-            <p class="field__error" id="cf-name-err"></p>
-          </div>
-          <div class="field">
-            <label for="cf-email">Email *</label>
-            <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-err">
-            <p class="field__error" id="cf-email-err"></p>
-          </div>
-          <div class="field">
-            <label for="cf-phone">Phone <span class="opt">(optional)</span></label>
-            <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
-          </div>
-          <div class="field">
-            <label for="cf-org">Hospital / organisation <span class="opt">(optional)</span></label>
-            <input id="cf-org" name="organisation" autocomplete="organization">
-          </div>
-          <div class="field">
-            <label for="cf-topic">What is it about? *</label>
-            <select id="cf-topic" name="topic" required aria-describedby="cf-topic-err">
-              <option value="">Choose a topic</option>
-              <option value="product">Product information</option>
-              <option value="supply">Institutional supply</option>
-              <option value="distribution">Distribution</option>
-              <option value="partnership">Business partnership</option>
-              <option value="other">Something else</option>
-            </select>
-            <p class="field__error" id="cf-topic-err"></p>
-          </div>
-          <div class="field">
-            <label for="cf-product">Product <span class="opt">(optional)</span></label>
-            <select id="cf-product" name="product">
-              <option value="">Not product specific</option>
-              {{PRODUCT_OPTIONS}}
-            </select>
-          </div>
-          <div class="field field--full">
-            <label for="cf-message">Your message *</label>
-            <textarea id="cf-message" name="message" required minlength="10" aria-describedby="cf-message-err"></textarea>
-            <p class="field__error" id="cf-message-err"></p>
-          </div>
-          <div class="field field--full">
-            <label class="consent"><input type="checkbox" id="cf-consent" name="consent" required aria-describedby="cf-consent-err"> I agree that Biomerck Pharma may use these details to reply to my enquiry.</label>
-            <p class="field__error" id="cf-consent-err"></p>
-          </div>
-        </div>
-        <div class="form-actions">
-          <button class="btn btn--cta" type="submit">Send message {{icon:send}}</button>
-        </div>
-      </form>
-      <div class="form-success" id="form-success" hidden tabindex="-1">
-        <span class="float-card__icon float-card__icon--green">{{icon:check}}</span>
-        <h2>Thank you for your message</h2>
-        <p class="lead" style="margin-inline:auto">We will get back to you as soon as possible.</p>
-        <button type="button" class="btn btn--ghost" id="form-reset">Send another message</button>
-      </div>
-    </div>
+  <div class="container">
     {{CONTACT_INFO}}
   </div>
 </section>

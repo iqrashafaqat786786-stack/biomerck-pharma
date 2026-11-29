@@ -484,6 +484,14 @@ def product_page(p, cat, products, cats):
     if p.get("storage"):
         extra += f'<h3>Storage</h3><p>{esc(p["storage"])}</p>'
     related_html = "\n".join(product_card(q, cats, root) for q in related)
+    site = load_site()
+    enquiry_links = ""
+    if site.get("phone"):
+        enquiry_links += f'<a href="tel:{tel(site)}">{icon("phone", "icon icon--sm")} {esc(site["phone"])}</a>'
+    if site.get("email"):
+        enquiry_links += f'<a href="mailto:{esc(site["email"])}">{icon("mail", "icon icon--sm")} {esc(site["email"])}</a>'
+    if not enquiry_links:
+        enquiry_links = f'<a href="{root}contact.html">{icon("mail", "icon icon--sm")} Contact us</a>'
     return f'''<section class="page-hero page-hero--product">
   <div class="container">
     <ol class="breadcrumb"><li><a href="{root}index.html">Home</a></li><li><a href="{root}products.html">Products</a></li><li><a href="{root}products.html?category={cat['id']}">{esc(cat.get('short', cat['name']))}</a></li><li aria-current="page">{esc(p['name'])}</li></ol>
@@ -502,7 +510,7 @@ def product_page(p, cat, products, cats):
           <li>{icon('file-check', 'icon icon--sm')} {status}</li>
         </ul>
         <div class="hero__actions">
-          <a class="btn btn--cta" href="{root}contact.html?product={p['slug']}">Request product information {icon('arrow-right')}</a>
+          <a class="btn btn--cta" href="{root}contact.html">Contact us {icon('arrow-right')}</a>
           <a class="btn btn--ghost" href="{root}products.html?category={cat['id']}">More in {esc(cat.get('short', cat['name']))}</a>
         </div>
       </div>
@@ -521,7 +529,7 @@ def product_page(p, cat, products, cats):
       <div class="disclaimer">{icon('info')}<div><strong>For healthcare professionals</strong><p>For full prescribing information, please contact Biomerck Pharma. Always follow the advice of a qualified doctor or pharmacist.</p></div></div>
       <div class="pd-contact">
         <strong>Product enquiries</strong>
-        <a href="{root}contact.html?product={p['slug']}">{icon('mail', 'icon icon--sm')} Send an enquiry</a>
+        {enquiry_links}
       </div>
     </aside>
   </div>
@@ -587,17 +595,27 @@ def contact_parts(s):
         footer = (f'<div><h2 class="footer-title">Get in touch</h2><ul class="footer-contact">{"".join(items)}</ul>'
                   f'{socials_html(s)}</div>')
     cards = []
+
+    def card(ic, title, body, extra=""):
+        return (f'<div class="contact-card reveal"><span class="contact-card__icon">{icon(ic)}</span>'
+                f'<h2 class="contact-card__title">{title}</h2>{body}{extra}</div>')
     if addr:
-        cards.append(f'<div class="office reveal"><h3>{icon("map-pin")} Address</h3><p>{esc(addr)}</p>'
-                     + (f'<a class="link-arrow" href="{esc(s["map_link"])}" target="_blank" rel="noopener">Get directions {icon("arrow-right")}</a>' if s.get("map_link") else "")
-                     + '</div>')
+        cards.append(card("map-pin", "Head Office", f'<p class="contact-card__value">{esc(addr)}</p>',
+                          f'<a class="btn btn--sm" href="{esc(s["map_link"])}" target="_blank" rel="noopener">Get directions {icon("arrow-right")}</a>' if s.get("map_link") else ""))
     if phone:
-        cards.append(f'<div class="office reveal"><h3>{icon("phone")} Phone</h3><p><a href="tel:{tel(s)}">{esc(phone)}</a></p></div>')
+        cards.append(card("phone", "Phone", f'<p class="contact-card__value"><a href="tel:{tel(s)}">{esc(phone)}</a></p>',
+                          f'<a class="btn btn--sm btn--ghost" href="tel:{tel(s)}">Call us {icon("arrow-right")}</a>'))
     if email:
-        cards.append(f'<div class="office reveal"><h3>{icon("mail")} Email</h3><p><a href="mailto:{esc(email)}">{esc(email)}</a></p></div>')
+        cards.append(card("mail", "Email", f'<p class="contact-card__value"><a href="mailto:{esc(email)}">{esc(email)}</a></p>',
+                          f'<a class="btn btn--sm btn--ghost" href="mailto:{esc(email)}">Send an email {icon("arrow-right")}</a>'))
     if socials_html(s):
-        cards.append(f'<div class="office reveal"><h3>{icon("users")} Follow us</h3>{socials_html(s, "socials socials--light")}</div>')
-    info = f'<aside class="offices" aria-label="Contact details">{"".join(cards)}</aside>' if cards else ""
+        links = []
+        if s.get("linkedin"):
+            links.append(f'<a class="social-pill" href="{esc(s["linkedin"])}" target="_blank" rel="noopener">{icon("linkedin")} LinkedIn</a>')
+        if s.get("facebook"):
+            links.append(f'<a class="social-pill" href="{esc(s["facebook"])}" target="_blank" rel="noopener">{icon("facebook")} Facebook</a>')
+        cards.append(card("users", "Follow us", f'<div class="social-pills">{"".join(links)}</div>'))
+    info = f'<div class="contact-cards">{"".join(cards)}</div>' if cards else ""
     return topbar, footer, info
 
 

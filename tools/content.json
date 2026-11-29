@@ -1417,7 +1417,7 @@
   },
   {
    "title": "Contact Us | Biomerck Pharma",
-   "description": "Contact Biomerck Pharma for product information, institutional supply, distribution and business partnership enquiries.",
+   "description": "Contact Biomerck Pharma: Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore. Phone 042 3728 0385, email biomerckpharma@yahoo.com.",
    "sections": [
     {
      "name": "Top banner",
@@ -1431,129 +1431,76 @@
        "kind": "Main page heading",
        "text": "Get in touch with Biomerck Pharma",
        "id": "CON-02"
-      },
-      {
-       "kind": "Intro paragraph",
-       "text": "For product information, institutional supply, distribution or business partnership enquiries.",
-       "id": "CON-03"
       }
      ]
     },
     {
-     "name": "Send us a message",
+     "name": "Head Office",
      "items": [
       {
        "kind": "Section heading",
-       "text": "Send us a message",
-       "id": "CON-04"
-      },
-      {
-       "kind": "Paragraph",
-       "text": "Fields marked are required.",
-       "id": "CON-05"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Full name *",
-       "id": "CON-06"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Email *",
-       "id": "CON-07"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Phone (optional)",
-       "id": "CON-08"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Hospital / organisation (optional)",
-       "id": "CON-09"
-      },
-      {
-       "kind": "Form field label",
-       "text": "What is it about? *",
-       "id": "CON-10"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Product (optional)",
-       "id": "CON-11"
-      },
-      {
-       "kind": "Form field label",
-       "text": "Your message *",
-       "id": "CON-12"
-      },
-      {
-       "kind": "Form field label",
-       "text": "I agree that Biomerck Pharma may use these details to reply to my enquiry.",
-       "id": "CON-13"
-      },
-      {
-       "kind": "Button (CTA)",
-       "text": "Send message",
-       "target": "",
-       "id": "CON-14"
-      },
-      {
-       "kind": "Section heading",
-       "text": "Thank you for your message",
-       "id": "CON-15"
-      },
-      {
-       "kind": "Intro paragraph",
-       "text": "We will get back to you as soon as possible.",
-       "id": "CON-16"
-      },
-      {
-       "kind": "Button (CTA)",
-       "text": "Send another message",
-       "target": "",
-       "id": "CON-17"
-      },
-      {
-       "kind": "Card / sub-heading",
-       "text": "Address",
-       "id": "CON-18"
+       "text": "Head Office",
+       "id": "CON-03"
       },
       {
        "kind": "Paragraph",
        "text": "Office No. 14, 3rd Floor, Empress Tower, 46 Empress Road, Lahore",
-       "id": "CON-19"
+       "id": "CON-04"
       },
       {
        "kind": "Button (CTA)",
        "text": "Get directions",
        "target": "goes to https://www.google.com/maps/search/",
-       "id": "CON-20"
+       "id": "CON-05"
       },
       {
-       "kind": "Card / sub-heading",
+       "kind": "Section heading",
        "text": "Phone",
-       "id": "CON-21"
+       "id": "CON-06"
       },
       {
        "kind": "Paragraph",
        "text": "042 3728 0385",
-       "id": "CON-22"
+       "id": "CON-07"
       },
       {
-       "kind": "Card / sub-heading",
+       "kind": "Button (CTA)",
+       "text": "Call us",
+       "target": "calls +924237280385",
+       "id": "CON-08"
+      },
+      {
+       "kind": "Section heading",
        "text": "Email",
-       "id": "CON-23"
+       "id": "CON-09"
       },
       {
        "kind": "Paragraph",
        "text": "biomerckpharma@yahoo.com",
-       "id": "CON-24"
+       "id": "CON-10"
       },
       {
-       "kind": "Card / sub-heading",
+       "kind": "Button (CTA)",
+       "text": "Send an email",
+       "target": "opens email to biomerckpharma@yahoo.com",
+       "id": "CON-11"
+      },
+      {
+       "kind": "Section heading",
        "text": "Follow us",
-       "id": "CON-25"
+       "id": "CON-12"
+      },
+      {
+       "kind": "Link",
+       "text": "LinkedIn",
+       "target": "goes to https://www.linkedin.com/in/biomerck-pharma-9934303b1",
+       "id": "CON-13"
+      },
+      {
+       "kind": "Link",
+       "text": "Facebook",
+       "target": "goes to https://www.facebook.com/share/1A4z4qei1R/",
+       "id": "CON-14"
       }
      ]
     }
