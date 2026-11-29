@@ -95,6 +95,13 @@ Live-only bug found and fixed (commit 4793a04): the header's backdrop-filter tra
 inside the header. Mobile header is now solid white. Don't add backdrop-filter to any ancestor of
 `#site-nav` on mobile.
 
+**Update 2026-11-29 (commit ee9db16, live):** the 24 invented products were replaced by the client's 13 real
+products (photos supplied over WhatsApp), grouped into two divisions, VITALIS (7) and AEGIS (6). These are
+`categories` in products.json, with `division` and `tagline` fields. Home shows two division cards; Products is a
+drop-down in the menu. Photos: originals in `product-photos-original/`, 1200×900 web versions made by
+`tools/prepare_product_images.py`, with both pack sizes side by side for H-Corita, Kalgiene, Vancotech and Zonactam.
+27 pages now. The old product URLs return 404 (expected).
+
 **Possible next steps:** wire the contact form to GHL; add a custom domain (see hosting guide);
 swap placeholder illustrations for real photos.
 2. About + Company pages
