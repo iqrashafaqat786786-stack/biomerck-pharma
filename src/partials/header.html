@@ -44,7 +44,14 @@
             <li><a href="{{ROOT}}pipeline.html">Future Pipeline<span>What's coming next</span></a></li>
           </ul>
         </li>
-        <li class="nav__item"><a class="nav__link" href="{{ROOT}}products.html" data-nav="products">Products</a></li>
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" data-nav="products">Products {{icon:chevron-down}}</button>
+          <ul class="dropdown">
+            <li><a href="{{ROOT}}products.html?category=vitalis">VITALIS<span>General Therapeutics &amp; Wellness</span></a></li>
+            <li><a href="{{ROOT}}products.html?category=aegis">AEGIS<span>Critical Care &amp; Advanced Anti-Infectives</span></a></li>
+            <li><a href="{{ROOT}}products.html">All products<span>Search the full catalogue</span></a></li>
+          </ul>
+        </li>
         <li class="nav__item"><a class="nav__link" href="{{ROOT}}partners.html" data-nav="partners">Partners</a></li>
         <li class="nav__item"><a class="nav__link" href="{{ROOT}}careers.html" data-nav="careers">Careers</a></li>
         <li class="nav__item"><a class="nav__link" href="{{ROOT}}media.html" data-nav="media">Media</a></li>

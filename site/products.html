@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Products | Biomerck Pharma</title>
-<meta name="description" content="Browse Biomerck Pharma&#x27;s 24 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)">
+<meta name="description" content="Browse Biomerck Pharma&#x27;s 13 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)">
 <link rel="canonical" href="https://biomerck-pharma-site.vercel.app/products.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Biomerck Pharma">
 <meta property="og:title" content="Products | Biomerck Pharma">
-<meta property="og:description" content="Browse Biomerck Pharma&#x27;s 24 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)">
+<meta property="og:description" content="Browse Biomerck Pharma&#x27;s 13 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)">
 <meta property="og:image" content="https://biomerck-pharma-site.vercel.app/assets/img/og-image.png">
 <meta name="theme-color" content="#0E7490">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -66,7 +66,14 @@
             <li><a href="pipeline.html">Future Pipeline<span>What's coming next</span></a></li>
           </ul>
         </li>
-        <li class="nav__item"><a class="nav__link" href="products.html" data-nav="products" aria-current="page">Products</a></li>
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" data-nav="products" aria-current="page">Products <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <ul class="dropdown">
+            <li><a href="products.html?category=vitalis">VITALIS<span>General Therapeutics &amp; Wellness</span></a></li>
+            <li><a href="products.html?category=aegis">AEGIS<span>Critical Care &amp; Advanced Anti-Infectives</span></a></li>
+            <li><a href="products.html">All products<span>Search the full catalogue</span></a></li>
+          </ul>
+        </li>
         <li class="nav__item"><a class="nav__link" href="partners.html" data-nav="partners">Partners</a></li>
         <li class="nav__item"><a class="nav__link" href="careers.html" data-nav="careers">Careers</a></li>
         <li class="nav__item"><a class="nav__link" href="media.html" data-nav="media">Media</a></li>
@@ -82,7 +89,7 @@
     <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Products</li></ol>
     <p class="eyebrow">Product catalogue</p>
     <h1>Medicines for every stage of care</h1>
-    <p class="lead">24 products across 9 therapy areas. Search by brand, active ingredient or condition, or filter by area.</p>
+    <p class="lead">13 products in two divisions: <strong>VITALIS</strong> (General Therapeutics &amp; Wellness) and <strong>AEGIS</strong> (Critical Care &amp; Advanced Anti-Infectives). Search by brand, active ingredient or condition, or filter by division.</p>
   </div>
 </section>
 
@@ -101,305 +108,166 @@
       </div>
     </div>
     <div class="filter-row" role="group" aria-label="Therapy area">
-      <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All <span>24</span></button>
-<button type="button" class="filter-chip" data-filter="antibiotics" aria-pressed="false" style="--chip:#0E7490">Antibiotics <span>9</span></button>
-<button type="button" class="filter-chip" data-filter="gastro" aria-pressed="false" style="--chip:#0F766E">Gastro &amp; Liver <span>2</span></button>
-<button type="button" class="filter-chip" data-filter="nephro" aria-pressed="false" style="--chip:#1D4ED8">Transplant Care <span>3</span></button>
-<button type="button" class="filter-chip" data-filter="anesthetics" aria-pressed="false" style="--chip:#6D28D9">Anesthetics <span>1</span></button>
-<button type="button" class="filter-chip" data-filter="pain" aria-pressed="false" style="--chip:#B45309">Pain Relief <span>2</span></button>
-<button type="button" class="filter-chip" data-filter="antiemetic" aria-pressed="false" style="--chip:#0369A1">Antiemetics <span>2</span></button>
-<button type="button" class="filter-chip" data-filter="urology" aria-pressed="false" style="--chip:#BE185D">Urology <span>1</span></button>
-<button type="button" class="filter-chip" data-filter="critical" aria-pressed="false" style="--chip:#B91C1C">Critical Care <span>1</span></button>
-<button type="button" class="filter-chip" data-filter="nutra" aria-pressed="false" style="--chip:#15803D">Nutraceuticals <span>3</span></button>
+      <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All <span>13</span></button>
+<button type="button" class="filter-chip" data-filter="vitalis" aria-pressed="false" style="--chip:#1A7F73">VITALIS <span>7</span></button>
+<button type="button" class="filter-chip" data-filter="aegis" aria-pressed="false" style="--chip:#2F64A8">AEGIS <span>6</span></button>
     </div>
-    <p class="results-count" id="results-count" aria-live="polite">Showing all 24 products</p>
+    <p class="results-count" id="results-count" aria-live="polite">Showing all 13 products</p>
     <div class="product-grid" id="catalogue">
-      <article class="product-card" data-category="antibiotics" data-form="injectable" data-search="cefora-s cefoperazone + sulbactam antibiotics powder for injection (im/iv) synergy that stands up to resistance hospital-acquired pneumonia intra-abdominal infections complicated urinary tract infections skin and soft-tissue infections surgical site infections bacterial septicaemia">
-  <a class="product-card__media" href="products/cefora-s.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/cefora-s.svg" alt="" width="400" height="300" loading="lazy">
+      <article class="product-card" data-category="vitalis" data-form="injectable" data-search="ceflina ceftriaxone vitalis general therapeutics &amp; wellness division powder for injection (iv) the trusted empiric choice lower respiratory tract infections bacterial meningitis typhoid fever complicated urinary tract infections bone and joint infections surgical prophylaxis">
+  <a class="product-card__media" href="products/ceflina.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/ceflina.jpg" alt="" width="1200" height="900" loading="lazy">
   </a>
   <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/cefora-s.html">Cefora-S</a></h3>
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/ceflina.html">Ceflina</a></h3>
+    <p class="product-card__generic">Ceftriaxone</p>
+    <p class="product-card__meta">Powder for injection (IV) · 1 g</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="injectable" data-search="gosoft omeprazole (bp) vitalis general therapeutics &amp; wellness division lyophilised powder for iv injection &amp; infusion round-the-clock acid control prophylaxis of upper gi bleeding peptic ulcer disease stress ulcer prophylaxis in critical care reflux oesophagitis when oral therapy isn&#x27;t possible zollinger-ellison syndrome">
+  <a class="product-card__media" href="products/gosoft.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/gosoft.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/gosoft.html">GoSoft</a></h3>
+    <p class="product-card__generic">Omeprazole (BP)</p>
+    <p class="product-card__meta">Lyophilised powder for IV injection &amp; infusion · 40 mg (1 vial + solvent)</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="injectable" data-search="h-corita hydrocortisone sodium succinate (usp) vitalis general therapeutics &amp; wellness division powder for injection (iv/im) rapid corticosteroid support acute adrenal insufficiency severe allergic reactions and anaphylaxis (adjunct) acute severe asthma shock unresponsive to standard therapy (adjunct) severe inflammatory and dermatological conditions">
+  <a class="product-card__media" href="products/h-corita.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/h-corita.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/h-corita.html">H-Corita</a></h3>
+    <p class="product-card__generic">Hydrocortisone Sodium Succinate (USP)</p>
+    <p class="product-card__meta">Powder for injection (IV/IM) · 100 mg, 250 mg</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="injectable" data-search="ronsuc iron sucrose vitalis general therapeutics &amp; wellness division solution for iv injection iron replenishment, delivered directly iron deficiency anaemia when oral iron is unsuitable iron deficiency in chronic kidney disease iron deficiency in pregnancy (2nd and 3rd trimester, under specialist care) rapid iron replacement before surgery">
+  <a class="product-card__media" href="products/ronsuc.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/ronsuc.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/ronsuc.html">Ronsuc</a></h3>
+    <p class="product-card__generic">Iron Sucrose</p>
+    <p class="product-card__meta">Solution for IV injection · 100 mg/5 ml × 5 ampoules</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="oral" data-search="kalgiene red algae calcium + vitamin d3 + vitamin k + magnesium vitalis general therapeutics &amp; wellness division tablets &amp; oral suspension for bone, muscle &amp; nerve health calcium and vitamin d supplementation bone and teeth health muscle and nerve function nutritional support in pregnancy, lactation and older age (on advice)">
+  <a class="product-card__media" href="products/kalgiene.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/kalgiene.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/kalgiene.html">Kalgiene</a></h3>
+    <p class="product-card__generic">Red Algae Calcium + Vitamin D3 + Vitamin K + Magnesium</p>
+    <p class="product-card__meta">Tablets &amp; oral suspension · 20 tablets, 120 ml suspension</p>
+    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="oral" data-search="k3-d vitamin d3 200,000 iu + vitamin k2 50 mcg vitalis general therapeutics &amp; wellness division softgel a daily burst of sunshine vitamin d deficiency (as directed by a healthcare professional) bone health support supplementation for people with limited sun exposure">
+  <a class="product-card__media" href="products/k3-d.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/k3-d.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/k3-d.html">K3-D</a></h3>
+    <p class="product-card__generic">Vitamin D3 200,000 IU + Vitamin K2 50 mcg</p>
+    <p class="product-card__meta">Softgel · 1 softgel</p>
+    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="vitalis" data-form="oral" data-search="cran mark cranberry extract vitalis general therapeutics &amp; wellness division sachet for a healthy urinary tract urinary tract health support for people prone to recurrent urinary discomfort daily antioxidant support">
+  <a class="product-card__media" href="products/cran-mark.html" tabindex="-1" aria-hidden="true" style="--tint:#1A7F73">
+    <img src="assets/img/products/cran-mark.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#1A7F73">VITALIS</span>
+    <h3 class="product-card__title"><a href="products/cran-mark.html">Cran Mark</a></h3>
+    <p class="product-card__generic">Cranberry Extract</p>
+    <p class="product-card__meta">Sachet · 10 sachets</p>
+    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="aegis" data-form="injectable" data-search="mepnum meropenem (as trihydrate) usp aegis critical care &amp; advanced anti-infectives division powder for iv injection/infusion carbapenem strength for critical cases hospital-acquired and ventilator-associated pneumonia complicated intra-abdominal infections bacterial meningitis febrile neutropenia complicated skin and soft-tissue infections">
+  <a class="product-card__media" href="products/mepnum.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/mepnum.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/mepnum.html">Mepnum</a></h3>
+    <p class="product-card__generic">Meropenem (as Trihydrate) USP</p>
+    <p class="product-card__meta">Powder for IV injection/infusion · 500 mg, 1 g</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="aegis" data-form="injectable" data-search="tabozip piperacillin + tazobactam aegis critical care &amp; advanced anti-infectives division powder for injection (iv) broad spectrum, extended reach lower respiratory tract infections complicated intra-abdominal infections febrile neutropenia complicated skin infections polymicrobial infections">
+  <a class="product-card__media" href="products/tabozip.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/tabozip.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/tabozip.html">Tabozip</a></h3>
+    <p class="product-card__generic">Piperacillin + Tazobactam</p>
+    <p class="product-card__meta">Powder for injection (IV) · 2.25 g, 4.5 g</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="aegis" data-form="injectable" data-search="vancotech vancomycin hcl (usp) aegis critical care &amp; advanced anti-infectives division sterile powder for iv injection a gold standard against mrsa mrsa infections infective endocarditis bone and joint infections severe skin and soft-tissue infections hospital-acquired pneumonia caused by gram-positive bacteria">
+  <a class="product-card__media" href="products/vancotech.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/vancotech.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/vancotech.html">Vancotech</a></h3>
+    <p class="product-card__generic">Vancomycin HCl (USP)</p>
+    <p class="product-card__meta">Sterile powder for IV injection · 500 mg, 1 g</p>
+    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
+  </div>
+</article>
+<article class="product-card" data-category="aegis" data-form="injectable" data-search="zonactam cefoperazone + sulbactam aegis critical care &amp; advanced anti-infectives division powder for injection (im/iv) synergy that stands up to resistance hospital-acquired pneumonia intra-abdominal infections complicated urinary tract infections skin and soft-tissue infections bacterial septicaemia">
+  <a class="product-card__media" href="products/zonactam.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/zonactam.jpg" alt="" width="1200" height="900" loading="lazy">
+  </a>
+  <div class="product-card__body">
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/zonactam.html">Zonactam</a></h3>
     <p class="product-card__generic">Cefoperazone + Sulbactam</p>
     <p class="product-card__meta">Powder for injection (IM/IV) · 1 g, 2 g</p>
     <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
   </div>
 </article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="piprazo piperacillin + tazobactam antibiotics powder for iv infusion broad spectrum, extended reach lower respiratory tract infections intra-abdominal infections febrile neutropenia complicated skin infections polymicrobial infections">
-  <a class="product-card__media" href="products/piprazo.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/piprazo.svg" alt="" width="400" height="300" loading="lazy">
+<article class="product-card" data-category="aegis" data-form="oral" data-search="linzovent linezolid aegis critical care &amp; advanced anti-infectives division film-coated tablets &amp; dry powder for oral suspension oral power against resistant gram-positives hospital- and community-acquired pneumonia (gram-positive) complicated skin and soft-tissue infections vre and mrsa infections (specialist use)">
+  <a class="product-card__media" href="products/linzovent.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/linzovent.jpg" alt="" width="1200" height="900" loading="lazy">
   </a>
   <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/piprazo.html">Piprazo</a></h3>
-    <p class="product-card__generic">Piperacillin + Tazobactam</p>
-    <p class="product-card__meta">Powder for IV infusion · 2.25 g, 4.5 g</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="azivan iv azithromycin antibiotics powder for iv infusion once daily, tissue-directed action community-acquired pneumonia pelvic inflammatory disease atypical respiratory infections">
-  <a class="product-card__media" href="products/azivan-iv.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/azivan-iv.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/azivan-iv.html">Azivan IV</a></h3>
-    <p class="product-card__generic">Azithromycin</p>
-    <p class="product-card__meta">Powder for IV infusion · 500 mg</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="trixone ceftriaxone antibiotics powder for injection (im/iv) the trusted empiric choice lower respiratory tract infections meningitis typhoid fever bone and joint infections surgical prophylaxis">
-  <a class="product-card__media" href="products/trixone.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/trixone.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/trixone.html">Trixone</a></h3>
-    <p class="product-card__generic">Ceftriaxone</p>
-    <p class="product-card__meta">Powder for injection (IM/IV) · 250 mg, 500 mg, 1 g</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="aztrevo aztreonam antibiotics powder for injection (im/iv) precision against gram-negatives urinary tract infections lower respiratory tract infections septicaemia intra-abdominal infections">
-  <a class="product-card__media" href="products/aztrevo.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/aztrevo.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/aztrevo.html">Aztrevo</a></h3>
-    <p class="product-card__generic">Aztreonam</p>
-    <p class="product-card__meta">Powder for injection (IM/IV) · 1 g</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="meronix meropenem antibiotics powder for iv injection/infusion carbapenem strength for critical cases nosocomial pneumonia complicated intra-abdominal infections bacterial meningitis febrile neutropenia">
-  <a class="product-card__media" href="products/meronix.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/meronix.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/meronix.html">Meronix</a></h3>
-    <p class="product-card__generic">Meropenem</p>
-    <p class="product-card__meta">Powder for IV injection/infusion · 500 mg, 1 g</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="vancora vancomycin antibiotics powder for iv infusion a gold standard against mrsa mrsa infections endocarditis bone and joint infections severe skin and soft-tissue infections">
-  <a class="product-card__media" href="products/vancora.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/vancora.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/vancora.html">Vancora</a></h3>
-    <p class="product-card__generic">Vancomycin</p>
-    <p class="product-card__meta">Powder for IV infusion · 500 mg, 1 g</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antibiotics" data-form="oral" data-search="moxiva moxifloxacin antibiotics film-coated tablet powerful on infection, gentle on patients community-acquired pneumonia acute bacterial sinusitis skin and skin-structure infections">
-  <a class="product-card__media" href="products/moxiva.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/moxiva.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/moxiva.html">Moxiva</a></h3>
-    <p class="product-card__generic">Moxifloxacin</p>
-    <p class="product-card__meta">Film-coated tablet · 400 mg</p>
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/linzovent.html">Linzovent</a></h3>
+    <p class="product-card__generic">Linezolid</p>
+    <p class="product-card__meta">Film-coated tablets &amp; dry powder for oral suspension · 600 mg tablets (2 × 6), 100 mg/5 ml suspension (60 ml)</p>
     <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
   </div>
 </article>
-<article class="product-card" data-category="antibiotics" data-form="injectable" data-search="colimerk colistimethate sodium antibiotics powder for injection, infusion or inhalation a last line against multi-drug resistance mdr gram-negative infections ventilator-associated pneumonia respiratory infections in cystic fibrosis (inhaled)">
-  <a class="product-card__media" href="products/colimerk.html" tabindex="-1" aria-hidden="true" style="--tint:#0E7490">
-    <img src="assets/img/products/colimerk.svg" alt="" width="400" height="300" loading="lazy">
+<article class="product-card" data-category="aegis" data-form="oral" data-search="akxi moxifloxacin hydrochloride aegis critical care &amp; advanced anti-infectives division film-coated tablet powerful on infection, gentle on patients community-acquired pneumonia acute bacterial sinusitis acute exacerbation of chronic bronchitis complicated skin and skin-structure infections">
+  <a class="product-card__media" href="products/akxi.html" tabindex="-1" aria-hidden="true" style="--tint:#2F64A8">
+    <img src="assets/img/products/akxi.jpg" alt="" width="1200" height="900" loading="lazy">
   </a>
   <div class="product-card__body">
-    <span class="chip" style="--chip:#0E7490">Antibiotics</span>
-    <h3 class="product-card__title"><a href="products/colimerk.html">Colimerk</a></h3>
-    <p class="product-card__generic">Colistimethate Sodium</p>
-    <p class="product-card__meta">Powder for injection, infusion or inhalation · 1 MIU, 2 MIU, 4.5 MIU</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="gastro" data-form="injectable" data-search="omezol iv omeprazole sodium gastroenterology &amp; hepatology lyophilised powder for iv injection round-the-clock acid control upper gi bleeding prophylaxis peptic ulcer disease stress ulcer prophylaxis zollinger-ellison syndrome">
-  <a class="product-card__media" href="products/omezol-iv.html" tabindex="-1" aria-hidden="true" style="--tint:#0F766E">
-    <img src="assets/img/products/omezol-iv.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0F766E">Gastro &amp; Liver</span>
-    <h3 class="product-card__title"><a href="products/omezol-iv.html">Omezol IV</a></h3>
-    <p class="product-card__generic">Omeprazole Sodium</p>
-    <p class="product-card__meta">Lyophilised powder for IV injection · 40 mg</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="gastro" data-form="oral" data-search="ribamerk ribavirin gastroenterology &amp; hepatology capsule antiviral support for liver care chronic viral hepatitis (in combination therapy) selected viral infections as directed by a specialist">
-  <a class="product-card__media" href="products/ribamerk.html" tabindex="-1" aria-hidden="true" style="--tint:#0F766E">
-    <img src="assets/img/products/ribamerk.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0F766E">Gastro &amp; Liver</span>
-    <h3 class="product-card__title"><a href="products/ribamerk.html">Ribamerk</a></h3>
-    <p class="product-card__generic">Ribavirin</p>
-    <p class="product-card__meta">Capsule · 200 mg, 400 mg</p>
+    <span class="chip" style="--chip:#2F64A8">AEGIS</span>
+    <h3 class="product-card__title"><a href="products/akxi.html">AKXI</a></h3>
+    <p class="product-card__generic">Moxifloxacin Hydrochloride</p>
+    <p class="product-card__meta">Film-coated tablet · 400 mg (5 tablets)</p>
     <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nephro" data-form="oral" data-search="cyclomune cyclosporine (microemulsion) nephrology &amp; immunosuppressants soft gelatin capsule proven, reliable immunosuppression prevention of organ rejection severe psoriasis nephrotic syndrome rheumatoid arthritis">
-  <a class="product-card__media" href="products/cyclomune.html" tabindex="-1" aria-hidden="true" style="--tint:#1D4ED8">
-    <img src="assets/img/products/cyclomune.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#1D4ED8">Transplant Care</span>
-    <h3 class="product-card__title"><a href="products/cyclomune.html">Cyclomune</a></h3>
-    <p class="product-card__generic">Cyclosporine (microemulsion)</p>
-    <p class="product-card__meta">Soft gelatin capsule · 25 mg, 50 mg, 100 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nephro" data-form="oral" data-search="mycofen mycophenolate mofetil nephrology &amp; immunosuppressants film-coated tablet strengthening transplant outcomes prevention of kidney, heart and liver transplant rejection lupus nephritis (specialist use)">
-  <a class="product-card__media" href="products/mycofen.html" tabindex="-1" aria-hidden="true" style="--tint:#1D4ED8">
-    <img src="assets/img/products/mycofen.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#1D4ED8">Transplant Care</span>
-    <h3 class="product-card__title"><a href="products/mycofen.html">Mycofen</a></h3>
-    <p class="product-card__generic">Mycophenolate Mofetil</p>
-    <p class="product-card__meta">Film-coated tablet · 500 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nephro" data-form="oral" data-search="tacrovia tacrolimus nephrology &amp; immunosuppressants capsule the right therapy to prevent rejection prophylaxis of kidney, liver and heart transplant rejection treatment of allograft rejection">
-  <a class="product-card__media" href="products/tacrovia.html" tabindex="-1" aria-hidden="true" style="--tint:#1D4ED8">
-    <img src="assets/img/products/tacrovia.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#1D4ED8">Transplant Care</span>
-    <h3 class="product-card__title"><a href="products/tacrovia.html">Tacrovia</a></h3>
-    <p class="product-card__generic">Tacrolimus</p>
-    <p class="product-card__meta">Capsule · 0.5 mg, 1 mg, 5 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="anesthetics" data-form="other" data-search="isoflura isoflurane anesthetics inhalation liquid time-tested, theatre-trusted induction of general anesthesia maintenance of general anesthesia">
-  <a class="product-card__media" href="products/isoflura.html" tabindex="-1" aria-hidden="true" style="--tint:#6D28D9">
-    <img src="assets/img/products/isoflura.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#6D28D9">Anesthetics</span>
-    <h3 class="product-card__title"><a href="products/isoflura.html">Isoflura</a></h3>
-    <p class="product-card__generic">Isoflurane</p>
-    <p class="product-card__meta">Inhalation liquid · 100 ml, 250 ml</p>
-    <p class="product-card__tags"><span>Inhalation</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="pain" data-form="injectable" data-search="ketorel injection ketorolac tromethamine pain relief solution for injection opioid-sparing pain control post-operative pain renal colic acute musculoskeletal pain">
-  <a class="product-card__media" href="products/ketorel-injection.html" tabindex="-1" aria-hidden="true" style="--tint:#B45309">
-    <img src="assets/img/products/ketorel-injection.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#B45309">Pain Relief</span>
-    <h3 class="product-card__title"><a href="products/ketorel-injection.html">Ketorel Injection</a></h3>
-    <p class="product-card__generic">Ketorolac Tromethamine</p>
-    <p class="product-card__meta">Solution for injection · 30 mg/ml</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="pain" data-form="oral" data-search="ketorel tablet ketorolac tromethamine pain relief film-coated tablet continuing relief, step-down ready short-term moderate to severe acute pain dental and post-surgical pain">
-  <a class="product-card__media" href="products/ketorel-tablet.html" tabindex="-1" aria-hidden="true" style="--tint:#B45309">
-    <img src="assets/img/products/ketorel-tablet.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#B45309">Pain Relief</span>
-    <h3 class="product-card__title"><a href="products/ketorel-tablet.html">Ketorel Tablet</a></h3>
-    <p class="product-card__generic">Ketorolac Tromethamine</p>
-    <p class="product-card__meta">Film-coated tablet · 10 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antiemetic" data-form="injectable" data-search="granex injection granisetron antiemetics solution for iv injection/infusion calm after chemotherapy chemotherapy-induced nausea and vomiting post-operative nausea and vomiting radiotherapy-induced nausea">
-  <a class="product-card__media" href="products/granex-injection.html" tabindex="-1" aria-hidden="true" style="--tint:#0369A1">
-    <img src="assets/img/products/granex-injection.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0369A1">Antiemetics</span>
-    <h3 class="product-card__title"><a href="products/granex-injection.html">Granex Injection</a></h3>
-    <p class="product-card__generic">Granisetron</p>
-    <p class="product-card__meta">Solution for IV injection/infusion · 3 mg/3 ml</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="antiemetic" data-form="oral" data-search="granex tablet granisetron antiemetics film-coated tablet oral antiemetic confidence chemotherapy-induced nausea and vomiting radiotherapy-induced nausea">
-  <a class="product-card__media" href="products/granex-tablet.html" tabindex="-1" aria-hidden="true" style="--tint:#0369A1">
-    <img src="assets/img/products/granex-tablet.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#0369A1">Antiemetics</span>
-    <h3 class="product-card__title"><a href="products/granex-tablet.html">Granex Tablet</a></h3>
-    <p class="product-card__generic">Granisetron</p>
-    <p class="product-card__meta">Film-coated tablet · 1 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="urology" data-form="oral" data-search="urozopyr phenazopyridine urology film-coated tablet fast relief for urinary discomfort symptomatic relief of dysuria urinary urgency and frequency discomfort after urological procedures">
-  <a class="product-card__media" href="products/urozopyr.html" tabindex="-1" aria-hidden="true" style="--tint:#BE185D">
-    <img src="assets/img/products/urozopyr.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#BE185D">Urology</span>
-    <h3 class="product-card__title"><a href="products/urozopyr.html">Urozopyr</a></h3>
-    <p class="product-card__generic">Phenazopyridine</p>
-    <p class="product-card__meta">Film-coated tablet · 100 mg, 200 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="critical" data-form="injectable" data-search="norvexa norepinephrine critical care concentrate for iv infusion support when every minute counts septic shock acute hypotension cardiogenic shock (adjunct)">
-  <a class="product-card__media" href="products/norvexa.html" tabindex="-1" aria-hidden="true" style="--tint:#B91C1C">
-    <img src="assets/img/products/norvexa.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#B91C1C">Critical Care</span>
-    <h3 class="product-card__title"><a href="products/norvexa.html">Norvexa</a></h3>
-    <p class="product-card__generic">Norepinephrine</p>
-    <p class="product-card__meta">Concentrate for IV infusion · 4 mg/4 ml</p>
-    <p class="product-card__tags"><span>Injectable</span><span>Rx</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nutra" data-form="oral" data-search="mannocran d-mannose + cranberry extract + vitamin c nutraceuticals sachet everyday urinary tract wellbeing urinary tract health support adjunct for people prone to recurrent discomfort">
-  <a class="product-card__media" href="products/mannocran.html" tabindex="-1" aria-hidden="true" style="--tint:#15803D">
-    <img src="assets/img/products/mannocran.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#15803D">Nutraceuticals</span>
-    <h3 class="product-card__title"><a href="products/mannocran.html">Mannocran</a></h3>
-    <p class="product-card__generic">D-Mannose + Cranberry extract + Vitamin C</p>
-    <p class="product-card__meta">Sachet · 10 sachets</p>
-    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nutra" data-form="oral" data-search="calvita-k calcium + vitamin d3 + vitamin k2 + magnesium nutraceuticals tablet complete support for stronger bones bone health support calcium and vitamin d supplementation pregnancy and post-menopausal nutrition (on advice)">
-  <a class="product-card__media" href="products/calvita-k.html" tabindex="-1" aria-hidden="true" style="--tint:#15803D">
-    <img src="assets/img/products/calvita-k.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#15803D">Nutraceuticals</span>
-    <h3 class="product-card__title"><a href="products/calvita-k.html">Calvita-K</a></h3>
-    <p class="product-card__generic">Calcium + Vitamin D3 + Vitamin K2 + Magnesium</p>
-    <p class="product-card__meta">Tablet · 30 tablets</p>
-    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
-  </div>
-</article>
-<article class="product-card" data-category="nutra" data-form="oral" data-search="zincora c vitamin c + zinc nutraceuticals effervescent sachet daily immunity in one sachet immune support recovery during seasonal illness antioxidant support">
-  <a class="product-card__media" href="products/zincora-c.html" tabindex="-1" aria-hidden="true" style="--tint:#15803D">
-    <img src="assets/img/products/zincora-c.svg" alt="" width="400" height="300" loading="lazy">
-  </a>
-  <div class="product-card__body">
-    <span class="chip" style="--chip:#15803D">Nutraceuticals</span>
-    <h3 class="product-card__title"><a href="products/zincora-c.html">Zincora C</a></h3>
-    <p class="product-card__generic">Vitamin C + Zinc</p>
-    <p class="product-card__meta">Effervescent sachet · 1000 mg / 10 mg</p>
-    <p class="product-card__tags"><span>Oral</span><span>OTC supplement</span></p>
   </div>
 </article>
     </div>
@@ -441,14 +309,11 @@
         </ul>
       </div>
       <div>
-        <h2 class="footer-title">Therapeutic areas</h2>
+        <h2 class="footer-title">Our divisions</h2>
         <ul class="footer-links">
-          <li><a href="products.html?category=antibiotics">Antibiotics</a></li>
-          <li><a href="products.html?category=nephro">Transplant care</a></li>
-          <li><a href="products.html?category=gastro">Gastro &amp; liver</a></li>
-          <li><a href="products.html?category=antiemetic">Antiemetics</a></li>
-          <li><a href="products.html?category=nutra">Nutraceuticals</a></li>
-          <li><a href="products.html">All 24 products</a></li>
+          <li><a href="products.html?category=vitalis">VITALIS: General Therapeutics &amp; Wellness</a></li>
+          <li><a href="products.html?category=aegis">AEGIS: Critical Care &amp; Anti-Infectives</a></li>
+          <li><a href="products.html">All 13 products</a></li>
         </ul>
       </div>
       <div>

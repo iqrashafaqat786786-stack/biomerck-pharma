@@ -338,7 +338,7 @@ def product_card(p, cats, root):
     cat = cats[p["category"]]
     return f'''<article class="product-card reveal">
   <a class="product-card__media" href="{root}products/{p['slug']}.html" tabindex="-1" aria-hidden="true" style="--tint:{cat['color']}">
-    <img src="{root}assets/img/products/{p['slug']}.svg" alt="" width="400" height="300" loading="lazy">
+    <img src="{root}assets/img/products/{p['slug']}.jpg" alt="" width="1200" height="900" loading="lazy">
   </a>
   <div class="product-card__body">
     <span class="chip" style="--chip:{cat['color']}">{esc(cat.get('short', cat['name']))}</span>
@@ -363,11 +363,11 @@ FORM_LABEL = {"injectable": "Injectable", "oral": "Oral", "other": "Inhalation"}
 
 def catalogue_card(p, cats, root):
     cat = cats[p["category"]]
-    search = " ".join([p["name"], p["generic"], cat["name"], p["form"], p["tagline"], " ".join(p["indications"])]).lower()
+    search = " ".join([p["name"], p["generic"], cat["name"], cat.get("division", ""), p["form"], p["tagline"], " ".join(p["indications"])]).lower()
     rx = "Rx" if p["rx"] else "OTC supplement"
     return f'''<article class="product-card" data-category="{p['category']}" data-form="{form_group(p)}" data-search="{esc(search)}">
   <a class="product-card__media" href="{root}products/{p['slug']}.html" tabindex="-1" aria-hidden="true" style="--tint:{cat['color']}">
-    <img src="{root}assets/img/products/{p['slug']}.svg" alt="" width="400" height="300" loading="lazy">
+    <img src="{root}assets/img/products/{p['slug']}.jpg" alt="" width="1200" height="900" loading="lazy">
   </a>
   <div class="product-card__body">
     <span class="chip" style="--chip:{cat['color']}">{esc(cat.get('short', cat['name']))}</span>
@@ -443,10 +443,10 @@ def product_page(p, cat, products, cats):
     <ol class="breadcrumb"><li><a href="{root}index.html">Home</a></li><li><a href="{root}products.html">Products</a></li><li><a href="{root}products.html?category={cat['id']}">{esc(cat.get('short', cat['name']))}</a></li><li aria-current="page">{esc(p['name'])}</li></ol>
     <div class="pd">
       <div class="pd__media" style="--tint:{color}">
-        <img src="{root}assets/img/products/{p['slug']}.svg" alt="{esc(p['name'])} pack illustration" width="400" height="300">
+        <img src="{root}assets/img/products/{p['slug']}.jpg" alt="{esc(p['name'])} packs" width="1200" height="900">
       </div>
       <div class="pd__info">
-        <span class="chip" style="--chip:{color}">{icon(cat['icon'], 'icon icon--sm')} {esc(cat['name'])}</span>
+        <span class="chip" style="--chip:{color}">{icon(cat['icon'], 'icon icon--sm')} {esc(cat['name'])} · {esc(cat.get('division', '').replace(' Division', ''))}</span>
         <h1 class="pd__title">{esc(p['name'])}</h1>
         <p class="pd__generic">{esc(p['generic'])}</p>
         <p class="pd__tagline">“{esc(p['tagline'])}”</p>
@@ -497,13 +497,23 @@ def product_page(p, cat, products, cats):
 </section>'''
 
 
-def category_card(c, count, root):
-    return f'''<a class="area-card reveal" href="{root}products.html?category={c['id']}" style="--area:{c['color']}">
-  <span class="area-card__icon">{icon(c['icon'])}</span>
-  <span class="area-card__name">{esc(c['name'])}</span>
-  <span class="area-card__desc">{esc(c['desc'])}</span>
-  <span class="area-card__count">{count} product{'s' if count != 1 else ''} {icon('arrow-right', 'icon icon--sm')}</span>
-</a>'''
+def category_card(c, items, root):
+    """Division card: name, division title, description, its medicines, tagline."""
+    meds = "".join(
+        f'<li><a href="{root}products/{p["slug"]}.html"><strong>{esc(p["name"])}</strong><span>{esc(p["generic"])}</span></a></li>'
+        for p in items)
+    return f'''<article class="division-card reveal" style="--area:{c['color']}">
+  <div class="division-card__head">
+    <span class="area-card__icon">{icon(c['icon'])}</span>
+    <div><h3 class="division-card__name">{esc(c['name'])}</h3><p class="division-card__title">{esc(c.get('division', ''))}</p></div>
+  </div>
+  <p class="division-card__desc">{esc(c['desc'])}</p>
+  <ul class="division-card__meds">{meds}</ul>
+  <div class="division-card__foot">
+    <p class="division-card__tagline">{esc(c.get('tagline', ''))}</p>
+    <a class="btn btn--sm division-card__btn" href="{root}products.html?category={c['id']}">View {len(items)} products {icon('arrow-right')}</a>
+  </div>
+</article>'''
 
 
 def parse_page(text):
@@ -575,7 +585,8 @@ def build():
     img_dir = OUT / "assets" / "img" / "products"
     img_dir.mkdir(parents=True, exist_ok=True)
     for p in products:
-        (img_dir / f"{p['slug']}.svg").write_text(pack_svg(p, cats[p["category"]]), encoding="utf-8")
+        if not (img_dir / f"{p['slug']}.jpg").exists():  # real photos, made by tools/prepare_product_images.py
+            raise FileNotFoundError(f"Missing product photo for {p['slug']}: run tools/prepare_product_images.py")
 
     media_dir = OUT / "assets" / "img" / "media"
     media_dir.mkdir(parents=True, exist_ok=True)
@@ -589,7 +600,7 @@ def build():
     counts = {c: sum(1 for p in products if p["category"] == c) for c in cats}
 
     featured = [p for p in products if p.get("featured")]
-    hero = [p for p in products if p["slug"] in ("cyclomune", "cefora-s", "granex-injection")]
+    hero = [next(p for p in products if p["slug"] == s) for s in ("ceflina", "vancotech", "tabozip")]
 
     def make_ctx(root):
         return {
@@ -601,9 +612,10 @@ def build():
             "GROWTH_CHART": growth_chart(),
             "COVERAGE_MAP": coverage_map(),
             "CITY_COUNT": len(CITIES),
-            "CATEGORY_CARDS": "\n".join(category_card(c, counts[c["id"]], root) for c in data["categories"]),
+            "CATEGORY_CARDS": "\n".join(
+                category_card(c, [p for p in products if p["category"] == c["id"]], root) for c in data["categories"]),
             "HERO_PACKS": "\n".join(
-                f'<img class="hero-pack hero-pack--{i}" src="{root}assets/img/products/{p["slug"]}.svg" alt="{esc(p["name"])} pack" width="400" height="300">'
+                f'<img class="hero-pack hero-pack--{i}" src="{root}assets/img/products/{p["slug"]}.jpg" alt="{esc(p["name"])} pack" width="1200" height="900">'
                 for i, p in enumerate(hero, 1)),
             "EVENTS": events_html(root),
             "GALLERY": gallery_html(root),

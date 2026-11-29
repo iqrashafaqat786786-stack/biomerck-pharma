@@ -111,32 +111,50 @@
     {
      "kind": "Menu item",
      "text": "Products",
-     "target": "goes to Products (catalogue page)",
+     "target": "",
      "id": "ALL-18"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "VITALIS (description: General Therapeutics & Wellness)",
+     "target": "goes to Products (catalogue page) (filtered to vitalis)",
+     "id": "ALL-19"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "AEGIS (description: Critical Care & Advanced Anti-Infectives)",
+     "target": "goes to Products (catalogue page) (filtered to aegis)",
+     "id": "ALL-20"
+    },
+    {
+     "kind": "Drop-down item",
+     "text": "All products (description: Search the full catalogue)",
+     "target": "goes to Products (catalogue page)",
+     "id": "ALL-21"
     },
     {
      "kind": "Menu item",
      "text": "Partners",
      "target": "goes to Partners",
-     "id": "ALL-19"
+     "id": "ALL-22"
     },
     {
      "kind": "Menu item",
      "text": "Careers",
      "target": "goes to Careers",
-     "id": "ALL-20"
+     "id": "ALL-23"
     },
     {
      "kind": "Menu item",
      "text": "Media",
      "target": "goes to Media (Events & Gallery)",
-     "id": "ALL-21"
+     "id": "ALL-24"
     },
     {
      "kind": "Button (CTA)",
      "text": "Contact us",
      "target": "goes to Contact Us",
-     "id": "ALL-22"
+     "id": "ALL-25"
     }
    ]
   },
@@ -146,86 +164,71 @@
     {
      "kind": "Short text",
      "text": "Biomerck",
-     "id": "ALL-23"
+     "id": "ALL-26"
     },
     {
      "kind": "Short text",
      "text": "PHARMA",
-     "id": "ALL-24"
+     "id": "ALL-27"
     },
     {
      "kind": "Paragraph",
      "text": "Quality medicines, made affordable. We partner with trusted manufacturers to bring proven therapies to hospitals, clinics and pharmacies nationwide.",
-     "id": "ALL-25"
+     "id": "ALL-28"
     },
     {
      "kind": "Section heading",
      "text": "Company",
-     "id": "ALL-26"
-    },
-    {
-     "kind": "List item",
-     "text": "About us",
-     "id": "ALL-27"
-    },
-    {
-     "kind": "List item",
-     "text": "Achievements",
-     "id": "ALL-28"
-    },
-    {
-     "kind": "List item",
-     "text": "Distribution network",
      "id": "ALL-29"
     },
     {
      "kind": "List item",
-     "text": "Business partners",
+     "text": "About us",
      "id": "ALL-30"
     },
     {
      "kind": "List item",
-     "text": "Careers",
+     "text": "Achievements",
      "id": "ALL-31"
     },
     {
      "kind": "List item",
-     "text": "Events & gallery",
+     "text": "Distribution network",
      "id": "ALL-32"
     },
     {
-     "kind": "Section heading",
-     "text": "Therapeutic areas",
+     "kind": "List item",
+     "text": "Business partners",
      "id": "ALL-33"
     },
     {
      "kind": "List item",
-     "text": "Antibiotics",
+     "text": "Careers",
      "id": "ALL-34"
     },
     {
      "kind": "List item",
-     "text": "Transplant care",
+     "text": "Events & gallery",
      "id": "ALL-35"
     },
     {
-     "kind": "List item",
-     "text": "Gastro & liver",
+     "kind": "Section heading",
+     "text": "Our divisions",
      "id": "ALL-36"
     },
     {
      "kind": "List item",
-     "text": "Antiemetics",
+     "text": "VITALIS: General Therapeutics & Wellness",
      "id": "ALL-37"
     },
     {
      "kind": "List item",
-     "text": "Nutraceuticals",
+     "text": "AEGIS: Critical Care & Anti-Infectives",
      "id": "ALL-38"
     },
     {
      "kind": "List item",
-     "text": "All 24 products",
+     "text": "All 13 products",
      "id": "ALL-39"
     },
     {
@@ -346,7 +349,7 @@
       },
       {
        "kind": "Number",
-       "text": "24",
+       "text": "13",
        "id": "HOME-11"
       },
       {
@@ -377,21 +380,21 @@
      ]
     },
     {
-     "name": "Focused expertise where patients need it most",
+     "name": "Two divisions, focused where patients need us most",
      "items": [
       {
        "kind": "Small label above heading",
-       "text": "Therapeutic areas",
+       "text": "Our divisions",
        "id": "HOME-17"
       },
       {
        "kind": "Section heading",
-       "text": "Focused expertise where patients need it most",
+       "text": "Two divisions, focused where patients need us most",
        "id": "HOME-18"
       },
       {
        "kind": "Intro paragraph",
-       "text": "Nine specialised divisions, each backed by a dedicated field team that knows its doctors, hospitals and patients.",
+       "text": "VITALIS for everyday therapeutics and wellness, AEGIS for critical care and resistant infections. Each has a dedicated field team that knows its doctors, hospitals and patients.",
        "id": "HOME-19"
       },
       {
@@ -775,7 +778,7 @@
      ]
     },
     {
-     "name": "From two divisions to nine therapy areas",
+     "name": "From a few trusted products to two focused divisions",
      "items": [
       {
        "kind": "Small label above heading",
@@ -784,7 +787,7 @@
       },
       {
        "kind": "Section heading",
-       "text": "From two divisions to nine therapy areas",
+       "text": "From a few trusted products to two focused divisions",
        "id": "ABOUT-05"
       },
       {
@@ -834,7 +837,7 @@
       },
       {
        "kind": "List item",
-       "text": "2025 Nine therapy areas 24 products, with more in registration and late development.",
+       "text": "2025 VITALIS & AEGIS The portfolio is organised into two divisions with 13 products, and more in registration.",
        "id": "ABOUT-15"
       }
      ]
@@ -1049,7 +1052,7 @@
       },
       {
        "kind": "List item",
-       "text": "Exclusive teams for each therapy area",
+       "text": "Exclusive teams for each division",
        "id": "ABOUT-54"
       },
       {
@@ -1109,7 +1112,7 @@
       },
       {
        "kind": "Paragraph",
-       "text": "Explore 24 products across 9 therapy areas.",
+       "text": "Explore 13 products across our VITALIS and AEGIS divisions.",
        "id": "ABOUT-65"
       },
       {
@@ -2270,7 +2273,7 @@
   },
   {
    "title": "Products | Biomerck Pharma",
-   "description": "Browse Biomerck Pharma&#x27;s 24 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)",
+   "description": "Browse Biomerck Pharma&#x27;s 13 medicines across antibiotics, transplant care, gastro and liver, anesthetics, pain relief, antiemetics, urology, critical care and nutraceuticals. (Sample website)",
    "sections": [
     {
      "name": "Top banner",
@@ -2287,7 +2290,7 @@
       },
       {
        "kind": "Intro paragraph",
-       "text": "24 products across 9 therapy areas. Search by brand, active ingredient or condition, or filter by area.",
+       "text": "13 products in two divisions: VITALIS (General Therapeutics & Wellness) and AEGIS (Critical Care & Advanced Anti-Infectives). Search by brand, active ingredient or condition, or filter by division.",
        "id": "CAT-03"
       }
      ]
@@ -2303,7 +2306,7 @@
       },
       {
        "kind": "Paragraph",
-       "text": "Showing all 24 products",
+       "text": "Showing all 13 products",
        "id": "CAT-04"
       },
       {
@@ -2644,7 +2647,7 @@
       },
       {
        "kind": "List item",
-       "text": "Dedicated field teams in nine therapy areas",
+       "text": "Dedicated field teams for our VITALIS and AEGIS divisions",
        "id": "PART-57"
       },
       {
@@ -3454,161 +3457,11 @@
  "products": [
   {
    "id": "PRD-01",
-   "url": "https://biomerck-pharma-site.vercel.app/products/cefora-s.html",
+   "url": "https://biomerck-pharma-site.vercel.app/products/ceflina.html",
    "fields": [
     [
      "Brand name",
-     "Cefora-S"
-    ],
-    [
-     "Active ingredient(s)",
-     "Cefoperazone + Sulbactam"
-    ],
-    [
-     "Therapy area",
-     "Antibiotics"
-    ],
-    [
-     "Dosage form",
-     "Powder for injection (IM/IV)"
-    ],
-    [
-     "Strengths / pack sizes",
-     "1 g, 2 g"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Synergy that stands up to resistance"
-    ],
-    [
-     "Short description",
-     "A third-generation cephalosporin paired with a beta-lactamase inhibitor, widely used as empiric therapy for serious mixed and hospital-acquired infections."
-    ],
-    [
-     "Indications (uses)",
-     "Hospital-acquired pneumonia; Intra-abdominal infections; Complicated urinary tract infections; Skin and soft-tissue infections; Surgical site infections; Bacterial septicaemia"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C, protected from light. Use reconstituted solution promptly."
-    ],
-    [
-     "Featured on Home page?",
-     "Yes"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-02",
-   "url": "https://biomerck-pharma-site.vercel.app/products/piprazo.html",
-   "fields": [
-    [
-     "Brand name",
-     "Piprazo"
-    ],
-    [
-     "Active ingredient(s)",
-     "Piperacillin + Tazobactam"
-    ],
-    [
-     "Therapy area",
-     "Antibiotics"
-    ],
-    [
-     "Dosage form",
-     "Powder for IV infusion"
-    ],
-    [
-     "Strengths / pack sizes",
-     "2.25 g, 4.5 g"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Broad spectrum, extended reach"
-    ],
-    [
-     "Short description",
-     "An extended-spectrum penicillin with a beta-lactamase inhibitor, covering a wide range of Gram-positive, Gram-negative and anaerobic organisms."
-    ],
-    [
-     "Indications (uses)",
-     "Lower respiratory tract infections; Intra-abdominal infections; Febrile neutropenia; Complicated skin infections; Polymicrobial infections"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C in a dry place."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-03",
-   "url": "https://biomerck-pharma-site.vercel.app/products/azivan-iv.html",
-   "fields": [
-    [
-     "Brand name",
-     "Azivan IV"
-    ],
-    [
-     "Active ingredient(s)",
-     "Azithromycin"
-    ],
-    [
-     "Therapy area",
-     "Antibiotics"
-    ],
-    [
-     "Dosage form",
-     "Powder for IV infusion"
-    ],
-    [
-     "Strengths / pack sizes",
-     "500 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Once daily, tissue-directed action"
-    ],
-    [
-     "Short description",
-     "An intravenous macrolide with high tissue penetration and a convenient once-daily schedule for hospitalised patients."
-    ],
-    [
-     "Indications (uses)",
-     "Community-acquired pneumonia; Pelvic inflammatory disease; Atypical respiratory infections"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-04",
-   "url": "https://biomerck-pharma-site.vercel.app/products/trixone.html",
-   "fields": [
-    [
-     "Brand name",
-     "Trixone"
+     "Ceflina"
     ],
     [
      "Active ingredient(s)",
@@ -3616,61 +3469,11 @@
     ],
     [
      "Therapy area",
-     "Antibiotics"
+     "VITALIS"
     ],
     [
      "Dosage form",
-     "Powder for injection (IM/IV)"
-    ],
-    [
-     "Strengths / pack sizes",
-     "250 mg, 500 mg, 1 g"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "The trusted empiric choice"
-    ],
-    [
-     "Short description",
-     "A long-acting third-generation cephalosporin used across a wide range of serious bacterial infections."
-    ],
-    [
-     "Indications (uses)",
-     "Lower respiratory tract infections; Meningitis; Typhoid fever; Bone and joint infections; Surgical prophylaxis"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C, protected from light."
-    ],
-    [
-     "Featured on Home page?",
-     "Yes"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-05",
-   "url": "https://biomerck-pharma-site.vercel.app/products/aztrevo.html",
-   "fields": [
-    [
-     "Brand name",
-     "Aztrevo"
-    ],
-    [
-     "Active ingredient(s)",
-     "Aztreonam"
-    ],
-    [
-     "Therapy area",
-     "Antibiotics"
-    ],
-    [
-     "Dosage form",
-     "Powder for injection (IM/IV)"
+     "Powder for injection (IV)"
     ],
     [
      "Strengths / pack sizes",
@@ -3682,19 +3485,69 @@
     ],
     [
      "Tagline",
-     "Precision against Gram-negatives"
+     "The trusted empiric choice"
     ],
     [
      "Short description",
-     "A monobactam focused on aerobic Gram-negative bacteria, useful when beta-lactam allergy limits other options."
+     "A long-acting third-generation cephalosporin used across a wide range of serious bacterial infections, with convenient once-daily dosing."
     ],
     [
      "Indications (uses)",
-     "Urinary tract infections; Lower respiratory tract infections; Septicaemia; Intra-abdominal infections"
+     "Lower respiratory tract infections; Bacterial meningitis; Typhoid fever; Complicated urinary tract infections; Bone and joint infections; Surgical prophylaxis"
     ],
     [
      "Storage",
-     "Store below 25 °C."
+     "Store below 25 °C, protected from light. Use the reconstituted solution promptly."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-02",
+   "url": "https://biomerck-pharma-site.vercel.app/products/gosoft.html",
+   "fields": [
+    [
+     "Brand name",
+     "GoSoft"
+    ],
+    [
+     "Active ingredient(s)",
+     "Omeprazole (BP)"
+    ],
+    [
+     "Therapy area",
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Lyophilised powder for IV injection & infusion"
+    ],
+    [
+     "Strengths / pack sizes",
+     "40 mg (1 vial + solvent)"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Round-the-clock acid control"
+    ],
+    [
+     "Short description",
+     "An intravenous proton-pump inhibitor for patients who need acid suppression but cannot take oral therapy."
+    ],
+    [
+     "Indications (uses)",
+     "Prophylaxis of upper GI bleeding; Peptic ulcer disease; Stress ulcer prophylaxis in critical care; Reflux oesophagitis when oral therapy isn't possible; Zollinger-Ellison syndrome"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light. For IV use only."
     ],
     [
      "Featured on Home page?",
@@ -3703,20 +3556,270 @@
    ]
   },
   {
-   "id": "PRD-06",
-   "url": "https://biomerck-pharma-site.vercel.app/products/meronix.html",
+   "id": "PRD-03",
+   "url": "https://biomerck-pharma-site.vercel.app/products/h-corita.html",
    "fields": [
     [
      "Brand name",
-     "Meronix"
+     "H-Corita"
     ],
     [
      "Active ingredient(s)",
-     "Meropenem"
+     "Hydrocortisone Sodium Succinate (USP)"
     ],
     [
      "Therapy area",
-     "Antibiotics"
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection (IV/IM)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "100 mg, 250 mg"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Rapid corticosteroid support"
+    ],
+    [
+     "Short description",
+     "A fast-acting injectable corticosteroid for emergencies and severe inflammatory or allergic conditions, available in two strengths."
+    ],
+    [
+     "Indications (uses)",
+     "Acute adrenal insufficiency; Severe allergic reactions and anaphylaxis (adjunct); Acute severe asthma; Shock unresponsive to standard therapy (adjunct); Severe inflammatory and dermatological conditions"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C. Use the reconstituted solution promptly."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-04",
+   "url": "https://biomerck-pharma-site.vercel.app/products/ronsuc.html",
+   "fields": [
+    [
+     "Brand name",
+     "Ronsuc"
+    ],
+    [
+     "Active ingredient(s)",
+     "Iron Sucrose"
+    ],
+    [
+     "Therapy area",
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Solution for IV injection"
+    ],
+    [
+     "Strengths / pack sizes",
+     "100 mg/5 ml × 5 ampoules"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Iron replenishment, delivered directly"
+    ],
+    [
+     "Short description",
+     "An intravenous iron preparation that restores iron stores quickly when oral iron isn't effective or tolerated."
+    ],
+    [
+     "Indications (uses)",
+     "Iron deficiency anaemia when oral iron is unsuitable; Iron deficiency in chronic kidney disease; Iron deficiency in pregnancy (2nd and 3rd trimester, under specialist care); Rapid iron replacement before surgery"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C. Do not freeze. For IV use only."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-05",
+   "url": "https://biomerck-pharma-site.vercel.app/products/kalgiene.html",
+   "fields": [
+    [
+     "Brand name",
+     "Kalgiene"
+    ],
+    [
+     "Active ingredient(s)",
+     "Red Algae Calcium + Vitamin D3 + Vitamin K + Magnesium"
+    ],
+    [
+     "Therapy area",
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Tablets & oral suspension"
+    ],
+    [
+     "Strengths / pack sizes",
+     "20 tablets, 120 ml suspension"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "For bone, muscle & nerve health"
+    ],
+    [
+     "Short description",
+     "A superior combination of plant-based red algae calcium with vitamins D3 and K and magnesium (the suspension adds zinc), supporting strong bones, teeth, muscles and nerves."
+    ],
+    [
+     "Indications (uses)",
+     "Calcium and vitamin D supplementation; Bone and teeth health; Muscle and nerve function; Nutritional support in pregnancy, lactation and older age (on advice)"
+    ],
+    [
+     "Storage",
+     "Store in a cool, dry place below 30 °C. Shake the suspension well before use."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-06",
+   "url": "https://biomerck-pharma-site.vercel.app/products/k3-d.html",
+   "fields": [
+    [
+     "Brand name",
+     "K3-D"
+    ],
+    [
+     "Active ingredient(s)",
+     "Vitamin D3 200,000 IU + Vitamin K2 50 mcg"
+    ],
+    [
+     "Therapy area",
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Softgel"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 softgel"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "A daily burst of sunshine"
+    ],
+    [
+     "Short description",
+     "A high-strength vitamin D3 softgel combined with vitamin K2, which helps direct calcium to the bones."
+    ],
+    [
+     "Indications (uses)",
+     "Vitamin D deficiency (as directed by a healthcare professional); Bone health support; Supplementation for people with limited sun exposure"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C, protected from light and moisture."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-07",
+   "url": "https://biomerck-pharma-site.vercel.app/products/cran-mark.html",
+   "fields": [
+    [
+     "Brand name",
+     "Cran Mark"
+    ],
+    [
+     "Active ingredient(s)",
+     "Cranberry Extract"
+    ],
+    [
+     "Therapy area",
+     "VITALIS"
+    ],
+    [
+     "Dosage form",
+     "Sachet"
+    ],
+    [
+     "Strengths / pack sizes",
+     "10 sachets"
+    ],
+    [
+     "Prescription status",
+     "Supplement (no prescription)"
+    ],
+    [
+     "Tagline",
+     "For a healthy urinary tract"
+    ],
+    [
+     "Short description",
+     "A cranberry food supplement that supports urinary tract health, suitable for men, women and older adults."
+    ],
+    [
+     "Indications (uses)",
+     "Urinary tract health support; For people prone to recurrent urinary discomfort; Daily antioxidant support"
+    ],
+    [
+     "Storage",
+     "Store in a cool, dry place. Not intended to diagnose, treat or cure any disease."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-08",
+   "url": "https://biomerck-pharma-site.vercel.app/products/mepnum.html",
+   "fields": [
+    [
+     "Brand name",
+     "Mepnum"
+    ],
+    [
+     "Active ingredient(s)",
+     "Meropenem (as Trihydrate) USP"
+    ],
+    [
+     "Therapy area",
+     "AEGIS"
     ],
     [
      "Dosage form",
@@ -3736,15 +3839,15 @@
     ],
     [
      "Short description",
-     "A broad-spectrum carbapenem reserved for severe and resistant infections in hospital settings."
+     "A broad-spectrum carbapenem from a dedicated carbapenem plant, reserved for severe and resistant hospital infections."
     ],
     [
      "Indications (uses)",
-     "Nosocomial pneumonia; Complicated intra-abdominal infections; Bacterial meningitis; Febrile neutropenia"
+     "Hospital-acquired and ventilator-associated pneumonia; Complicated intra-abdominal infections; Bacterial meningitis; Febrile neutropenia; Complicated skin and soft-tissue infections"
     ],
     [
      "Storage",
-     "Store below 30 °C."
+     "Store below 30 °C. Use the reconstituted solution promptly."
     ],
     [
      "Featured on Home page?",
@@ -3753,24 +3856,74 @@
    ]
   },
   {
-   "id": "PRD-07",
-   "url": "https://biomerck-pharma-site.vercel.app/products/vancora.html",
+   "id": "PRD-09",
+   "url": "https://biomerck-pharma-site.vercel.app/products/tabozip.html",
    "fields": [
     [
      "Brand name",
-     "Vancora"
+     "Tabozip"
     ],
     [
      "Active ingredient(s)",
-     "Vancomycin"
+     "Piperacillin + Tazobactam"
     ],
     [
      "Therapy area",
-     "Antibiotics"
+     "AEGIS"
     ],
     [
      "Dosage form",
-     "Powder for IV infusion"
+     "Powder for injection (IV)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "2.25 g, 4.5 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Broad spectrum, extended reach"
+    ],
+    [
+     "Short description",
+     "An extended-spectrum penicillin with a beta-lactamase inhibitor, covering Gram-positive, Gram-negative and anaerobic organisms."
+    ],
+    [
+     "Indications (uses)",
+     "Lower respiratory tract infections; Complicated intra-abdominal infections; Febrile neutropenia; Complicated skin infections; Polymicrobial infections"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C in a dry place."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-10",
+   "url": "https://biomerck-pharma-site.vercel.app/products/vancotech.html",
+   "fields": [
+    [
+     "Brand name",
+     "Vancotech"
+    ],
+    [
+     "Active ingredient(s)",
+     "Vancomycin HCl (USP)"
+    ],
+    [
+     "Therapy area",
+     "AEGIS"
+    ],
+    [
+     "Dosage form",
+     "Sterile powder for IV injection"
     ],
     [
      "Strengths / pack sizes",
@@ -3786,15 +3939,65 @@
     ],
     [
      "Short description",
-     "A glycopeptide antibiotic for serious Gram-positive infections, including methicillin-resistant Staphylococcus aureus."
+     "A glycopeptide antibiotic for serious Gram-positive infections, including methicillin-resistant Staphylococcus aureus. Supplied with water for injection."
     ],
     [
      "Indications (uses)",
-     "MRSA infections; Endocarditis; Bone and joint infections; Severe skin and soft-tissue infections"
+     "MRSA infections; Infective endocarditis; Bone and joint infections; Severe skin and soft-tissue infections; Hospital-acquired pneumonia caused by Gram-positive bacteria"
     ],
     [
      "Storage",
-     "Store below 25 °C."
+     "Store below 25 °C. For IV use only."
+    ],
+    [
+     "Featured on Home page?",
+     "Yes"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-11",
+   "url": "https://biomerck-pharma-site.vercel.app/products/zonactam.html",
+   "fields": [
+    [
+     "Brand name",
+     "Zonactam"
+    ],
+    [
+     "Active ingredient(s)",
+     "Cefoperazone + Sulbactam"
+    ],
+    [
+     "Therapy area",
+     "AEGIS"
+    ],
+    [
+     "Dosage form",
+     "Powder for injection (IM/IV)"
+    ],
+    [
+     "Strengths / pack sizes",
+     "1 g, 2 g"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Synergy that stands up to resistance"
+    ],
+    [
+     "Short description",
+     "A third-generation cephalosporin paired with a beta-lactamase inhibitor, widely used as empiric therapy for serious mixed and hospital-acquired infections. Supplied with sterile water for injection."
+    ],
+    [
+     "Indications (uses)",
+     "Hospital-acquired pneumonia; Intra-abdominal infections; Complicated urinary tract infections; Skin and soft-tissue infections; Bacterial septicaemia"
+    ],
+    [
+     "Storage",
+     "Store below 25 °C, protected from light."
     ],
     [
      "Featured on Home page?",
@@ -3803,20 +4006,70 @@
    ]
   },
   {
-   "id": "PRD-08",
-   "url": "https://biomerck-pharma-site.vercel.app/products/moxiva.html",
+   "id": "PRD-12",
+   "url": "https://biomerck-pharma-site.vercel.app/products/linzovent.html",
    "fields": [
     [
      "Brand name",
-     "Moxiva"
+     "Linzovent"
     ],
     [
      "Active ingredient(s)",
-     "Moxifloxacin"
+     "Linezolid"
     ],
     [
      "Therapy area",
-     "Antibiotics"
+     "AEGIS"
+    ],
+    [
+     "Dosage form",
+     "Film-coated tablets & dry powder for oral suspension"
+    ],
+    [
+     "Strengths / pack sizes",
+     "600 mg tablets (2 × 6), 100 mg/5 ml suspension (60 ml)"
+    ],
+    [
+     "Prescription status",
+     "Prescription only (Rx)"
+    ],
+    [
+     "Tagline",
+     "Oral power against resistant Gram-positives"
+    ],
+    [
+     "Short description",
+     "An oxazolidinone antibiotic for resistant Gram-positive infections, with tablet and suspension forms that make step-down from IV therapy easy."
+    ],
+    [
+     "Indications (uses)",
+     "Hospital- and community-acquired pneumonia (Gram-positive); Complicated skin and soft-tissue infections; VRE and MRSA infections (specialist use)"
+    ],
+    [
+     "Storage",
+     "Store below 30 °C. Use the reconstituted suspension within the time stated on the pack."
+    ],
+    [
+     "Featured on Home page?",
+     "No"
+    ]
+   ]
+  },
+  {
+   "id": "PRD-13",
+   "url": "https://biomerck-pharma-site.vercel.app/products/akxi.html",
+   "fields": [
+    [
+     "Brand name",
+     "AKXI"
+    ],
+    [
+     "Active ingredient(s)",
+     "Moxifloxacin Hydrochloride"
+    ],
+    [
+     "Therapy area",
+     "AEGIS"
     ],
     [
      "Dosage form",
@@ -3824,7 +4077,7 @@
     ],
     [
      "Strengths / pack sizes",
-     "400 mg"
+     "400 mg (5 tablets)"
     ],
     [
      "Prescription status",
@@ -3840,7 +4093,7 @@
     ],
     [
      "Indications (uses)",
-     "Community-acquired pneumonia; Acute bacterial sinusitis; Skin and skin-structure infections"
+     "Community-acquired pneumonia; Acute bacterial sinusitis; Acute exacerbation of chronic bronchitis; Complicated skin and skin-structure infections"
     ],
     [
      "Storage",
@@ -3851,853 +4104,18 @@
      "No"
     ]
    ]
-  },
-  {
-   "id": "PRD-09",
-   "url": "https://biomerck-pharma-site.vercel.app/products/colimerk.html",
-   "fields": [
-    [
-     "Brand name",
-     "Colimerk"
-    ],
-    [
-     "Active ingredient(s)",
-     "Colistimethate Sodium"
-    ],
-    [
-     "Therapy area",
-     "Antibiotics"
-    ],
-    [
-     "Dosage form",
-     "Powder for injection, infusion or inhalation"
-    ],
-    [
-     "Strengths / pack sizes",
-     "1 MIU, 2 MIU, 4.5 MIU"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "A last line against multi-drug resistance"
-    ],
-    [
-     "Short description",
-     "A polymyxin antibiotic used for serious infections caused by multi-drug-resistant Gram-negative bacteria."
-    ],
-    [
-     "Indications (uses)",
-     "MDR Gram-negative infections; Ventilator-associated pneumonia; Respiratory infections in cystic fibrosis (inhaled)"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-10",
-   "url": "https://biomerck-pharma-site.vercel.app/products/omezol-iv.html",
-   "fields": [
-    [
-     "Brand name",
-     "Omezol IV"
-    ],
-    [
-     "Active ingredient(s)",
-     "Omeprazole Sodium"
-    ],
-    [
-     "Therapy area",
-     "Gastroenterology & Hepatology"
-    ],
-    [
-     "Dosage form",
-     "Lyophilised powder for IV injection"
-    ],
-    [
-     "Strengths / pack sizes",
-     "40 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Round-the-clock acid control"
-    ],
-    [
-     "Short description",
-     "An intravenous proton-pump inhibitor for patients who cannot take oral therapy."
-    ],
-    [
-     "Indications (uses)",
-     "Upper GI bleeding prophylaxis; Peptic ulcer disease; Stress ulcer prophylaxis; Zollinger-Ellison syndrome"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C, protected from light."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-11",
-   "url": "https://biomerck-pharma-site.vercel.app/products/ribamerk.html",
-   "fields": [
-    [
-     "Brand name",
-     "Ribamerk"
-    ],
-    [
-     "Active ingredient(s)",
-     "Ribavirin"
-    ],
-    [
-     "Therapy area",
-     "Gastroenterology & Hepatology"
-    ],
-    [
-     "Dosage form",
-     "Capsule"
-    ],
-    [
-     "Strengths / pack sizes",
-     "200 mg, 400 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Antiviral support for liver care"
-    ],
-    [
-     "Short description",
-     "A broad-spectrum antiviral used as part of combination regimens under specialist supervision."
-    ],
-    [
-     "Indications (uses)",
-     "Chronic viral hepatitis (in combination therapy); Selected viral infections as directed by a specialist"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-12",
-   "url": "https://biomerck-pharma-site.vercel.app/products/cyclomune.html",
-   "fields": [
-    [
-     "Brand name",
-     "Cyclomune"
-    ],
-    [
-     "Active ingredient(s)",
-     "Cyclosporine (microemulsion)"
-    ],
-    [
-     "Therapy area",
-     "Nephrology & Immunosuppressants"
-    ],
-    [
-     "Dosage form",
-     "Soft gelatin capsule"
-    ],
-    [
-     "Strengths / pack sizes",
-     "25 mg, 50 mg, 100 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Proven, reliable immunosuppression"
-    ],
-    [
-     "Short description",
-     "A calcineurin inhibitor in a microemulsion form designed for consistent absorption in transplant patients."
-    ],
-    [
-     "Indications (uses)",
-     "Prevention of organ rejection; Severe psoriasis; Nephrotic syndrome; Rheumatoid arthritis"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C. Keep in the blister until use."
-    ],
-    [
-     "Featured on Home page?",
-     "Yes"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-13",
-   "url": "https://biomerck-pharma-site.vercel.app/products/mycofen.html",
-   "fields": [
-    [
-     "Brand name",
-     "Mycofen"
-    ],
-    [
-     "Active ingredient(s)",
-     "Mycophenolate Mofetil"
-    ],
-    [
-     "Therapy area",
-     "Nephrology & Immunosuppressants"
-    ],
-    [
-     "Dosage form",
-     "Film-coated tablet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "500 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Strengthening transplant outcomes"
-    ],
-    [
-     "Short description",
-     "An antiproliferative immunosuppressant typically combined with a calcineurin inhibitor and corticosteroids."
-    ],
-    [
-     "Indications (uses)",
-     "Prevention of kidney, heart and liver transplant rejection; Lupus nephritis (specialist use)"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C, protected from moisture."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-14",
-   "url": "https://biomerck-pharma-site.vercel.app/products/tacrovia.html",
-   "fields": [
-    [
-     "Brand name",
-     "Tacrovia"
-    ],
-    [
-     "Active ingredient(s)",
-     "Tacrolimus"
-    ],
-    [
-     "Therapy area",
-     "Nephrology & Immunosuppressants"
-    ],
-    [
-     "Dosage form",
-     "Capsule"
-    ],
-    [
-     "Strengths / pack sizes",
-     "0.5 mg, 1 mg, 5 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "The right therapy to prevent rejection"
-    ],
-    [
-     "Short description",
-     "A potent calcineurin inhibitor used as the cornerstone of many transplant regimens."
-    ],
-    [
-     "Indications (uses)",
-     "Prophylaxis of kidney, liver and heart transplant rejection; Treatment of allograft rejection"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C. Protect from moisture."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-15",
-   "url": "https://biomerck-pharma-site.vercel.app/products/isoflura.html",
-   "fields": [
-    [
-     "Brand name",
-     "Isoflura"
-    ],
-    [
-     "Active ingredient(s)",
-     "Isoflurane"
-    ],
-    [
-     "Therapy area",
-     "Anesthetics"
-    ],
-    [
-     "Dosage form",
-     "Inhalation liquid"
-    ],
-    [
-     "Strengths / pack sizes",
-     "100 ml, 250 ml"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Time-tested, theatre-trusted"
-    ],
-    [
-     "Short description",
-     "A halogenated inhalational anesthetic for the induction and maintenance of general anesthesia."
-    ],
-    [
-     "Indications (uses)",
-     "Induction of general anesthesia; Maintenance of general anesthesia"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C. Keep the bottle tightly closed."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-16",
-   "url": "https://biomerck-pharma-site.vercel.app/products/ketorel-injection.html",
-   "fields": [
-    [
-     "Brand name",
-     "Ketorel Injection"
-    ],
-    [
-     "Active ingredient(s)",
-     "Ketorolac Tromethamine"
-    ],
-    [
-     "Therapy area",
-     "Pain Relief"
-    ],
-    [
-     "Dosage form",
-     "Solution for injection"
-    ],
-    [
-     "Strengths / pack sizes",
-     "30 mg/ml"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Opioid-sparing pain control"
-    ],
-    [
-     "Short description",
-     "A potent NSAID for short-term management of moderate to severe acute pain."
-    ],
-    [
-     "Indications (uses)",
-     "Post-operative pain; Renal colic; Acute musculoskeletal pain"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C, protected from light."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-17",
-   "url": "https://biomerck-pharma-site.vercel.app/products/ketorel-tablet.html",
-   "fields": [
-    [
-     "Brand name",
-     "Ketorel Tablet"
-    ],
-    [
-     "Active ingredient(s)",
-     "Ketorolac Tromethamine"
-    ],
-    [
-     "Therapy area",
-     "Pain Relief"
-    ],
-    [
-     "Dosage form",
-     "Film-coated tablet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "10 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Continuing relief, step-down ready"
-    ],
-    [
-     "Short description",
-     "The oral form of ketorolac, used to continue short-term analgesia after parenteral therapy."
-    ],
-    [
-     "Indications (uses)",
-     "Short-term moderate to severe acute pain; Dental and post-surgical pain"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-18",
-   "url": "https://biomerck-pharma-site.vercel.app/products/granex-injection.html",
-   "fields": [
-    [
-     "Brand name",
-     "Granex Injection"
-    ],
-    [
-     "Active ingredient(s)",
-     "Granisetron"
-    ],
-    [
-     "Therapy area",
-     "Antiemetics"
-    ],
-    [
-     "Dosage form",
-     "Solution for IV injection/infusion"
-    ],
-    [
-     "Strengths / pack sizes",
-     "3 mg/3 ml"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Calm after chemotherapy"
-    ],
-    [
-     "Short description",
-     "A selective 5-HT3 receptor antagonist for preventing nausea and vomiting linked to chemotherapy and surgery."
-    ],
-    [
-     "Indications (uses)",
-     "Chemotherapy-induced nausea and vomiting; Post-operative nausea and vomiting; Radiotherapy-induced nausea"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C. Do not freeze."
-    ],
-    [
-     "Featured on Home page?",
-     "Yes"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-19",
-   "url": "https://biomerck-pharma-site.vercel.app/products/granex-tablet.html",
-   "fields": [
-    [
-     "Brand name",
-     "Granex Tablet"
-    ],
-    [
-     "Active ingredient(s)",
-     "Granisetron"
-    ],
-    [
-     "Therapy area",
-     "Antiemetics"
-    ],
-    [
-     "Dosage form",
-     "Film-coated tablet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "1 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Oral antiemetic confidence"
-    ],
-    [
-     "Short description",
-     "Oral granisetron for continued control of nausea and vomiting during treatment cycles."
-    ],
-    [
-     "Indications (uses)",
-     "Chemotherapy-induced nausea and vomiting; Radiotherapy-induced nausea"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-20",
-   "url": "https://biomerck-pharma-site.vercel.app/products/urozopyr.html",
-   "fields": [
-    [
-     "Brand name",
-     "Urozopyr"
-    ],
-    [
-     "Active ingredient(s)",
-     "Phenazopyridine"
-    ],
-    [
-     "Therapy area",
-     "Urology"
-    ],
-    [
-     "Dosage form",
-     "Film-coated tablet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "100 mg, 200 mg"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Fast relief for urinary discomfort"
-    ],
-    [
-     "Short description",
-     "A urinary tract analgesic that soothes burning, urgency and pain while the underlying cause is treated."
-    ],
-    [
-     "Indications (uses)",
-     "Symptomatic relief of dysuria; Urinary urgency and frequency; Discomfort after urological procedures"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C. May colour urine orange-red."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-21",
-   "url": "https://biomerck-pharma-site.vercel.app/products/norvexa.html",
-   "fields": [
-    [
-     "Brand name",
-     "Norvexa"
-    ],
-    [
-     "Active ingredient(s)",
-     "Norepinephrine"
-    ],
-    [
-     "Therapy area",
-     "Critical Care"
-    ],
-    [
-     "Dosage form",
-     "Concentrate for IV infusion"
-    ],
-    [
-     "Strengths / pack sizes",
-     "4 mg/4 ml"
-    ],
-    [
-     "Prescription status",
-     "Prescription only (Rx)"
-    ],
-    [
-     "Tagline",
-     "Support when every minute counts"
-    ],
-    [
-     "Short description",
-     "A vasopressor used to restore blood pressure in acute hypotensive states in intensive care."
-    ],
-    [
-     "Indications (uses)",
-     "Septic shock; Acute hypotension; Cardiogenic shock (adjunct)"
-    ],
-    [
-     "Storage",
-     "Store below 25 °C, protected from light."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-22",
-   "url": "https://biomerck-pharma-site.vercel.app/products/mannocran.html",
-   "fields": [
-    [
-     "Brand name",
-     "Mannocran"
-    ],
-    [
-     "Active ingredient(s)",
-     "D-Mannose + Cranberry extract + Vitamin C"
-    ],
-    [
-     "Therapy area",
-     "Nutraceuticals"
-    ],
-    [
-     "Dosage form",
-     "Sachet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "10 sachets"
-    ],
-    [
-     "Prescription status",
-     "Supplement (no prescription)"
-    ],
-    [
-     "Tagline",
-     "Everyday urinary tract wellbeing"
-    ],
-    [
-     "Short description",
-     "A nutritional supplement combining D-mannose, cranberry extract and vitamin C to support urinary tract health."
-    ],
-    [
-     "Indications (uses)",
-     "Urinary tract health support; Adjunct for people prone to recurrent discomfort"
-    ],
-    [
-     "Storage",
-     "Store in a cool, dry place."
-    ],
-    [
-     "Featured on Home page?",
-     "Yes"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-23",
-   "url": "https://biomerck-pharma-site.vercel.app/products/calvita-k.html",
-   "fields": [
-    [
-     "Brand name",
-     "Calvita-K"
-    ],
-    [
-     "Active ingredient(s)",
-     "Calcium + Vitamin D3 + Vitamin K2 + Magnesium"
-    ],
-    [
-     "Therapy area",
-     "Nutraceuticals"
-    ],
-    [
-     "Dosage form",
-     "Tablet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "30 tablets"
-    ],
-    [
-     "Prescription status",
-     "Supplement (no prescription)"
-    ],
-    [
-     "Tagline",
-     "Complete support for stronger bones"
-    ],
-    [
-     "Short description",
-     "An advanced bone-health formula that pairs calcium with vitamins D3 and K2 and magnesium for better utilisation."
-    ],
-    [
-     "Indications (uses)",
-     "Bone health support; Calcium and vitamin D supplementation; Pregnancy and post-menopausal nutrition (on advice)"
-    ],
-    [
-     "Storage",
-     "Store below 30 °C in a dry place."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
-  },
-  {
-   "id": "PRD-24",
-   "url": "https://biomerck-pharma-site.vercel.app/products/zincora-c.html",
-   "fields": [
-    [
-     "Brand name",
-     "Zincora C"
-    ],
-    [
-     "Active ingredient(s)",
-     "Vitamin C + Zinc"
-    ],
-    [
-     "Therapy area",
-     "Nutraceuticals"
-    ],
-    [
-     "Dosage form",
-     "Effervescent sachet"
-    ],
-    [
-     "Strengths / pack sizes",
-     "1000 mg / 10 mg"
-    ],
-    [
-     "Prescription status",
-     "Supplement (no prescription)"
-    ],
-    [
-     "Tagline",
-     "Daily immunity in one sachet"
-    ],
-    [
-     "Short description",
-     "High-strength vitamin C with zinc to support normal immune function and recovery."
-    ],
-    [
-     "Indications (uses)",
-     "Immune support; Recovery during seasonal illness; Antioxidant support"
-    ],
-    [
-     "Storage",
-     "Store in a cool, dry place. Close tightly after use."
-    ],
-    [
-     "Featured on Home page?",
-     "No"
-    ]
-   ]
   }
  ],
  "areas": [
   {
-   "name": "Antibiotics",
-   "short": "Antibiotics",
-   "desc": "Injectable and oral anti-infectives for hospital and community infections."
+   "name": "VITALIS",
+   "short": "VITALIS",
+   "desc": "Everyday hospital therapeutics and science-backed wellness: injectable antibiotics, acid control, corticosteroids, iron replacement and nutritional support."
   },
   {
-   "name": "Gastroenterology & Hepatology",
-   "short": "Gastro & Liver",
-   "desc": "Acid control and liver-care therapies for in-patient and out-patient use."
-  },
-  {
-   "name": "Nephrology & Immunosuppressants",
-   "short": "Transplant Care",
-   "desc": "Proven immunosuppressive options that support transplant and renal care."
-  },
-  {
-   "name": "Anesthetics",
-   "short": "Anesthetics",
-   "desc": "Inhalational anesthesia trusted in operating theatres."
-  },
-  {
-   "name": "Pain Relief",
-   "short": "Pain Relief",
-   "desc": "Non-opioid analgesics for moderate to severe acute pain."
-  },
-  {
-   "name": "Antiemetics",
-   "short": "Antiemetics",
-   "desc": "Control of nausea and vomiting, including after chemotherapy and surgery."
-  },
-  {
-   "name": "Urology",
-   "short": "Urology",
-   "desc": "Fast symptomatic relief for urinary tract discomfort."
-  },
-  {
-   "name": "Critical Care",
-   "short": "Critical Care",
-   "desc": "Life-support medicines for intensive care and emergency settings."
-  },
-  {
-   "name": "Nutraceuticals",
-   "short": "Nutraceuticals",
-   "desc": "Science-backed supplements for everyday wellbeing."
+   "name": "AEGIS",
+   "short": "AEGIS",
+   "desc": "Advanced anti-infectives for serious and resistant hospital infections, from carbapenems and glycopeptides to oxazolidinones."
   }
  ]
 }
